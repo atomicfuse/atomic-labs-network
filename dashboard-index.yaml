@@ -901,11 +901,11 @@ sites:
     cf_apo: false
     company: ATL
     created_at: 2026-05-26T13:11:46.869Z
-    custom_domain: null
+    custom_domain: motorbriefdaily.com
     exclusivity: null
     fixed_ad: false
     ga_info: null
-    last_updated: 2026-11-29T12:56:03.605Z
+    last_updated: 2026-11-29T12:56:21.923Z
     ob_epid: null
     pages_project: null
     pages_subdomain: null
@@ -913,10 +913,10 @@ sites:
     saved_previews: null
     site_id: "9801106869060"
     staging_branch: staging/motorbriefdaily
-    status: Ready
+    status: Live
     vertical: Automotive
-    worker_pending_dns: true
-    zone_id: af6db54f5eafc20389f07ecfc8b1db14
+    worker_pending_dns: false
+    zone_id: b7eb8154b4f5e124f79c71ac0cb1257b
   - domain: motorhubdaily
     cf_apo: false
     company: null
