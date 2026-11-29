@@ -1,4 +1,4 @@
-domain: motorbriefdaily
+domain: motorbriefdaily.com
 active: true
 author: Max Scott
 brief:
@@ -34,7 +34,8 @@ brief:
       - Wednesday
     preferred_time: 10:00
   audience_type_ids: []
-  theme: "**Automotive insights and industry reports** — vehicle safety recalls, market shifts, consumer buying advice, and emerging automotive technology."
+  theme: "**Automotive insights and industry reports** — vehicle safety recalls,
+    market shifts, consumer buying advice, and emerging automotive technology."
   topics_v2:
     - name: News
       description: news about cars and other Vehicles new in the world
