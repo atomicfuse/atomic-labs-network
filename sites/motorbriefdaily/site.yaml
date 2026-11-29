@@ -113,7 +113,7 @@ layout:
     explicit: []
   load_more:
     page_size: 10
-site_name: cleanmotiondaily
+site_name: motorbriefdaily.com
 site_tagline: null
 theme:
   base: modern
@@ -156,8 +156,12 @@ theme:
   logo: /assets/logo.png
   favicon: /assets/favicon.png
 tracking:
-  ga4: G-0JHHQBL15H
-  gtm: GT-M3K4NGSR
+  ga4: G-S3ZK358ZSH
+  gtm: null
+  google_ads: null
+  facebook_pixel: null
+  facebook_domain_verification: null
+  custom: []
 authors:
   - id: rafael-monteiro
     topics: []
