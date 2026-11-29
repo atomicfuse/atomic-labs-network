@@ -1,9 +1,9 @@
-domain: thetastebrief
+domain: tastereporter.com
 active: true
 author: Daniel Chen
 brief:
   audiences: []
-  audience_type_ids: null
+  audience_type_ids: []
   tone: Engaging, informative, conversational
   article_types:
     listicle: 40
@@ -130,7 +130,7 @@ layout:
   load_more:
     page_size: 4
 scripts_vars: null
-site_name: tastereporter
+site_name: thetastebrief
 site_tagline: null
 theme:
   base: coastal
