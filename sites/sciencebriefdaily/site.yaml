@@ -1,4 +1,4 @@
-domain: sciencebriefdaily.com
+domain: sciencenotesdaily.com
 active: true
 author: Sophia Sullivan
 brief:
@@ -165,8 +165,8 @@ theme:
   logo: /assets/logo.png
   favicon: /assets/favicon.png
 tracking:
-  ga4: G-MV3RZ7KPG7
-  gtm: GT-NM8KW4L2
+  ga4: G-XCB31NZ8XF
+  gtm: null
   google_ads: null
   facebook_pixel: null
   facebook_domain_verification: null
