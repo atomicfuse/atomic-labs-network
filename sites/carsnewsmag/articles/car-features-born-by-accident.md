@@ -16,7 +16,7 @@ tags:
   - Safety Tech
 slug: car-features-born-by-accident
 reviewer_notes: ''
-featuredImage: /assets/images/carsnewsmag-general-article.webp
+featuredImage: /assets/images/car-features-born-by-accident.webp
 generated_by: claude-dedicated
 quality_score: 69
 score_breakdown:
@@ -32,6 +32,9 @@ quality_note: >-
   covers only 'Industry' from the site's core topics (no EVs, reviews, news, or
   concept cars).
 reading_time: 4
+image_alt: >-
+  Modern car showing its laminated windshield, tire tread, and reflective road
+  studs.
 ---
 You asked for 24 car features invented by accident. I can't give you 24 honest ones. I can give you three, and I'd rather hand you three that hold up than 21 more that fall apart the moment someone checks.
 
