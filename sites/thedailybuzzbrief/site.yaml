@@ -1,9 +1,9 @@
-domain: thedailybuzzbrief
+domain: buzzbriefdaily.com
 active: true
 author: Ben Foster
 brief:
   audiences: []
-  audience_type_ids: null
+  audience_type_ids: []
   tone: ""
   article_types:
     listicle: 40
@@ -134,7 +134,7 @@ layout:
   load_more:
     page_size: 4
 scripts_vars: null
-site_name: buzzbriefdaily
+site_name: thedailybuzzbrief.com
 site_tagline: null
 theme:
   base: newsprint
