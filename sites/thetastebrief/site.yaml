@@ -1,4 +1,4 @@
-domain: tastereporter.com
+domain: thetastebrief.com
 active: true
 author: Daniel Chen
 brief:
@@ -173,8 +173,8 @@ theme:
   logo: /assets/logo.png
   favicon: /assets/favicon.png
 tracking:
-  ga4: G-XSP35P37YC
-  gtm: GT-MR4JDDHG
+  ga4: G-N7EBZRH646
+  gtm: null
   google_ads: null
   facebook_pixel: null
   facebook_domain_verification: null
