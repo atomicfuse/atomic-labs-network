@@ -1,12 +1,9 @@
 ---
 title: "Happy Accidents: Inventions That Changed Driving"
-description: >-
-  Windshield glass, tire rubber and road reflectors all have happy-accident
-  origin stories. We rank them by how much they changed driving, and why the
-  list stops at three.
+description: Windshield glass, tire rubber and road reflectors all have happy-accident origin stories. We rank them by how much they changed driving, and why the list stops at three.
 type: listicle
 status: published
-publishDate: '2026-11-29T08:33:52.838Z'
+publishDate: 2026-11-29T08:33:52.838Z
 author: Rafael Monteiro
 author_id: rafael-monteiro
 tags:
@@ -15,7 +12,7 @@ tags:
   - Automotive Innovation
   - Safety Tech
 slug: car-features-born-by-accident
-reviewer_notes: ''
+reviewer_notes: ""
 featuredImage: /assets/images/car-features-born-by-accident.webp
 generated_by: claude-dedicated
 quality_score: 69
@@ -25,16 +22,16 @@ score_breakdown:
   content_length: 72
   factual_accuracy: 82
   keyword_relevance: 45
-quality_note: >-
-  Engaging, honest, conversational listicle with hedged historical claims and
-  good heading structure, but at 744 words it falls short of the 800-word
-  target, the title is a bit awkward (~48 chars, 'Born by Accident'), and it
-  covers only 'Industry' from the site's core topics (no EVs, reviews, news, or
-  concept cars).
+quality_note: Engaging, honest, conversational listicle with hedged historical claims and good heading structure, but at 744 words it falls short of the 800-word target, the title is a bit awkward (~48 chars, 'Born by Accident'), and it covers only 'Industry' from the site's core topics (no EVs, reviews, news, or concept cars).
 reading_time: 4
-image_alt: >-
-  Modern car showing its laminated windshield, tire tread, and reflective road
-  studs.
+image_alt: Modern car showing its laminated windshield, tire tread, and reflective road studs.
+scripts:
+  - id: 42edb650-42f5-453c-b064-d61d4d7393ac
+    name: cars2
+    position: before-content
+    content: |-
+      <script src="https://ob-mock-ad-tester-9116--atomic.cloudgrid.io/feed-widget.js" async></script>
+      <div data-cg-feed="Cars-2"></div>
 ---
 A dropped flask, an overheated rubber mixture and a glint beside a dark road: some inventions connected to driving have surprisingly ordinary beginnings. Their origin stories are memorable, although the details are not always as solid as the inventions themselves.
 
