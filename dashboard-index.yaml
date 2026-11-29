@@ -1521,11 +1521,11 @@ sites:
     cf_apo: false
     company: NGC
     created_at: 2026-10-05T10:23:54.485Z
-    custom_domain: null
+    custom_domain: thetastebrief.com
     exclusivity: null
     fixed_ad: false
     ga_info: null
-    last_updated: 2026-11-29T12:44:35.622Z
+    last_updated: 2026-11-29T12:44:52.257Z
     ob_epid: null
     pages_project: null
     pages_subdomain: null
@@ -1533,10 +1533,10 @@ sites:
     saved_previews: null
     site_id: "1195834485753"
     staging_branch: staging/thetastebrief
-    status: Ready
+    status: Live
     vertical: Food & Drink
-    zone_id: 7a05c6d86460da5173052830a6393b17
-    worker_pending_dns: true
+    zone_id: a2184dc49a5b50b34c5e274f29a920ca
+    worker_pending_dns: false
   - domain: thewonderkeepers
     cf_apo: false
     company: ATL
