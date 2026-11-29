@@ -1,4 +1,4 @@
-domain: thetrendsbrief.com
+domain: dailybuzz
 active: true
 author: Olivia West
 brief:
@@ -16,9 +16,7 @@ brief:
     - Wanderlust Wonders
     - Flavor Finds
     - cooking
-  theme: Daily Buzz Alley brings you entertaining stories, everyday inspiration,
-    and surprising discoveries-from pop culture and lifestyle trends to food,
-    travel, and the world’s little wonders.
+  theme: Daily Buzz Alley brings you entertaining stories, everyday inspiration, and surprising discoveries-from pop culture and lifestyle trends to food, travel, and the world’s little wonders.
   topics_v2:
     - name: Pop Culture Pulse
       source:
@@ -124,13 +122,9 @@ brief:
           - Friday
   seo_keywords_focus: []
   content_guidelines:
-    - Entertainment, Pop Culture, Lifestyle, Food, Travel, Home & Living, Human
-      Interest, Science & Curiosity
+    - Entertainment, Pop Culture, Lifestyle, Food, Travel, Home & Living, Human Interest, Science & Curiosity
   image_guidelines:
-    - Bright, clear images that directly match the story. Favor natural
-      photography, expressive faces, and uncluttered compositions. Avoid
-      misleading visuals, excessive text overlays, and third-party news
-      branding.
+    - Bright, clear images that directly match the story. Favor natural photography, expressive faces, and uncluttered compositions. Avoid misleading visuals, excessive text overlays, and third-party news branding.
   vertical: Pop Culture
   vertical_id: 6a00793d1104bbff809b7c5f
   review_percentage: 5
