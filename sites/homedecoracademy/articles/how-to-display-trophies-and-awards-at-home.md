@@ -21,7 +21,7 @@ source_url: >-
 source_item_id: 6b0d10e5444c59acb194f5c8
 source_title: OUCH! One Of Trump's 'Great Honors' Might Get Unceremoniously Scrapped
 generated_by: claude
-featuredImage: /assets/images/homedecoracademy-general-article.webp
+featuredImage: /assets/images/how-to-display-trophies-and-awards-at-home.webp
 quality_score: 81
 score_breakdown:
   seo_quality: 72
@@ -39,6 +39,9 @@ reading_time: 4
 topics:
   - Budget-Friendly Makeovers
   - Thrifty Decor Finds
+image_alt: >-
+  Bright living room shelf neatly styled with trophies, framed awards, books,
+  and a small plant.
 ---
 This week's news from the soccer world is a useful prompt for a home project. Per HuffPost, citing The New York Times, FIFA may rebrand or scrap the "FIFA Peace Prize" it gave Donald Trump last year, an honor that drew wide criticism as political flattery. FIFA officials are reportedly weighing the decision ahead of a governing council meeting in Qatar.
 
