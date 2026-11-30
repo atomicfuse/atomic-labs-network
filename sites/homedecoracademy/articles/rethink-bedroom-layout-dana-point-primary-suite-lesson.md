@@ -21,7 +21,7 @@ source_url: >-
 source_item_id: 6b0520dc444c59acb194f210
 source_title: 'Design 9 Awards: Southern California’s Best Primary Suite'
 generated_by: claude
-featuredImage: /assets/images/homedecoracademy-general-article.webp
+featuredImage: /assets/images/rethink-bedroom-layout-dana-point-primary-suite-lesson.webp
 quality_score: 85
 score_breakdown:
   seo_quality: 80
@@ -39,6 +39,9 @@ topics:
   - Everyday Style Lessons
   - Budget-Friendly Makeovers
   - Thrifty Decor Finds
+image_alt: >-
+  Bright bedroom with a clearly arranged bed, open walkway, and small seating
+  nook in natural light.
 ---
 A dated bedroom doesn't always need new paint, new bedding, or a new rug. Sometimes it needs a new plan. That's the lesson in a primary suite redesign in Dana Point, California, by designer Elspeth Keller Scott, recognized in the Design 9 Awards as Southern California's best primary suite, per Modern Luxury.
 
