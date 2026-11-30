@@ -123,6 +123,8 @@ ads_txt:
   - "#google"
   - google.com, pub-8316809043439376, DIRECT, f08c47fec0942fa0
   - "#atl"
+  - 9dotsmedia.com, 10218, DIRECT
+  - eyeconicspot.com, 2019, DIRECT
   - appnexus.com, 9684, RESELLER, f5ab79cb980f11d1
   - pubmatic.com, 166464, RESELLER, 5d62403b186f2ace
   - pubmatic.com, 167288, RESELLER, 5d62403b186f2ace
