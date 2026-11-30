@@ -22,7 +22,7 @@ source_title: >-
   8 Brilliant Tricks Designers Swear By for Making a Guest Bedroom Feel More
   Expensive
 generated_by: claude
-featuredImage: /assets/images/homedecoracademy-general-article.webp
+featuredImage: /assets/images/guest-bedroom-hotel-suite-upgrades.webp
 quality_score: 87
 score_breakdown:
   seo_quality: 80
@@ -41,6 +41,9 @@ topics:
   - DIY Decor Projects
   - Budget-Friendly Makeovers
   - Thrifty Decor Finds
+image_alt: >-
+  Bright guest bedroom with layered blue-and-cream bedding, bedside lamps,
+  flowers, and thoughtful hotel-style amenities.
 ---
 A guest room that feels expensive rarely depends on expensive furniture. According to a roundup of designer advice published by Yahoo, the real luxury comes from comfort, personal touches, and thinking ahead about what a visitor will need. That's good news if your budget is modest, because most of those ideas are small, cheap, or free.
 
