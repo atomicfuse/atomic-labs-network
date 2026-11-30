@@ -19,7 +19,7 @@ source_url: 'https://abc7.com/videoClip/20101562/'
 source_item_id: 6b0d10e5444c59acb194f5cb
 source_title: White House downplays risk of Nvidia CEO's affair as he heads to DC
 generated_by: claude
-featuredImage: /assets/images/homedecoracademy-general-article.webp
+featuredImage: /assets/images/budget-friendly-room-refresh-plan.webp
 quality_score: 61
 score_breakdown:
   seo_quality: 40
@@ -36,6 +36,9 @@ reading_time: 3
 topics:
   - Thrifty Decor Finds
   - Budget-Friendly Makeovers
+image_alt: >-
+  Bright small living room with a colorful chair, patterned throw, and warm lamp
+  in a budget-friendly refresh.
 ---
 A story about the White House and Nvidia's CEO showed up in the feed we were handed for this site, and it has nothing to do with decorating. We can't responsibly build a home-decor article on it. The only claim the report supports is that White House economic adviser Kevin Hassett defended the administration on two television programs Sunday, per ABC7. Anything beyond that would be guesswork, and this site doesn't deal in that.
 
