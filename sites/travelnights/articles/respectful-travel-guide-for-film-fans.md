@@ -23,7 +23,7 @@ source_title: >-
   Vin Diesel &amp; Meadow Walker Pay Tribute To 'Fast &amp; Furious' Star Paul
   Walker 13 Years After His Death
 generated_by: claude
-featuredImage: /assets/images/travelnights-general-article.webp
+featuredImage: /assets/images/respectful-travel-guide-for-film-fans.webp
 quality_score: 81
 score_breakdown:
   seo_quality: 72
@@ -41,6 +41,9 @@ quality_note: >-
 reading_time: 4
 topics:
   - Culture
+image_alt: >-
+  Traveler respectfully pauses beside a generic film-heritage marker on a sunlit
+  coastal road.
 ---
 Vin Diesel and Meadow Walker marked the 13th anniversary of Paul Walker's death with social media tributes this week, per Deadline. Diesel reflected on their brotherhood and the lasting impact of their friendship. For a lot of fans who grew up with the Fast & Furious films, posts like these do more than stir nostalgia. They make people want to go somewhere, to stand in a place connected to the person they're remembering.
 

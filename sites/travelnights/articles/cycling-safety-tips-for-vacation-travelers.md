@@ -24,7 +24,7 @@ source_title: >-
   Driver Who Fatally Hit Johnny and Matthew Gaudreau Pleads Guilty to 2 Counts
   Vehicular Homicide
 generated_by: claude
-featuredImage: /assets/images/travelnights-general-article.webp
+featuredImage: /assets/images/cycling-safety-tips-for-vacation-travelers.webp
 quality_score: 71
 score_breakdown:
   seo_quality: 66
@@ -42,6 +42,9 @@ quality_note: >-
 reading_time: 4
 topics:
   - News
+image_alt: >-
+  Helmeted cyclist uses a marked road shoulder with safety gear as a vehicle
+  travels safely behind.
 ---
 Sean M. Higgins pleaded guilty on November 30 to two counts of second-degree vehicular homicide in the August 2024 deaths of NHL star Johnny Gaudreau and his brother Matthew, per Us Weekly. The brothers were cycling in New Jersey when they were struck. Higgins admitted that alcohol, speed and road conditions contributed to the crash, according to the report, and the plea came just hours before jury selection was set to begin.
 
