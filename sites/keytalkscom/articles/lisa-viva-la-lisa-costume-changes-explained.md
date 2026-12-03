@@ -20,7 +20,7 @@ source_url: >-
 source_item_id: 6b0e2a2655a76e575e6270f0
 source_title: Lisa Brings High-Drama Stage Style to Her Las Vegas Residency
 generated_by: claude
-featuredImage: /assets/images/keytalkscom-general-article.webp
+featuredImage: /assets/images/lisa-viva-la-lisa-costume-changes-explained.webp
 quality_score: 67
 score_breakdown:
   seo_quality: 68
@@ -39,6 +39,9 @@ quality_note: >-
 reading_time: 4
 topics:
   - Culture Clashes
+image_alt: >-
+  Lisa stands before nine colorful stage costumes arranged in an arc under warm
+  theatrical lighting.
 ---
 Lisa has wrapped *Viva La Lisa*, her sold-out residency at The Colosseum at Caesars Palace, and per Elle she's the first K-pop artist to headline a residency on the Strip. The music is one story. The other is the wardrobe: nine costume changes, each reading like a different character stepping onto the stage.
 
