@@ -1,0 +1,166 @@
+domain: lerablier
+site_name: lerabliere.com
+site_tagline: null
+author: Mia Carter
+groups:
+  - ready
+active: true
+brief:
+  audiences: []
+  tone: ""
+  article_types:
+    listicle: 40
+    standard: 30
+    how-to: 20
+    review: 10
+  topics:
+    - Undiscovered Eastern Canada
+    - Boutique Stays & Inns
+    - Offbeat Road Trips
+    - Local Food Routes
+  theme: English-language travel site about overlooked places worth building a trip around. I’d start with Québec and eastern Canada, where the name feels at home, and expand to other regions as you build out the site. Remarkable places you might have missed.
+  topics_v2:
+    - name: Undiscovered Eastern Canada
+      source:
+        type: filter
+        category_ids:
+          - 6a00793f1104bbff809b7f83
+          - 6a00793f1104bbff809b7f93
+          - 6a00793e1104bbff809b7ccb
+          - 6a00793e1104bbff809b7cc1
+        tag_ids:
+          - 6a1831e00fc9210eaf31ab2d
+          - 6a0b38f5ac596b621e9356ae
+          - 6a612bf1f722718ae0aa27f0
+          - 6a0b1eeea53fcab94b3649a8
+          - 6a1831cb0fc9210eaf31ab24
+      schedule:
+        articles_per_week: 1
+        preferred_days: &a1
+          - Tuesday
+          - Thursday
+    - name: Boutique Stays & Inns
+      source:
+        type: filter
+        category_ids:
+          - 6a00793f1104bbff809b7f8f
+          - 6a00793f1104bbff809b7f9b
+          - 6a00793f1104bbff809b7f83
+          - 6a00793f1104bbff809b7f8d
+        tag_ids:
+          - 6a1831e00fc9210eaf31ab2d
+          - 6a0341a186fcaaeb5bc833f2
+          - 6a612bf1f722718ae0aa27f0
+          - 6a0b38f5ac596b621e9356ae
+      schedule:
+        articles_per_week: 1
+        preferred_days: *a1
+    - name: Offbeat Road Trips
+      source:
+        type: filter
+        category_ids:
+          - 6a00793f1104bbff809b7f93
+          - 6a00793f1104bbff809b7f83
+          - 6a00793e1104bbff809b7ccb
+          - 6a00793f1104bbff809b7f89
+        tag_ids:
+          - 6a0b38f5ac596b621e9356ae
+          - 6a1831e00fc9210eaf31ab2d
+          - 6a0b1eeea53fcab94b3649a8
+          - 6a612bf1f722718ae0aa27f0
+          - 6a1831cb0fc9210eaf31ab23
+      schedule:
+        articles_per_week: 1
+        preferred_days: *a1
+    - name: Local Food Routes
+      source:
+        type: filter
+        category_ids:
+          - 6a00793f1104bbff809b7f83
+          - 6a00793e1104bbff809b7d0f
+          - 6a00793e1104bbff809b7d17
+          - 6a00793f1104bbff809b7f93
+        tag_ids:
+          - 6a1831cb0fc9210eaf31ab24
+          - 6a1831cb0fc9210eaf31ab23
+          - 6a1831e10fc9210eaf31ab30
+          - 6a1402bf16f23264031d7c63
+          - 6a1831e00fc9210eaf31ab2d
+          - 6a0b38f5ac596b621e9356ae
+      schedule:
+        articles_per_week: 1
+        preferred_days: *a1
+  seo_keywords_focus: []
+  content_guidelines:
+    - Discover quiet coastal towns, overlooked trails, scenic backroads, and unusual places to stay. L’Érablière helps you find your next getaway and gives you the details to plan it. Site section	What to cover	Sample headline
+    - Small Towns	Harbour villages, mountain towns, and historic main streets	7 Small Québec Towns Worth a Weekend Trip
+    - Scenic Drives	Backroads, coastal routes, and stops worth a detour	A Weekend Along Québec’s Lower St. Lawrence, One Village at a Time
+    - Quiet Outdoors	Waterfall walks, lakeside trails, and lesser-visited parks	Short Waterfall Hikes in Québec for a Slow Saturday
+    - Unusual Stays	Converted lighthouses, forest cabins, and historic inns	Where to Stay for a Quiet Weekend in the Eastern Townships
+  image_guidelines:
+    - Keep L’Érablière as the masthead and place the English tagline directly below it so readers immediately know what the site covers. Use real photos of the featured places, with winding roads, harbour streets, and trail views as your main imagery. A forest green and warm cream palette can carry the maple-grove feel across the site.
+  vertical: Travel
+  vertical_id: 6a00793d1104bbff809b7c7a
+  review_percentage: 5
+  schedule:
+    articles_per_day: 4
+    preferred_days: *a1
+    preferred_time: 10:00
+theme:
+  base: slate
+  colors:
+    primary: "#334155"
+    accent: "#6366f1"
+    background: "#ffffff"
+    secondary: "#1e293b"
+    text: "#1e293b"
+    muted: "#94a3b8"
+    surface: "#f1f5f9"
+    border: "#e2e8f0"
+    heading: "#1e293b"
+    link: "#334155"
+    link_hover: "#6366f1"
+    nav_link: "#ffffff"
+    nav_link_hover: "#6366f1"
+    footer_bg: "#1e293b"
+    must_reads_bg: "#1e293b"
+    hero_title: "#ffffff"
+    must_reads_title: "#ffffff"
+    article_hero_title: "#ffffff"
+    article_hero_meta: "#94a3b8"
+    feed_title: "#1e293b"
+    feed_desc: "#334155"
+    feed_date: "#94a3b8"
+    prose_heading: "#1e293b"
+    prose_body: "#334155"
+    category_header_text: "#ffffff"
+    subscribe_heading: "#334155"
+    footer_text: "#94a3b8"
+    footer_heading: "#ffffff"
+    footer_link: "#94a3b8"
+    footer_link_hover: "#ffffff"
+  logo_height: 52
+  menu_item_font_size: 14
+  fonts:
+    heading: Playfair Display
+    body: Lora
+  logo: /assets/logo.png
+  favicon: /assets/favicon.png
+layout:
+  hero:
+    enabled: true
+    count: 4
+  must_reads:
+    enabled: true
+    count: 5
+  whats_new:
+    enabled: true
+    count: 4
+  more_on:
+    enabled: true
+    page_size: 8
+  sidebar_topics:
+    auto: true
+    explicit: []
+  load_more:
+    page_size: 4
