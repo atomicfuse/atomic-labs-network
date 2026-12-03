@@ -1,0 +1,182 @@
+domain: keytalks.com
+active: true
+author: Chloe Chen
+brief:
+  audiences: []
+  audience_type_ids: null
+  tone: ""
+  article_types:
+    listicle: 40
+    standard: 30
+    how-to: 20
+    review: 10
+  topics:
+    - Culture Clashes
+    - Everyday Economics
+    - Tech Debates
+    - Modern Ethics
+  theme: >-
+    I’d make KeyTalks.com an English-language news and culture site that
+    explains the biggest stories and debates shaping everyday life. The name
+    fits a publication that helps readers understand what people are talking
+    about, why it matters, and where the disagreement lies.
+
+
+    Tagline: The stories everyone’s talking about, explained.
+  topics_v2:
+    - name: Culture Clashes
+      source:
+        type: filter
+        category_ids:
+          - 6a0079401104bbff809b801d
+          - 6a00793d1104bbff809b7c5f
+          - 6a00793e1104bbff809b7d95
+        tag_ids:
+          - 6ac77b8cce7701ccb2411f36
+          - 6a042b0a86fcaaeb5bc83515
+          - 6a9234fbb98b673237bb2f79
+          - 6a9b6d2cfcf666506ffcee76
+          - 6aa3a840a8272abdf19606bc
+          - 6a0bca2816f23264031d77de
+          - 6a0b350eac596b621e935656
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Monday
+          - Friday
+    - name: Everyday Economics
+      source:
+        type: filter
+        category_ids:
+          - 6a00793f1104bbff809b7f09
+          - 6a00793d1104bbff809b7c56
+          - 6a00793f1104bbff809b7f1f
+          - 6a00793f1104bbff809b7f23
+        tag_ids:
+          - 6ab0bb1a0c196d947f9153cd
+          - 6a2515e640722bf12ccf991d
+          - 6ad194a431b485c3d50523ff
+          - 6ac799c364df7692b392c1e6
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Monday
+          - Friday
+    - name: Tech Debates
+      source:
+        type: filter
+        category_ids:
+          - 6a00793d1104bbff809b7c77
+          - 6a00793f1104bbff809b7f57
+          - 6a0079401104bbff809b8052
+          - 6a00793f1104bbff809b7ee1
+        tag_ids:
+          - 6a034b0f86fcaaeb5bc8346e
+          - 6a565e3fe3d96bd638bc0aff
+          - 6aa8f2ebee95cf186f57c3eb
+          - 6a007aebe9d30be04c0c6008
+          - 6a0bca2816f23264031d77de
+          - 6a868b017453cef62ce8928f
+          - 6a142d4216f23264031d7f83
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Monday
+          - Friday
+    - name: Modern Ethics
+      source:
+        type: filter
+        category_ids:
+          - 6a0079401104bbff809b801d
+          - 6a00793f1104bbff809b7f57
+          - 6a00793e1104bbff809b7d97
+          - 6a0079401104bbff809b8050
+        tag_ids:
+          - 6a034b0f86fcaaeb5bc8346e
+          - 6a205021ad9a1dd21ebb6654
+          - 6a033a9f86fcaaeb5bc83326
+          - 6a034b0f86fcaaeb5bc8346e
+          - 6a9b6d2cfcf666506ffcee76
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Monday
+          - Friday
+  seo_keywords_focus: []
+  content_guidelines:
+    - What KeyTalks covers
+    - Section	Coverage	Sample headline
+    - World & Society	Major news, policy changes, and social debates	Why Are
+      More Schools Debating Phone Bans?
+    - Money & Work	Cost of living, housing, jobs, and workplace shifts	Why Can
+      Groceries Still Feel Expensive When Inflation Falls?
+    - Tech & AI	AI, social media, privacy, and technology that changes daily
+      life	What Happens to Entry-Level Jobs When AI Can Do the First Draft?
+    - Health & Science	Research, public health, and claims making headlines	What
+      Can a Smartwatch Actually Tell You About Your Sleep?
+    - Culture & Life	Entertainment, travel, relationships, and shifts in how
+      people live	Why Are Popular Cities Rethinking How They Handle Tourism?
+    - Editorial and image direction
+  image_guidelines: null
+  vertical: Personal Finance
+  vertical_id: 6a00793d1104bbff809b7c56
+  review_percentage: 5
+  schedule:
+    articles_per_day: 4
+    preferred_days:
+      - Monday
+      - Friday
+    preferred_time: 10:00
+groups:
+  - atl
+iab_vertical_code: null
+layout:
+  hero:
+    enabled: true
+    count: 4
+  must_reads:
+    enabled: true
+    count: 5
+  whats_new:
+    enabled: true
+    count: 4
+  more_on:
+    enabled: true
+    page_size: 8
+  sidebar_topics:
+    auto: true
+    explicit: []
+  load_more:
+    page_size: 4
+scripts_vars: null
+site_name: keytalks.com
+site_tagline: null
+theme:
+  base: classic
+  colors:
+    primary: "#1a1a2e"
+    accent: "#f4c542"
+    background: "#ffffff"
+    secondary: "#1a1a2e"
+    text: "#1a1a2e"
+    muted: "#6b7280"
+    surface: "#f8f9fa"
+    border: "#e5e7eb"
+    footer_bg: "#1a1a2e"
+    must_reads_bg: "#1a1a2e"
+    hero_title: "#ffffff"
+    must_reads_title: "#ffffff"
+    article_hero_title: "#ffffff"
+    feed_title: "#1a1a2e"
+    feed_desc: "#1a1a2e"
+    feed_date: "#6b7280"
+    prose_heading: "#1a1a2e"
+    prose_body: "#1a1a2e"
+    category_header_text: "#ffffff"
+  logo_height: 52
+  menu_item_font_size: 14
+  fonts:
+    heading: Inter
+    body: Inter
+  logo: /assets/logo.png
+  favicon: /assets/favicon.png
