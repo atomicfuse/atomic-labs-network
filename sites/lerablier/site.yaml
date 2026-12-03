@@ -1,12 +1,9 @@
 domain: lerablier
-site_name: lerabliere.com
-site_tagline: null
-author: Mia Carter
-groups:
-  - ready
 active: true
+author: Mia Carter
 brief:
   audiences: []
+  audience_type_ids: null
   tone: ""
   article_types:
     listicle: 40
@@ -36,7 +33,7 @@ brief:
           - 6a1831cb0fc9210eaf31ab24
       schedule:
         articles_per_week: 1
-        preferred_days: &a1
+        preferred_days:
           - Tuesday
           - Thursday
     - name: Boutique Stays & Inns
@@ -54,7 +51,9 @@ brief:
           - 6a0b38f5ac596b621e9356ae
       schedule:
         articles_per_week: 1
-        preferred_days: *a1
+        preferred_days:
+          - Tuesday
+          - Thursday
     - name: Offbeat Road Trips
       source:
         type: filter
@@ -71,7 +70,9 @@ brief:
           - 6a1831cb0fc9210eaf31ab23
       schedule:
         articles_per_week: 1
-        preferred_days: *a1
+        preferred_days:
+          - Tuesday
+          - Thursday
     - name: Local Food Routes
       source:
         type: filter
@@ -89,7 +90,9 @@ brief:
           - 6a0b38f5ac596b621e9356ae
       schedule:
         articles_per_week: 1
-        preferred_days: *a1
+        preferred_days:
+          - Tuesday
+          - Thursday
   seo_keywords_focus: []
   content_guidelines:
     - Discover quiet coastal towns, overlooked trails, scenic backroads, and unusual places to stay. L’Érablière helps you find your next getaway and gives you the details to plan it. Site section	What to cover	Sample headline
@@ -104,8 +107,34 @@ brief:
   review_percentage: 5
   schedule:
     articles_per_day: 4
-    preferred_days: *a1
+    preferred_days:
+      - Tuesday
+      - Thursday
     preferred_time: 10:00
+groups:
+  - ready
+iab_vertical_code: null
+layout:
+  hero:
+    enabled: true
+    count: 4
+  must_reads:
+    enabled: true
+    count: 5
+  whats_new:
+    enabled: true
+    count: 4
+  more_on:
+    enabled: true
+    page_size: 8
+  sidebar_topics:
+    auto: true
+    explicit: []
+  load_more:
+    page_size: 4
+scripts_vars: null
+site_name: lerabliere.com
+site_tagline: null
 theme:
   base: slate
   colors:
@@ -146,21 +175,10 @@ theme:
     body: Lora
   logo: /assets/logo.png
   favicon: /assets/favicon.png
-layout:
-  hero:
-    enabled: true
-    count: 4
-  must_reads:
-    enabled: true
-    count: 5
-  whats_new:
-    enabled: true
-    count: 4
-  more_on:
-    enabled: true
-    page_size: 8
-  sidebar_topics:
-    auto: true
-    explicit: []
-  load_more:
-    page_size: 4
+tracking:
+  ga4: G-LCMR9197F9
+  gtm: null
+  google_ads: null
+  facebook_pixel: null
+  facebook_domain_verification: null
+  custom: []
