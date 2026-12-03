@@ -187,7 +187,7 @@ sites:
     exclusivity: null
     fixed_ad: false
     ga_info: null
-    last_updated: 2026-11-29T13:25:51.189Z
+    last_updated: 2026-10-12T07:32:27.238Z
     ob_epid: null
     pages_project: null
     pages_subdomain: null
@@ -737,6 +737,26 @@ sites:
     vertical: Travel
     worker_pending_dns: false
     zone_id: 09d5991a0deeaa899f1d4673a503afb0
+  - domain: lerablier
+    cf_apo: false
+    company: null
+    created_at: 2026-12-03T11:15:38.219Z
+    custom_domain: lerabliere.com
+    exclusivity: null
+    fixed_ad: false
+    ga_info: null
+    last_updated: 2026-12-03T12:14:01.524Z
+    ob_epid: null
+    pages_project: null
+    pages_subdomain: null
+    preview_url: https://atomic-site-worker-staging.accounts-4a8.workers.dev/?_atl_site=lerablier
+    saved_previews: null
+    site_id: "6296538219698"
+    staging_branch: staging/lerablier
+    status: Live
+    vertical: Travel
+    zone_id: dece7f2385168279fd253d16231d6a00
+    worker_pending_dns: false
   - domain: lookuplorecom
     cf_apo: false
     company: null
@@ -1877,25 +1897,6 @@ sites:
     vertical: Food & Drink
     zone_id: 99ae10b3318a3dd44e9b2ee07b9a4b4c
     worker_pending_dns: false
-  - domain: lerablier
-    company: null
-    vertical: Travel
-    status: Ready
-    site_id: "6296538219698"
-    exclusivity: null
-    ob_epid: null
-    ga_info: null
-    cf_apo: false
-    fixed_ad: false
-    last_updated: 2026-12-03T11:22:14.801Z
-    created_at: 2026-12-03T11:15:38.219Z
-    pages_project: null
-    pages_subdomain: null
-    zone_id: null
-    staging_branch: staging/lerablier
-    preview_url: https://atomic-site-worker-staging.accounts-4a8.workers.dev/?_atl_site=lerablier
-    saved_previews: null
-    custom_domain: null
 deleted:
   - domain: chaibeseret
     cf_apo: false
