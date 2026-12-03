@@ -22,7 +22,7 @@ source_title: >-
   National outages, emergency alerts become fodder for doomsday conspiracy
   theories - Stateline
 generated_by: claude
-featuredImage: /assets/images/keytalkscom-general-article.webp
+featuredImage: /assets/images/how-to-verify-official-public-safety-alerts-2.webp
 quality_score: 84
 score_breakdown:
   seo_quality: 80
@@ -39,6 +39,9 @@ quality_note: >-
 reading_time: 4
 topics:
   - Modern Ethics
+image_alt: >-
+  Person calmly checking an emergency alert beside a flashlight, radio, water,
+  and preparedness checklist.
 ---
 Stateline reported this week that national outages and emergency alerts are increasingly being recast online as evidence for doomsday conspiracy theories. The pattern it describes is simple: a routine or technical disruption happens, and within hours it becomes proof of something bigger and scarier.
 
