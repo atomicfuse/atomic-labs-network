@@ -20,7 +20,7 @@ source_url: 'https://www.foxbusiness.com/video/6409158082112'
 source_item_id: 6b10e94555a76e575e627394
 source_title: Jensen Huang says 'it's great to be back' as Nvidia CEO
 generated_by: claude
-featuredImage: /assets/images/keytalkscom-general-article.webp
+featuredImage: /assets/images/jensen-huang-nvidia-developer-conference-return.webp
 quality_score: 73
 score_breakdown:
   seo_quality: 72
@@ -36,6 +36,7 @@ quality_note: >-
 reading_time: 3
 topics:
   - Everyday Economics
+image_alt: Jensen Huang stands in a softly blurred technology conference setting.
 ---
 Jensen Huang turned up at Nvidia's annual developer conference on Wednesday and told the crowd, "it's great to be back." Fox Business reported the appearance as a surprise, squeezed in between his appearances on Capitol Hill.
 
