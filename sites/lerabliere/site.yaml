@@ -1,4 +1,4 @@
-domain: lerabliere
+domain: lerabliere.com
 active: true
 author: Mia Carter
 brief:
@@ -15,7 +15,10 @@ brief:
     - Boutique Stays & Inns
     - Offbeat Road Trips
     - Local Food Routes
-  theme: English-language travel site about overlooked places worth building a trip around. I’d start with Québec and eastern Canada, where the name feels at home, and expand to other regions as you build out the site. Remarkable places you might have missed.
+  theme: English-language travel site about overlooked places worth building a
+    trip around. I’d start with Québec and eastern Canada, where the name feels
+    at home, and expand to other regions as you build out the site. Remarkable
+    places you might have missed.
   topics_v2:
     - name: Undiscovered Eastern Canada
       source:
@@ -95,13 +98,24 @@ brief:
           - Thursday
   seo_keywords_focus: []
   content_guidelines:
-    - Discover quiet coastal towns, overlooked trails, scenic backroads, and unusual places to stay. L’Érablière helps you find your next getaway and gives you the details to plan it. Site section	What to cover	Sample headline
-    - Small Towns	Harbour villages, mountain towns, and historic main streets	7 Small Québec Towns Worth a Weekend Trip
-    - Scenic Drives	Backroads, coastal routes, and stops worth a detour	A Weekend Along Québec’s Lower St. Lawrence, One Village at a Time
-    - Quiet Outdoors	Waterfall walks, lakeside trails, and lesser-visited parks	Short Waterfall Hikes in Québec for a Slow Saturday
-    - Unusual Stays	Converted lighthouses, forest cabins, and historic inns	Where to Stay for a Quiet Weekend in the Eastern Townships
+    - Discover quiet coastal towns, overlooked trails, scenic backroads, and
+      unusual places to stay. L’Érablière helps you find your next getaway and
+      gives you the details to plan it. Site section	What to cover	Sample
+      headline
+    - Small Towns	Harbour villages, mountain towns, and historic main streets	7
+      Small Québec Towns Worth a Weekend Trip
+    - Scenic Drives	Backroads, coastal routes, and stops worth a detour	A
+      Weekend Along Québec’s Lower St. Lawrence, One Village at a Time
+    - Quiet Outdoors	Waterfall walks, lakeside trails, and lesser-visited
+      parks	Short Waterfall Hikes in Québec for a Slow Saturday
+    - Unusual Stays	Converted lighthouses, forest cabins, and historic
+      inns	Where to Stay for a Quiet Weekend in the Eastern Townships
   image_guidelines:
-    - Keep L’Érablière as the masthead and place the English tagline directly below it so readers immediately know what the site covers. Use real photos of the featured places, with winding roads, harbour streets, and trail views as your main imagery. A forest green and warm cream palette can carry the maple-grove feel across the site.
+    - Keep L’Érablière as the masthead and place the English tagline directly
+      below it so readers immediately know what the site covers. Use real photos
+      of the featured places, with winding roads, harbour streets, and trail
+      views as your main imagery. A forest green and warm cream palette can
+      carry the maple-grove feel across the site.
   vertical: Travel
   vertical_id: 6a00793d1104bbff809b7c7a
   review_percentage: 5
