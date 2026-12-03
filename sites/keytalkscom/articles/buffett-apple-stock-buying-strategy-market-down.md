@@ -19,7 +19,7 @@ source_url: 'https://www.foxbusiness.com/video/6409165633112'
 source_item_id: 6b10e94555a76e575e627390
 source_title: Warren Buffett's strategy for buying Apple stock shared by Liz Claman
 generated_by: claude
-featuredImage: /assets/images/keytalkscom-general-article.webp
+featuredImage: /assets/images/buffett-apple-stock-buying-strategy-market-down.webp
 quality_score: 78
 score_breakdown:
   seo_quality: 62
@@ -36,6 +36,9 @@ quality_note: >-
 reading_time: 4
 topics:
   - Everyday Economics
+image_alt: >-
+  Red apple and smartphone with a falling market line beside an open investment
+  notebook on a desk.
 ---
 Fox Business host Liz Claman has described Warren Buffett's discipline when it comes to buying Apple stock: he buys it when the market is down. That's the core of what she shared, per Fox Business, along with a reminder of Buffett's famous sense of humor and his broader investment philosophy. The details are thin, but the principle is one any investor can use.
 
