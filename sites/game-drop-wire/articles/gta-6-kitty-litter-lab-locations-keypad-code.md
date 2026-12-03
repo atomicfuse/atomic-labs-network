@@ -19,7 +19,7 @@ source_url: 'https://www.videogameschronicle.com/guide/gta-6-kitty-litter-lab-lo
 source_item_id: 6b09155d55a76e575e626deb
 source_title: 'GTA 6 Kitty Litter Lab Locations: All 20 Drug Labs'
 generated_by: claude
-featuredImage: /assets/images/game-drop-wire-general-article.webp
+featuredImage: /assets/images/gta-6-kitty-litter-lab-locations-keypad-code.webp
 quality_score: 58
 score_breakdown:
   seo_quality: 72
@@ -38,6 +38,9 @@ quality_note: >-
 reading_time: 3
 topics:
   - This Week's Releases
+image_alt: >-
+  Third-person character surveys a smoky, cluttered game lab with purple haze
+  and an open sunlit doorway.
 ---
 The North Balsero Lockup keypad code in GTA 6 is **1999**. That's the one detail most likely to stall you, and it comes from Videogameschronicle's complete guide to the game's 20 Kitty Litter labs. Below is the full list, grouped so you can plan a route, plus the visual clues the guide points to for spotting them.
 
