@@ -41,9 +41,7 @@ quality_note: >-
 reading_time: 4
 topics:
   - Culture Clashes
-image_alt: >-
-  Formal dance shoes meet on a polished ballroom floor beneath warm light and
-  blurred columns.
+image_alt: John Travolta in a tuxedo reflects beside an elegant ballroom dance floor.
 ---
 John Travolta has danced on film for decades, but he says his best dance happened off-screen. At the Torino Film Festival, where he received a lifetime achievement award, the actor looked back on a November 9, 1985 state dinner at the White House, when he danced with Princess Diana. Vanity Fair reported his account, and the headline carried his own verdict: "She followed me beautifully."
 
