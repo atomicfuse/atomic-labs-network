@@ -20,7 +20,7 @@ source_url: 'https://gamingtrend.com/reviews/edge-of-memories-review/'
 source_item_id: 6b124fdc444c59acb194f979
 source_title: Edge of Memories review
 generated_by: claude
-featuredImage: /assets/images/homedecoracademy-general-article.webp
+featuredImage: /assets/images/pretty-rooms-still-need-to-work-layout-lesson.webp
 quality_score: 83
 score_breakdown:
   seo_quality: 72
@@ -38,6 +38,9 @@ reading_time: 4
 topics:
   - Budget-Friendly Makeovers
   - Thrifty Decor Finds
+image_alt: >-
+  Bright budget living room with stylish furniture, clear walking space, layered
+  lighting, and a game controller.
 ---
 Gamingtrend's review of the action RPG *Edge of Memories* has nothing to do with decorating, yet it holds one of the best decorating lessons I've read lately. The reviewer says the game has great visuals, music, voice acting, characters and combat ideas. Then it says the launch version is overwhelmed by severe bugs, poor navigation and frustrating design choices, and isn't worth buying without major patches. The review's own tagline sums it up: "What could've been."
 
