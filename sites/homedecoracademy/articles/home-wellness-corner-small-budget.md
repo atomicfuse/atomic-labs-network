@@ -21,7 +21,7 @@ source_url: >-
 source_item_id: 6b124d84444c59acb194f96f
 source_title: 'Her Health: Emma Hehman’s Plan to Empower Women to Live a Healthy Lifestyle'
 generated_by: claude
-featuredImage: /assets/images/homedecoracademy-general-article.webp
+featuredImage: /assets/images/home-wellness-corner-small-budget.webp
 quality_score: 82
 score_breakdown:
   seo_quality: 72
@@ -40,6 +40,9 @@ reading_time: 4
 topics:
   - Thrifty Decor Finds
   - Budget-Friendly Makeovers
+image_alt: >-
+  Bright small-apartment wellness corner with a mat, resistance bands, notebook,
+  and colorful budget-friendly storage.
 ---
 A student named Emma Hehman has been getting attention for a wellness project called Her Health. Its message, "stronger, not smaller," is about building strength, knowledge and prevention instead of chasing an appearance. That's the kind of idea a home can support too. This article shows you how to carve out a small, welcoming wellness corner for movement and self-care, using what you have and a few cheap finds.
 
