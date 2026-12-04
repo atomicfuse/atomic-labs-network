@@ -20,7 +20,7 @@ source_url: >-
 source_item_id: 6af2abdd444c59acb194e670
 source_title: 'What rich people never put in their living rooms, interior designer says'
 generated_by: claude
-featuredImage: /assets/images/homedecoracademy-general-article.webp
+featuredImage: /assets/images/living-room-mistakes-that-look-cheap-and-budget-fixes.webp
 quality_score: 78
 score_breakdown:
   seo_quality: 72
@@ -39,6 +39,9 @@ topics:
   - DIY Decor Projects
   - Budget-Friendly Makeovers
   - Thrifty Decor Finds
+image_alt: >-
+  Bright living room with mismatched seating, a properly sized rug, distinctive
+  art, and a discreet television.
 ---
 An interior designer writing for Business Insider says her wealthy clients tend to avoid a short list of living-room choices. The list isn't about price tags. Her argument, as reported, is that a room looks expensive because of curation, scale, and personality, not because someone spent more.
 
