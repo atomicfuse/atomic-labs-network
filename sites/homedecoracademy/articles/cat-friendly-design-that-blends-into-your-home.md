@@ -20,7 +20,7 @@ source_url: >-
 source_item_id: 6b0e5b5c444c59acb194f6d5
 source_title: A condo with cat-friendly design and hidden doorways in the North-East
 generated_by: claude
-featuredImage: /assets/images/homedecoracademy-general-article.webp
+featuredImage: /assets/images/cat-friendly-design-that-blends-into-your-home.webp
 quality_score: 84
 score_breakdown:
   seo_quality: 68
@@ -39,6 +39,9 @@ topics:
   - Everyday Style Lessons
   - Budget-Friendly Makeovers
   - Thrifty Decor Finds
+image_alt: >-
+  Bright Japandi living room with arched shelving, hidden TV panel, and a cat
+  using an integrated flap.
 ---
 A condo in North-East Singapore shows that you can give a cat the run of the house without turning your living room into a pet store aisle. The 1,044 sq ft home, featured by Homeanddecor, blends cat-friendly details into a minimalist Japandi look, with custom cat shelving, a secret door with a cat flap, and a few clever tricks that make the space feel bigger.
 
