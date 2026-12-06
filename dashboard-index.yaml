@@ -1955,6 +1955,25 @@ sites:
     preview_url: https://atomic-site-worker-staging.accounts-4a8.workers.dev/?_atl_site=sugarlicks
     saved_previews: null
     custom_domain: null
+  - domain: herbalexplorations
+    company: null
+    vertical: Healthy Living
+    status: Staging
+    site_id: "6558784201716"
+    exclusivity: null
+    ob_epid: null
+    ga_info: null
+    cf_apo: false
+    fixed_ad: false
+    last_updated: 2026-12-06T12:06:24.201Z
+    created_at: 2026-12-06T12:06:24.201Z
+    pages_project: null
+    pages_subdomain: null
+    zone_id: null
+    staging_branch: staging/herbalexplorations
+    preview_url: https://atomic-site-worker-staging.accounts-4a8.workers.dev/?_atl_site=herbalexplorations
+    saved_previews: null
+    custom_domain: null
 deleted:
   - domain: chaibeseret
     cf_apo: false
