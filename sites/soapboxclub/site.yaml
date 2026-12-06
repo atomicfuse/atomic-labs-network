@@ -1,0 +1,194 @@
+domain: soapboxclub.com
+active: true
+author: Hannah Adams
+brief:
+  audiences:
+    - DIY/home improvement audiences
+  audience_type_ids:
+    - 6a0079411104bbff809b80e3
+  tone: Chatty, opinionated and fun
+  article_types:
+    listicle: 40
+    standard: 30
+    how-to: 20
+    review: 10
+  topics:
+    - Hobbies & Crafts
+    - Home & DIY
+    - Food & Cooking
+    - Pop Culture
+    - Lifestyle
+  theme: "Lively takes on everyday life: hobbies and crafts, home and DIY, food
+    and cooking, pop culture and lifestyle."
+  topics_v2:
+    - name: Hobbies & Crafts
+      source:
+        type: filter
+        category_ids:
+          - 6a00793d1104bbff809b7c44
+        tag_ids:
+          - 6a042b0a86fcaaeb5bc83515
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Wednesday
+          - Friday
+    - name: Home & DIY
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7d59
+          - 6a00793d1104bbff809b7c4a
+          - 6a00793e1104bbff809b7d5f
+          - 6a00793e1104bbff809b7d51
+        tag_ids:
+          - 6a13f95216f23264031d7b10
+          - 6a0fe1bf16f23264031d7a3d
+          - 6a2777cfeb470600f9705335
+          - 6a2777cfeb470600f9705333
+          - 6a13f99716f23264031d7b2c
+          - 6a042b0a86fcaaeb5bc83515
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Wednesday
+          - Friday
+    - name: Food & Cooking
+      source:
+        type: filter
+        category_ids:
+          - 6a00793d1104bbff809b7c3e
+          - 6a00793e1104bbff809b7d13
+          - 6a00793e1104bbff809b7d15
+          - 6a00793e1104bbff809b7d1d
+        tag_ids:
+          - 6acc4e7fce7701ccb241226e
+          - 6ac79519ce7701ccb2411f98
+          - 6adacefd92f27405dfb90668
+          - 6a1402bf16f23264031d7c63
+          - 6a0348a886fcaaeb5bc83433
+          - 6ab605b33391fdf402cd9c5a
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Wednesday
+          - Friday
+    - name: Pop Culture
+      source:
+        type: filter
+        category_ids:
+          - 6a00793d1104bbff809b7c5f
+          - 6a0079401104bbff809b7fd9
+          - 6a0079401104bbff809b7fdb
+          - 6a00793e1104bbff809b7de9
+        tag_ids:
+          - 6a0b350eac596b621e935656
+          - 6a042b0a86fcaaeb5bc83515
+          - 6a0b36b7ac596b621e935675
+          - 6a0bc7aa16f23264031d7789
+          - 6a0b1bfda53fcab94b364993
+          - 6a04330d86fcaaeb5bc8367c
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Wednesday
+          - Friday
+    - name: Lifestyle
+      source:
+        type: filter
+        category_ids:
+          - 6a00793d1104bbff809b7c5f
+          - 6a00793d1104bbff809b7c74
+          - 6a00793d1104bbff809b7c4a
+          - 6a00793d1104bbff809b7c3e
+        tag_ids:
+          - 6a042b0a86fcaaeb5bc83515
+          - 6a2515e640722bf12ccf991d
+          - 6a13f95216f23264031d7b10
+          - 6a0fe1bf16f23264031d7a3d
+          - 6a034d6286fcaaeb5bc834b1
+          - 6a0b350eac596b621e935656
+          - 6a2777cfeb470600f9705333
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Wednesday
+          - Friday
+  seo_keywords_focus: []
+  content_guidelines: []
+  image_guidelines: null
+  vertical: Hobbies & Interests
+  vertical_id: 6a00793d1104bbff809b7c44
+  review_percentage: 5
+  schedule:
+    articles_per_day: 1
+    preferred_days:
+      - Wednesday
+      - Friday
+    preferred_time: 10:00
+groups:
+  - ready
+iab_vertical_code: null
+layout:
+  hero:
+    enabled: true
+    count: 4
+  must_reads:
+    enabled: true
+    count: 5
+  whats_new:
+    enabled: true
+    count: 4
+  more_on:
+    enabled: true
+    page_size: 8
+  sidebar_topics:
+    auto: true
+    explicit: []
+  load_more:
+    page_size: 4
+scripts_vars: null
+site_name: Soapbox Club
+site_tagline: null
+theme:
+  base: warm
+  colors:
+    primary: "#7c2d12"
+    accent: "#ea580c"
+    background: "#fffbeb"
+    secondary: "#1c1917"
+    text: "#1c1917"
+    muted: "#78716c"
+    surface: "#fef3c7"
+    border: "#d6d3d1"
+    heading: "#1c1917"
+    link: "#7c2d12"
+    link_hover: "#ea580c"
+    nav_link: "#ffffff"
+    nav_link_hover: "#ea580c"
+    footer_bg: "#1c1917"
+    must_reads_bg: "#1c1917"
+    hero_title: "#ffffff"
+    must_reads_title: "#ffffff"
+    article_hero_title: "#ffffff"
+    article_hero_meta: "#78716c"
+    feed_title: "#1c1917"
+    feed_desc: "#1c1917"
+    feed_date: "#78716c"
+    prose_heading: "#1c1917"
+    prose_body: "#292524"
+    category_header_text: "#ffffff"
+    subscribe_heading: "#7c2d12"
+    footer_text: "#a8a29e"
+    footer_heading: "#ffffff"
+    footer_link: "#a8a29e"
+    footer_link_hover: "#ffffff"
+  logo_height: 52
+  menu_item_font_size: 14
+  fonts:
+    heading: Inter
+    body: Inter
+  logo: /assets/logo.png
+  favicon: /assets/favicon.png
+tracking:
+  ga4: G-PSKRJEVCTV
