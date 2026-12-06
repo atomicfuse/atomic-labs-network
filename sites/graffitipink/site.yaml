@@ -1,0 +1,197 @@
+domain: graffitipink.com
+active: true
+author: Ava Long
+brief:
+  audiences:
+    - Fashion-conscious shoppers
+  audience_type_ids:
+    - 6a0079411104bbff809b80c1
+  tone: Bold, playful and trendy
+  article_types:
+    listicle: 40
+    standard: 30
+    how-to: 20
+    review: 10
+  topics:
+    - Fashion
+    - Beauty
+    - Street Art & Design
+    - Music
+    - Pop Culture
+  theme: "Bold, colorful lifestyle: fashion, beauty, street art and design, music
+    and pop culture."
+  topics_v2:
+    - name: Fashion
+      source:
+        type: filter
+        category_ids:
+          - 6a00793d1104bbff809b7c74
+          - 6a00793f1104bbff809b7f45
+          - 6a00793f1104bbff809b7f4b
+          - 6a00793e1104bbff809b7de7
+        tag_ids:
+          - 6a981f075fa61901da3eb392
+          - 6a2b98627da23de6325b9b85
+          - 6ab1f5483391fdf402cd9a0e
+          - 6a2515e640722bf12ccf991d
+          - 6a042b0a86fcaaeb5bc83515
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Wednesday
+    - name: Beauty
+      source:
+        type: filter
+        category_ids:
+          - 6a00793f1104bbff809b7f39
+          - 6a00793f1104bbff809b7f41
+          - 6a00793f1104bbff809b7f37
+          - 6a00793f1104bbff809b7f3d
+        tag_ids:
+          - 6a0bca0116f23264031d77cb
+          - 6a042b0a86fcaaeb5bc83515
+          - 6a0bead516f23264031d78b6
+          - 6a981f075fa61901da3eb392
+          - 6a2b98627da23de6325b9b85
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Wednesday
+    - name: Street Art & Design
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7cfd
+          - 6a00793e1104bbff809b7d03
+          - 6a00793e1104bbff809b7cc5
+          - 6a00793e1104bbff809b7cff
+        tag_ids:
+          - 6a042b0a86fcaaeb5bc83515
+          - 6a0b350eac596b621e935656
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Wednesday
+    - name: Music
+      source:
+        type: filter
+        category_ids:
+          - 6a0079401104bbff809b8009
+          - 6a0079401104bbff809b7ff9
+          - 6a0079401104bbff809b7fed
+          - 6a0079401104bbff809b7ff1
+        tag_ids:
+          - 6a0bc7aa16f23264031d7789
+          - 6a27b1c2eb470600f970551f
+          - 6a0b350eac596b621e935656
+          - 6a04330d86fcaaeb5bc8367c
+          - 6a03387086fcaaeb5bc83301
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Wednesday
+    - name: Pop Culture
+      source:
+        type: filter
+        category_ids:
+          - 6a00793d1104bbff809b7c5f
+          - 6a0079401104bbff809b7fd9
+          - 6a0079401104bbff809b7fdb
+          - 6a00793e1104bbff809b7de7
+        tag_ids:
+          - 6a0b350eac596b621e935656
+          - 6a0bc7aa16f23264031d7789
+          - 6a0b36b7ac596b621e935675
+          - 6a981f075fa61901da3eb392
+          - 6a008aba2a0a294c696af841
+          - 6a0b1bfda53fcab94b364993
+          - 6a27b1c2eb470600f970551f
+          - 6a04330d86fcaaeb5bc8367c
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Wednesday
+  seo_keywords_focus: []
+  content_guidelines: []
+  image_guidelines: null
+  vertical: Style & Fashion
+  vertical_id: 6a00793d1104bbff809b7c74
+  review_percentage: 5
+  schedule:
+    articles_per_day: 1
+    preferred_days:
+      - Wednesday
+    preferred_time: 10:00
+groups:
+  - ready
+iab_vertical_code: null
+layout:
+  hero:
+    enabled: true
+    count: 4
+  must_reads:
+    enabled: true
+    count: 5
+  whats_new:
+    enabled: true
+    count: 4
+  more_on:
+    enabled: true
+    page_size: 8
+  sidebar_topics:
+    auto: true
+    explicit: []
+  load_more:
+    page_size: 4
+scripts_vars: null
+site_name: Graffiti Pink
+site_tagline: null
+theme:
+  base: pink_glow
+  colors:
+    primary: "#180a25"
+    accent: "#be185d"
+    background: "#180a25"
+    secondary: "#2c1640"
+    text: "#fce7f3"
+    muted: "#d8b4d8"
+    surface: "#1f0f30"
+    border: "#3d1a4a"
+    heading: "#fce7f3"
+    link: "#f472b6"
+    link_hover: "#fbcfe8"
+    nav_link: "#fce7f3"
+    nav_link_hover: "#ffffff"
+    footer_bg: "#0e051a"
+    must_reads_bg: "#1f0f30"
+    hero_title: "#fce7f3"
+    must_reads_title: "#fce7f3"
+    article_hero_title: "#fce7f3"
+    article_hero_meta: "#d8b4d8"
+    feed_title: "#fce7f3"
+    feed_desc: "#f9a8d4"
+    feed_date: "#d8b4d8"
+    prose_heading: "#fce7f3"
+    prose_body: "#f9a8d4"
+    category_header_text: "#fce7f3"
+    subscribe_heading: "#ffffff"
+    footer_text: "#d8b4d8"
+    footer_heading: "#fce7f3"
+    footer_link: "#d8b4d8"
+    footer_link_hover: "#f472b6"
+    header_bg_gradient: "linear-gradient(135deg, #180a25 0%, #831843 30%, #db2777
+      50%, #831843 70%, #180a25 100%)"
+    subscribe_bg_gradient: "linear-gradient(135deg, #831843 0%, #be185d 50%, #db2777 100%)"
+    footer_bg_gradient: "linear-gradient(180deg, #831843 0%, #4a0e2a 50%, #0e051a 100%)"
+    must_reads_bg_gradient: "linear-gradient(135deg, #4a0e2a 0%, #831843 50%, #4a0e2a 100%)"
+    hero_overlay_gradient: linear-gradient(180deg, transparent 0%,
+      rgba(219,39,119,0.15) 50%, rgba(24,10,37,0.92) 100%)
+  logo_height: 52
+  menu_item_font_size: 14
+  fonts:
+    heading: Playfair Display
+    body: Inter
+  logo: /assets/logo.png
+  favicon: /assets/favicon.png
+tracking:
+  ga4: G-MH53PPY8XN
