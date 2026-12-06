@@ -1,0 +1,173 @@
+domain: newcarinv.com
+active: true
+author: Maya Morgan
+brief:
+  audiences:
+    - Car enthusiasts
+  audience_type_ids:
+    - 6a0079411104bbff809b80e1
+  tone: Clear, helpful and enthusiastic
+  article_types:
+    listicle: 40
+    standard: 30
+    how-to: 20
+    review: 10
+  topics:
+    - New Cars
+    - Electric Vehicles
+    - Car Tech
+    - Buying Tips
+    - Car Care
+  theme: "Everything about cars for everyday drivers: new models, electric cars,
+    car tech, buying tips and car care."
+  topics_v2:
+    - name: New Cars
+      source:
+        type: filter
+        category_ids:
+          - 6a00793d1104bbff809b7c1a
+          - 6a00793d1104bbff809b7c98
+          - 6a00793e1104bbff809b7ca0
+          - 6a00793e1104bbff809b7ca6
+        tag_ids:
+          - 6a2515e640722bf12ccf991d
+          - 6ac7908064df7692b392c1c8
+          - 6ac4578bce7701ccb2411d6b
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Monday
+          - Thursday
+    - name: Electric Vehicles
+      source:
+        type: filter
+        category_ids:
+          - 6a00793d1104bbff809b7c98
+          - 6a00793d1104bbff809b7c1a
+        tag_ids: []
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Monday
+          - Thursday
+    - name: Car Tech
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7ca0
+          - 6a00793e1104bbff809b7ca6
+          - 6a00793e1104bbff809b7ca2
+          - 6a00793d1104bbff809b7c96
+        tag_ids:
+          - 6a034b0f86fcaaeb5bc8346e
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Monday
+          - Thursday
+    - name: Buying Tips
+      source:
+        type: filter
+        category_ids:
+          - 6a00793d1104bbff809b7c1a
+          - 6a00793d1104bbff809b7c8e
+          - 6a00793d1104bbff809b7c90
+          - 6a00793e1104bbff809b7da3
+        tag_ids:
+          - 6a2515e640722bf12ccf991d
+          - 6ab0bb1a0c196d947f9153cd
+          - 6ac4578bce7701ccb2411d6b
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Monday
+          - Thursday
+    - name: Car Care
+      source:
+        type: filter
+        category_ids:
+          - 6a00793d1104bbff809b7c1a
+        tag_ids: []
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Monday
+          - Thursday
+  seo_keywords_focus: []
+  content_guidelines: []
+  image_guidelines: null
+  vertical: Automotive
+  vertical_id: 6a00793d1104bbff809b7c1a
+  review_percentage: 5
+  schedule:
+    articles_per_day: 1
+    preferred_days:
+      - Monday
+      - Thursday
+    preferred_time: 10:00
+groups:
+  - ready
+iab_vertical_code: null
+layout:
+  hero:
+    enabled: true
+    count: 4
+  must_reads:
+    enabled: true
+    count: 5
+  whats_new:
+    enabled: true
+    count: 4
+  more_on:
+    enabled: true
+    page_size: 8
+  sidebar_topics:
+    auto: true
+    explicit: []
+  load_more:
+    page_size: 4
+scripts_vars: null
+site_name: NewCarInv
+site_tagline: null
+theme:
+  base: graphite_tech
+  colors:
+    primary: "#0f0f0f"
+    accent: "#1d4ed8"
+    background: "#fafafa"
+    secondary: "#fafafa"
+    text: "#0a0a0a"
+    muted: "#6b7280"
+    surface: "#f3f4f6"
+    border: "#e5e7eb"
+    heading: "#0a0a0a"
+    link: "#1d4ed8"
+    link_hover: "#1e40af"
+    nav_link: "#fafafa"
+    nav_link_hover: "#60a5fa"
+    footer_bg: "#0f0f0f"
+    must_reads_bg: "#0f0f0f"
+    hero_title: "#fafafa"
+    must_reads_title: "#fafafa"
+    article_hero_title: "#fafafa"
+    article_hero_meta: "#9ca3af"
+    feed_title: "#0a0a0a"
+    feed_desc: "#1f2937"
+    feed_date: "#6b7280"
+    prose_heading: "#0a0a0a"
+    prose_body: "#1f2937"
+    category_header_text: "#fafafa"
+    subscribe_heading: "#fafafa"
+    footer_text: "#9ca3af"
+    footer_heading: "#fafafa"
+    footer_link: "#9ca3af"
+    footer_link_hover: "#60a5fa"
+  logo_height: 52
+  menu_item_font_size: 14
+  fonts:
+    heading: Space Grotesk
+    body: Inter
+  logo: /assets/logo.png
+  favicon: /assets/favicon.png
+tracking:
+  ga4: G-318S179KKZ
