@@ -1,0 +1,190 @@
+domain: herbalexplorations.com
+active: true
+author: Max Sanders
+brief:
+  audiences:
+    - Health-conscious consumers
+  audience_type_ids:
+    - 6a0079411104bbff809b80bb
+  tone: Warm, practical and friendly
+  article_types:
+    listicle: 40
+    standard: 30
+    how-to: 20
+    review: 10
+  topics:
+    - Herbs & Spices
+    - Healthy Eating
+    - Teas & Drinks
+    - Home Gardening
+    - Wellness Habits
+  theme: "Natural, healthy everyday living: herbs and spices, healthy eating,
+    teas, home gardening and simple wellness habits."
+  topics_v2:
+    - name: Herbs & Spices
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7d1d
+          - 6a00793e1104bbff809b7d13
+          - 6a00793e1104bbff809b7d4f
+        tag_ids:
+          - 6a034d6286fcaaeb5bc834b1
+          - 6a034da986fcaaeb5bc834e7
+          - 6acc4e7fce7701ccb241226e
+          - 6a042b0a86fcaaeb5bc83515
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Tuesday
+          - Saturday
+    - name: Healthy Eating
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7d1d
+          - 6a00793d1104bbff809b7c3e
+          - 6a00793e1104bbff809b7d13
+          - 6a00793d1104bbff809b7c41
+        tag_ids:
+          - 6a034da986fcaaeb5bc834e7
+          - 6a034d6286fcaaeb5bc834b1
+          - 6a042b0a86fcaaeb5bc83515
+          - 6acc4e7fce7701ccb241226e
+          - 6a14239616f23264031d7e65
+          - 6a30de6832676a5c75e4530a
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Tuesday
+          - Saturday
+    - name: Teas & Drinks
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7d1f
+          - 6a00793e1104bbff809b7d1d
+        tag_ids:
+          - 6a034d6286fcaaeb5bc834b1
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Tuesday
+          - Saturday
+    - name: Home Gardening
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7d4f
+          - 6a00793d1104bbff809b7c4a
+          - 6a00793e1104bbff809b7d61
+        tag_ids:
+          - 6a042b0a86fcaaeb5bc83515
+          - 6a034d6286fcaaeb5bc834b1
+          - 6a0e976116f23264031d799d
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Tuesday
+          - Saturday
+    - name: Wellness Habits
+      source:
+        type: filter
+        category_ids:
+          - 6a00793d1104bbff809b7c41
+          - 6a00793e1104bbff809b7d1d
+          - 6a00793e1104bbff809b7d4f
+        tag_ids:
+          - 6a042b0a86fcaaeb5bc83515
+          - 6a034d6286fcaaeb5bc834b1
+          - 6a04416d86fcaaeb5bc837a9
+          - 6a04438c86fcaaeb5bc83819
+          - 6a0b1f2ca53fcab94b3649d3
+          - 6a04411786fcaaeb5bc83764
+          - 6a89379863a7e9d3e6ee45e7
+          - 6a034da986fcaaeb5bc834e7
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Tuesday
+          - Saturday
+  seo_keywords_focus: []
+  content_guidelines:
+    - "Everyday, practical tips for natural living. No medical claims: never
+      present herbs or foods as a cure or treatment for illness."
+  image_guidelines: null
+  vertical: Healthy Living
+  vertical_id: 6a00793d1104bbff809b7c41
+  review_percentage: 5
+  schedule:
+    articles_per_day: 1
+    preferred_days:
+      - Tuesday
+      - Saturday
+    preferred_time: 10:00
+groups:
+  - ready
+iab_vertical_code: null
+layout:
+  hero:
+    enabled: true
+    count: 4
+  must_reads:
+    enabled: true
+    count: 5
+  whats_new:
+    enabled: true
+    count: 4
+  more_on:
+    enabled: true
+    page_size: 8
+  sidebar_topics:
+    auto: true
+    explicit: []
+  load_more:
+    page_size: 4
+scripts_vars: null
+site_name: Herbal Explorations
+site_tagline: null
+theme:
+  base: botanical
+  colors:
+    primary: "#1f3d2b"
+    accent: "#3d6b4c"
+    background: "#f7f5ee"
+    secondary: "#f7f5ee"
+    text: "#1f2d24"
+    muted: "#6b7a6f"
+    surface: "#eee9dd"
+    border: "#d9d3c4"
+    heading: "#1f3d2b"
+    link: "#1f3d2b"
+    link_hover: "#3d6b4c"
+    nav_link: "#f7f5ee"
+    nav_link_hover: "#cfe0c2"
+    footer_bg: "#1f3d2b"
+    must_reads_bg: "#1f3d2b"
+    hero_title: "#f7f5ee"
+    must_reads_title: "#f7f5ee"
+    article_hero_title: "#f7f5ee"
+    article_hero_meta: "#a8b3a4"
+    feed_title: "#1f3d2b"
+    feed_desc: "#2c4a37"
+    feed_date: "#6b7a6f"
+    prose_heading: "#1f3d2b"
+    prose_body: "#2c4a37"
+    category_header_text: "#f7f5ee"
+    subscribe_heading: "#1f3d2b"
+    footer_text: "#a8b3a4"
+    footer_heading: "#f7f5ee"
+    footer_link: "#a8b3a4"
+    footer_link_hover: "#cfe0c2"
+  logo_height: 52
+  menu_item_font_size: 14
+  fonts:
+    heading: Lora
+    body: Lora
+  logo: /assets/logo.png
+  favicon: /assets/favicon.png
+tracking:
+  ga4: G-KSWD59T3SX
