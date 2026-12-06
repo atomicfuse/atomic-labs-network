@@ -1993,42 +1993,23 @@ sites:
     preview_url: https://atomic-site-worker-staging.accounts-4a8.workers.dev/?_atl_site=newcarinv
     saved_previews: null
     custom_domain: null
-  - domain: graffitipink
+  - domain: soundmana
     company: null
-    vertical: Style & Fashion
+    vertical: Entertainment
     status: Staging
-    site_id: "6559090561534"
+    site_id: "6559368972638"
     exclusivity: null
     ob_epid: null
     ga_info: null
     cf_apo: false
     fixed_ad: false
-    last_updated: 2026-12-06T12:11:30.561Z
-    created_at: 2026-12-06T12:11:30.561Z
+    last_updated: 2026-12-06T12:16:08.972Z
+    created_at: 2026-12-06T12:16:08.972Z
     pages_project: null
     pages_subdomain: null
     zone_id: null
-    staging_branch: staging/graffitipink
-    preview_url: https://atomic-site-worker-staging.accounts-4a8.workers.dev/?_atl_site=graffitipink
-    saved_previews: null
-    custom_domain: null
-  - domain: starfellows
-    company: null
-    vertical: Science
-    status: Staging
-    site_id: "6559271945103"
-    exclusivity: null
-    ob_epid: null
-    ga_info: null
-    cf_apo: false
-    fixed_ad: false
-    last_updated: 2026-12-06T12:14:31.945Z
-    created_at: 2026-12-06T12:14:31.945Z
-    pages_project: null
-    pages_subdomain: null
-    zone_id: null
-    staging_branch: staging/starfellows
-    preview_url: https://atomic-site-worker-staging.accounts-4a8.workers.dev/?_atl_site=starfellows
+    staging_branch: staging/soundmana
+    preview_url: https://atomic-site-worker-staging.accounts-4a8.workers.dev/?_atl_site=soundmana
     saved_previews: null
     custom_domain: null
 deleted:
