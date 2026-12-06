@@ -1,0 +1,190 @@
+domain: thehauntedcannery.com
+active: true
+author: David Bell
+brief:
+  audiences:
+    - Heavy streamers
+  audience_type_ids:
+    - 6a0079411104bbff809b80d3
+  tone: Fun, eerie and entertaining
+  article_types:
+    listicle: 40
+    standard: 30
+    how-to: 20
+    review: 10
+  topics:
+    - Horror Movies & TV
+    - Legends & Mysteries
+    - Books & Stories
+    - Halloween & Holidays
+    - Sci-Fi & Fantasy
+  theme: "Spooky fun and entertainment: horror movies and TV, legends and
+    mysteries, Halloween, scary books and games."
+  topics_v2:
+    - name: Horror Movies & TV
+      source:
+        type: filter
+        category_ids:
+          - 6a0079401104bbff809b7fd9
+          - 6a0079401104bbff809b7fdb
+        tag_ids:
+          - 6a03386586fcaaeb5bc832f0
+          - 6a008aba2a0a294c696af841
+          - 6a0b1bfda53fcab94b364993
+          - 6a14488116f23264031d7fed
+          - 6a37c7b7cbbe345bde1163b3
+          - 6a1417f816f23264031d7d70
+          - 6a8644c763a7e9d3e6ee4442
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Monday
+          - Saturday
+    - name: Legends & Mysteries
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7cc1
+          - 6a00793e1104bbff809b7dc5
+          - 6a0079401104bbff809b7fd9
+        tag_ids:
+          - 6a03361f86fcaaeb5bc83268
+          - 6a14158a16f23264031d7d4a
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Monday
+          - Saturday
+    - name: Books & Stories
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7dc5
+          - 6a00793d1104bbff809b7c1d
+          - 6a00793e1104bbff809b7dc3
+        tag_ids:
+          - 6a03386586fcaaeb5bc832f0
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Monday
+          - Saturday
+    - name: Halloween & Holidays
+      source:
+        type: filter
+        category_ids:
+          - 6a00793d1104bbff809b7c47
+          - 6a00793e1104bbff809b7cf7
+          - 6a00793e1104bbff809b7e27
+          - 6a00793e1104bbff809b7cf9
+        tag_ids:
+          - 6a8d1233e04b499a4e888c33
+          - 6ab605b33391fdf402cd9c5a
+          - 6afbc21b55a76e575e62653f
+          - 6a03386586fcaaeb5bc832f0
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Monday
+          - Saturday
+    - name: Sci-Fi & Fantasy
+      source:
+        type: filter
+        category_ids:
+          - 6a0079401104bbff809b7fd9
+          - 6a0079401104bbff809b7fdb
+          - 6a00793e1104bbff809b7dc5
+          - 6a0079401104bbff809b7fd7
+        tag_ids:
+          - 6a14488116f23264031d7fed
+          - 6a37c7b7cbbe345bde1163b3
+          - 6a03386586fcaaeb5bc832f0
+          - 6a008aba2a0a294c696af841
+          - 6a0b1bfda53fcab94b364993
+          - 6a37c7b9cbbe345bde1163bc
+          - 6a1417f816f23264031d7d70
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Monday
+          - Saturday
+  seo_keywords_focus: []
+  content_guidelines:
+    - "Spooky but light: fiction, folklore, movies, games and holidays only. No
+      real crimes, real deaths or gore."
+  image_guidelines: null
+  vertical: Entertainment
+  vertical_id: 6a00793d1104bbff809b7c32
+  review_percentage: 5
+  schedule:
+    articles_per_day: 1
+    preferred_days:
+      - Monday
+      - Saturday
+    preferred_time: 10:00
+groups:
+  - ready
+iab_vertical_code: null
+layout:
+  hero:
+    enabled: true
+    count: 4
+  must_reads:
+    enabled: true
+    count: 5
+  whats_new:
+    enabled: true
+    count: 4
+  more_on:
+    enabled: true
+    page_size: 8
+  sidebar_topics:
+    auto: true
+    explicit: []
+  load_more:
+    page_size: 4
+scripts_vars: null
+site_name: The Haunted Cannery
+site_tagline: null
+theme:
+  base: bold
+  colors:
+    primary: "#E50914"
+    accent: "#B81D24"
+    background: "#141414"
+    secondary: "#1a1a2e"
+    text: "#ffffff"
+    muted: "#8C8C8C"
+    surface: "#2a2a2a"
+    border: "#333333"
+    heading: "#ffffff"
+    link: "#E50914"
+    link_hover: "#B81D24"
+    nav_link: "#ffffff"
+    nav_link_hover: "#B81D24"
+    footer_bg: "#1a1a2e"
+    must_reads_bg: "#1a1a2e"
+    hero_title: "#ffffff"
+    must_reads_title: "#ffffff"
+    article_hero_title: "#ffffff"
+    article_hero_meta: "#8C8C8C"
+    feed_title: "#ffffff"
+    feed_desc: "#e0e0e0"
+    feed_date: "#8C8C8C"
+    prose_heading: "#ffffff"
+    prose_body: "#e0e0e0"
+    category_header_text: "#ffffff"
+    subscribe_heading: "#E50914"
+    footer_text: "#9ca3af"
+    footer_heading: "#ffffff"
+    footer_link: "#9ca3af"
+    footer_link_hover: "#ffffff"
+  logo_height: 52
+  menu_item_font_size: 14
+  fonts:
+    heading: Inter
+    body: Inter
+  logo: /assets/logo.png
+  favicon: /assets/favicon.png
+tracking:
+  ga4: G-DG1P8TV3RT
