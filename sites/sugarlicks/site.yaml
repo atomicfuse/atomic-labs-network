@@ -1,0 +1,165 @@
+domain: sugarlicks.com
+active: true
+author: Mia Hayes
+brief:
+  audiences: []
+  audience_type_ids: null
+  tone: fun, sweet and informative
+  article_types:
+    listicle: 40
+    standard: 30
+    how-to: 20
+    review: 10
+  topics:
+    - Desserts & Baking
+    - Candy & Snacks
+    - Food & Drinks Trends
+    - Cafés & Bakeries
+  theme: "Sweets, Snacks & Food Finds: Desserts & Baking · Candy & Snacks · Drinks
+    · Food Trends · Cafés & Bakeries"
+  topics_v2:
+    - name: Desserts & Baking
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7d15
+          - 6a00793e1104bbff809b7d13
+        tag_ids:
+          - 6acc4e7fce7701ccb241226e
+          - 6adacefd92f27405dfb90668
+          - 6ac79519ce7701ccb2411f98
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Tuesday
+          - Friday
+    - name: Candy & Snacks
+      source:
+        type: filter
+        category_ids:
+          - 6a00793d1104bbff809b7c3e
+          - 6a00793e1104bbff809b7d15
+          - 6a00793f1104bbff809b7f2f
+        tag_ids:
+          - 6a2515e640722bf12ccf991d
+          - 6a042b0a86fcaaeb5bc83515
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Tuesday
+          - Friday
+    - name: Food & Drinks Trends
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7d1b
+          - 6a00793d1104bbff809b7c3e
+          - 6a00793e1104bbff809b7d1f
+          - 6a00793e1104bbff809b7d15
+        tag_ids:
+          - 6a042b0a86fcaaeb5bc83515
+          - 6a0348a886fcaaeb5bc83433
+          - 6a1402bf16f23264031d7c63
+          - 6a0b3329ac596b621e9355ed
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Tuesday
+          - Friday
+    - name: Cafés & Bakeries
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7d15
+          - 6a00793e1104bbff809b7d17
+          - 6a00793e1104bbff809b7cd1
+          - 6a00793e1104bbff809b7d1f
+        tag_ids:
+          - 6a1402bf16f23264031d7c63
+          - 6a042b0a86fcaaeb5bc83515
+          - 6a1831cb0fc9210eaf31ab24
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Tuesday
+          - Friday
+  seo_keywords_focus: []
+  content_guidelines:
+    - sweetness is the main thing in here. everything should be spiced with Sugar
+  image_guidelines: null
+  vertical: Food & Drink
+  vertical_id: 6a00793d1104bbff809b7c3e
+  review_percentage: 5
+  schedule:
+    articles_per_day: 1
+    preferred_days:
+      - Tuesday
+      - Friday
+    preferred_time: 10:00
+groups:
+  - ready
+iab_vertical_code: null
+layout:
+  hero:
+    enabled: true
+    count: 4
+  must_reads:
+    enabled: true
+    count: 5
+  whats_new:
+    enabled: true
+    count: 4
+  more_on:
+    enabled: true
+    page_size: 8
+  sidebar_topics:
+    auto: true
+    explicit: []
+  load_more:
+    page_size: 4
+scripts_vars: null
+site_name: SugarLicks
+site_tagline: null
+theme:
+  base: mocha
+  colors:
+    primary: "#3d2817"
+    accent: "#7a4a1f"
+    background: "#f4ede4"
+    secondary: "#f4ede4"
+    text: "#2a1810"
+    muted: "#7a6555"
+    surface: "#ebe2d4"
+    border: "#d6c9b6"
+    heading: "#2a1810"
+    link: "#3d2817"
+    link_hover: "#7a4a1f"
+    nav_link: "#f4ede4"
+    nav_link_hover: "#d9b890"
+    footer_bg: "#2a1810"
+    must_reads_bg: "#2a1810"
+    hero_title: "#f4ede4"
+    must_reads_title: "#f4ede4"
+    article_hero_title: "#f4ede4"
+    article_hero_meta: "#b8a48f"
+    feed_title: "#2a1810"
+    feed_desc: "#3d2817"
+    feed_date: "#7a6555"
+    prose_heading: "#2a1810"
+    prose_body: "#3d2817"
+    category_header_text: "#f4ede4"
+    subscribe_heading: "#f4ede4"
+    footer_text: "#b8a48f"
+    footer_heading: "#f4ede4"
+    footer_link: "#b8a48f"
+    footer_link_hover: "#d9b890"
+  logo_height: 60
+  menu_item_font_size: 15
+  fonts:
+    heading: Lora
+    body: Source Sans 3
+  logo: /assets/logo.png
+  favicon: /assets/favicon.png
+  logo_height_footer: 72
+tracking:
+  ga4: G-E9FZKGTLXS
