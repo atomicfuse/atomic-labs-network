@@ -1,0 +1,208 @@
+domain: holywinecellars.com
+active: true
+author: Nora Adams
+brief:
+  audiences:
+    - Foodies
+  audience_type_ids:
+    - 6a0079411104bbff809b80db
+  tone: Elegant, friendly and approachable
+  article_types:
+    listicle: 40
+    standard: 30
+    how-to: 20
+    review: 10
+  topics:
+    - Wine
+    - Food & Recipes
+    - Cocktails & Drinks
+    - Wine Travel
+    - Hosting at Home
+  theme: "Wine and good living: wine guides, food pairing and recipes, cocktails
+    and drinks, wine travel and hosting at home."
+  topics_v2:
+    - name: Wine
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7d09
+          - 6a00793e1104bbff809b7d13
+          - 6a00793e1104bbff809b7d17
+        tag_ids:
+          - 6a03466b86fcaaeb5bc8340e
+          - 6a03467e86fcaaeb5bc83421
+          - 6a0b3329ac596b621e9355ee
+          - 6a0348a886fcaaeb5bc83433
+          - 6a042b0a86fcaaeb5bc83515
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Thursday
+          - Sunday
+    - name: Food & Recipes
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7d13
+          - 6a00793e1104bbff809b7d15
+          - 6a00793e1104bbff809b7d0f
+          - 6a00793e1104bbff809b7d1d
+        tag_ids:
+          - 6acc4e7fce7701ccb241226e
+          - 6a1831cb0fc9210eaf31ab24
+          - 6a1402bf16f23264031d7c63
+          - 6adacefd92f27405dfb90668
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Thursday
+          - Sunday
+    - name: Cocktails & Drinks
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7d09
+          - 6a00793e1104bbff809b7d1f
+        tag_ids:
+          - 6a0348a886fcaaeb5bc83433
+          - 6a03466b86fcaaeb5bc8340e
+          - 6a03467486fcaaeb5bc83416
+          - 6a0348d486fcaaeb5bc8345e
+          - 6a0b3329ac596b621e9355ed
+          - 6a0b3329ac596b621e9355ee
+          - 6a62e923f722718ae0aa28df
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Thursday
+          - Sunday
+    - name: Wine Travel
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7d09
+          - 6a00793d1104bbff809b7c7a
+          - 6a00793f1104bbff809b7f81
+        tag_ids:
+          - 6a1831cb0fc9210eaf31ab24
+          - 6a1831e00fc9210eaf31ab2d
+          - 6a03466b86fcaaeb5bc8340e
+          - 6a03467e86fcaaeb5bc83421
+          - 6a1831cb0fc9210eaf31ab23
+          - 6a1831e10fc9210eaf31ab30
+          - 6a0341a186fcaaeb5bc833f2
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Thursday
+          - Sunday
+    - name: Hosting at Home
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7d57
+          - 6a00793e1104bbff809b7d13
+          - 6a00793e1104bbff809b7d09
+          - 6a00793e1104bbff809b7d17
+        tag_ids:
+          - 6a042b0a86fcaaeb5bc83515
+          - 6a0348a886fcaaeb5bc83433
+          - 6a03466b86fcaaeb5bc8340e
+          - 6a03467486fcaaeb5bc83416
+          - 6acc4e7fce7701ccb241226e
+          - 6a13f95216f23264031d7b10
+          - 6a03467e86fcaaeb5bc83421
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Thursday
+          - Sunday
+  seo_keywords_focus: []
+  content_guidelines:
+    - "Celebrate wine and food culture. Always responsible: no heavy-drinking or
+      drunk content."
+  image_guidelines: null
+  vertical: Food & Drink
+  vertical_id: 6a00793d1104bbff809b7c3e
+  review_percentage: 5
+  schedule:
+    articles_per_day: 1
+    preferred_days:
+      - Thursday
+      - Sunday
+    preferred_time: 10:00
+groups:
+  - ready
+iab_vertical_code: null
+layout:
+  hero:
+    enabled: true
+    count: 4
+  must_reads:
+    enabled: true
+    count: 5
+  whats_new:
+    enabled: true
+    count: 4
+  more_on:
+    enabled: true
+    page_size: 8
+  sidebar_topics:
+    auto: true
+    explicit: []
+  load_more:
+    page_size: 4
+scripts_vars: null
+site_name: Holy Wine Cellars
+site_tagline: null
+theme:
+  base: art_deco_brass
+  colors:
+    primary: "#0a0a0a"
+    accent: "#a16207"
+    background: "#0a0a0a"
+    secondary: "#0a0a0a"
+    text: "#f5e8c7"
+    muted: "#a8997a"
+    surface: "#1a1410"
+    border: "#2d2418"
+    heading: "#f5e8c7"
+    link: "#d4a657"
+    link_hover: "#f5e8c7"
+    nav_link: "#f5e8c7"
+    nav_link_hover: "#ffffff"
+    footer_bg: "#0a0a0a"
+    must_reads_bg: "#1a1410"
+    hero_title: "#f5e8c7"
+    must_reads_title: "#f5e8c7"
+    article_hero_title: "#f5e8c7"
+    article_hero_meta: "#a8997a"
+    feed_title: "#f5e8c7"
+    feed_desc: "#d4c79d"
+    feed_date: "#a8997a"
+    prose_heading: "#f5e8c7"
+    prose_body: "#d4c79d"
+    category_header_text: "#f5e8c7"
+    subscribe_heading: "#0a0a0a"
+    footer_text: "#d4c79d"
+    footer_heading: "#f5e8c7"
+    footer_link: "#d4c79d"
+    footer_link_hover: "#ffffff"
+    header_bg_gradient: "linear-gradient(90deg, #0a0a0a 0%, #2d2418 25%, #6b4a1a
+      50%, #2d2418 75%, #0a0a0a 100%)"
+    subscribe_bg_gradient: "linear-gradient(135deg, #8a6508 0%, #b8860b 30%, #f5e8c7
+      50%, #b8860b 70%, #8a6508 100%)"
+    footer_bg_gradient: "linear-gradient(90deg, #0a0a0a 0%, #2d2418 25%, #6b4a1a
+      50%, #2d2418 75%, #0a0a0a 100%)"
+    must_reads_bg_gradient: "linear-gradient(135deg, #0a0a0a 0%, #3d2c1a 30%,
+      #6b4a1a 50%, #3d2c1a 70%, #0a0a0a 100%)"
+    hero_overlay_gradient: linear-gradient(180deg, transparent 45%, rgba(10,10,10,0.85) 100%)
+  logo_height: 52
+  menu_item_font_size: 14
+  fonts:
+    heading: Playfair Display
+    body: Lora
+  logo: /assets/logo.png
+  favicon: /assets/favicon.png
+tracking:
+  ga4: G-CHCFTP35ZR
