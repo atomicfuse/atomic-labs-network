@@ -19,7 +19,7 @@ source_url: 'https://www.modernluxury.com/design-9-awards-southern-california-be
 source_item_id: 6b0520dc444c59acb194f211
 source_title: 'Design 9 Awards: Southern California’s Best Kitchen'
 generated_by: claude
-featuredImage: /assets/images/homedecoracademy-general-article.webp
+featuredImage: /assets/images/malibu-mobile-home-kitchen-small-space-lessons.webp
 quality_score: 82
 score_breakdown:
   seo_quality: 72
@@ -38,6 +38,9 @@ topics:
   - Everyday Style Lessons
   - Budget-Friendly Makeovers
   - Thrifty Decor Finds
+image_alt: >-
+  Bright compact coastal mobile-home kitchen with wood cabinets, dark island,
+  open shelving, and green stools
 ---
 A once-forgotten mobile home steps from the Malibu sand now has a kitchen that won a Design 9 Award for Southern California's best kitchen. Per Modern Luxury, designer Alana Marie Interiors turned the property into a coastal escape where three generations can cook, gather and, in the magazine's words, "live a little louder."
 
