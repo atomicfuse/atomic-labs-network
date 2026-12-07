@@ -2136,24 +2136,9 @@ deleted:
     status: deleted
     vertical: Travel
     zone_id: null
+history:
   - domain: geektones
-    cf_apo: false
-    company: null
-    created_at: 2026-12-06T11:45:23.250Z
     custom_domain: geektones.com
-    exclusivity: null
-    fixed_ad: false
-    ga_info: null
-    last_updated: 2026-12-06T11:45:23.250Z
-    ob_epid: null
-    pages_project: null
-    pages_subdomain: null
-    preview_url: https://atomic-site-worker-staging.accounts-4a8.workers.dev/?_atl_site=geektones
-    saved_previews: null
-    site_id: "6557523250215"
-    staging_branch: staging/geektones
-    status: Live
+    company: null
     vertical: Hobbies & Interests
-    zone_id: 2ae14fe96b2a1f482f326d4a4fb7df26
-    worker_pending_dns: false
-    deleted_at: 2026-12-07T09:21:51.141Z
+    permanently_deleted_at: 2026-12-07T09:28:38.828Z
