@@ -18,8 +18,7 @@ brief:
     - Car Tech
     - Buying Tips
     - Car Care
-  theme: "Everything about cars for everyday drivers: new models, electric cars,
-    car tech, buying tips and car care."
+  theme: "Everything about cars for everyday drivers: new models, electric cars, car tech, buying tips and car care."
   topics_v2:
     - name: New Cars
       source:
@@ -106,7 +105,7 @@ brief:
       - Thursday
     preferred_time: 10:00
 groups:
-  - ready
+  - atl
 iab_vertical_code: null
 layout:
   hero:
