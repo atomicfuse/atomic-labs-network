@@ -18,8 +18,7 @@ brief:
     - Nature & Animals
     - Tech & Innovation
     - Learning & Education
-  theme: "For curious minds: space and astronomy, science discoveries, nature and
-    animals, technology and everyday learning."
+  theme: "For curious minds: space and astronomy, science discoveries, nature and animals, technology and everyday learning."
   topics_v2:
     - name: Space & Astronomy
       source:
@@ -125,7 +124,7 @@ brief:
       - Sunday
     preferred_time: 10:00
 groups:
-  - ready
+  - atl
 iab_vertical_code: null
 layout:
   hero:
