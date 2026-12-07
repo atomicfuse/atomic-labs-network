@@ -22,7 +22,7 @@ source_title: >-
   A Russian firm claims it has turned pigeons into drones. The science – and
   ethics
 generated_by: claude
-featuredImage: /assets/images/homedecoracademy-general-article.webp
+featuredImage: /assets/images/pigeon-inspired-decor-budget-ideas.webp
 quality_score: 74
 score_breakdown:
   seo_quality: 72
@@ -40,6 +40,9 @@ reading_time: 3
 topics:
   - Budget-Friendly Makeovers
   - Thrifty Decor Finds
+image_alt: >-
+  Bright small living room decorated in soft gray with black, white, and subtle
+  iridescent green-purple accents.
 ---
 Pigeons have been in the news lately. A Russian neurotechnology firm has claimed it turned pigeons into controllable drones, per CNN, and the report touches on both the science and the ethics. We can't settle that debate here, and this isn't a home-decor story. But the headlines point at a bird that most of us walk past daily, and its coloring happens to be a great lesson in decorating.
 
