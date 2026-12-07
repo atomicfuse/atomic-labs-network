@@ -18,8 +18,7 @@ brief:
     - Books & Stories
     - Halloween & Holidays
     - Sci-Fi & Fantasy
-  theme: "Spooky fun and entertainment: horror movies and TV, legends and
-    mysteries, Halloween, scary books and games."
+  theme: "Spooky fun and entertainment: horror movies and TV, legends and mysteries, Halloween, scary books and games."
   topics_v2:
     - name: Horror Movies & TV
       source:
@@ -110,8 +109,7 @@ brief:
           - Saturday
   seo_keywords_focus: []
   content_guidelines:
-    - "Spooky but light: fiction, folklore, movies, games and holidays only. No
-      real crimes, real deaths or gore."
+    - "Spooky but light: fiction, folklore, movies, games and holidays only. No real crimes, real deaths or gore."
   image_guidelines: null
   vertical: Entertainment
   vertical_id: 6a00793d1104bbff809b7c32
@@ -123,7 +121,7 @@ brief:
       - Saturday
     preferred_time: 10:00
 groups:
-  - ready
+  - ncg
 iab_vertical_code: null
 layout:
   hero:
