@@ -18,8 +18,7 @@ brief:
     - Movies & TV
     - Mindfulness & Relaxation
     - Pop Culture
-  theme: "Music and sound in everyday life: artists and albums, audio gear, movies
-    and TV, mindfulness and relaxation, and pop culture."
+  theme: "Music and sound in everyday life: artists and albums, audio gear, movies and TV, mindfulness and relaxation, and pop culture."
   topics_v2:
     - name: Music
       source:
@@ -123,7 +122,7 @@ brief:
       - Friday
     preferred_time: 10:00
 groups:
-  - ready
+  - atl
 iab_vertical_code: null
 layout:
   hero:
@@ -179,15 +178,11 @@ theme:
     footer_heading: "#f5f3ff"
     footer_link: "#c0c5dd"
     footer_link_hover: "#f093fb"
-    header_bg_gradient: "linear-gradient(135deg, #0a0e27 0%, #1e3a8a 40%, #6d28d9
-      75%, #4c1d95 100%)"
+    header_bg_gradient: "linear-gradient(135deg, #0a0e27 0%, #1e3a8a 40%, #6d28d9 75%, #4c1d95 100%)"
     subscribe_bg_gradient: "linear-gradient(135deg, #6d28d9 0%, #9333ea 50%, #c026d3 100%)"
-    footer_bg_gradient: "linear-gradient(135deg, #0a0e27 0%, #1e3a8a 35%, #6d28d9
-      65%, #0a0e27 100%)"
+    footer_bg_gradient: "linear-gradient(135deg, #0a0e27 0%, #1e3a8a 35%, #6d28d9 65%, #0a0e27 100%)"
     must_reads_bg_gradient: "linear-gradient(120deg, #1e1b4b 0%, #4c1d95 50%, #1e1b4b 100%)"
-    hero_overlay_gradient: linear-gradient(180deg, transparent 0%,
-      rgba(124,58,237,0.12) 45%, rgba(124,58,237,0.4) 80%, rgba(10,14,39,0.85)
-      100%)
+    hero_overlay_gradient: linear-gradient(180deg, transparent 0%, rgba(124,58,237,0.12) 45%, rgba(124,58,237,0.4) 80%, rgba(10,14,39,0.85) 100%)
   logo_height: 52
   menu_item_font_size: 14
   fonts:
