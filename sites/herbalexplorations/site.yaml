@@ -18,8 +18,7 @@ brief:
     - Teas & Drinks
     - Home Gardening
     - Wellness Habits
-  theme: "Natural, healthy everyday living: herbs and spices, healthy eating,
-    teas, home gardening and simple wellness habits."
+  theme: "Natural, healthy everyday living: herbs and spices, healthy eating, teas, home gardening and simple wellness habits."
   topics_v2:
     - name: Herbs & Spices
       source:
@@ -110,8 +109,7 @@ brief:
           - Saturday
   seo_keywords_focus: []
   content_guidelines:
-    - "Everyday, practical tips for natural living. No medical claims: never
-      present herbs or foods as a cure or treatment for illness."
+    - "Everyday, practical tips for natural living. No medical claims: never present herbs or foods as a cure or treatment for illness."
   image_guidelines: null
   vertical: Healthy Living
   vertical_id: 6a00793d1104bbff809b7c41
@@ -123,7 +121,7 @@ brief:
       - Saturday
     preferred_time: 10:00
 groups:
-  - ready
+  - atl
 iab_vertical_code: null
 layout:
   hero:
