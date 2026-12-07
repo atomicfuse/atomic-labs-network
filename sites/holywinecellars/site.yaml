@@ -18,22 +18,25 @@ brief:
     - Cocktails & Drinks
     - Wine Travel
     - Hosting at Home
-  theme: "Wine and good living: wine guides, food pairing and recipes, cocktails
-    and drinks, wine travel and hosting at home."
+  theme: "Wine and good living: wine guides, food pairing and recipes, cocktails and drinks, wine travel and hosting at home."
   topics_v2:
     - name: Wine
       source:
         type: filter
         category_ids:
           - 6a00793e1104bbff809b7d09
-          - 6a00793e1104bbff809b7d13
-          - 6a00793e1104bbff809b7d17
         tag_ids:
           - 6a03466b86fcaaeb5bc8340e
+          - 6a59b11702592c59f08f303a
+          - 6acc638eda6dc6464d26d43d
+          - 6a034b0086fcaaeb5bc83462
           - 6a03467e86fcaaeb5bc83421
-          - 6a0b3329ac596b621e9355ee
-          - 6a0348a886fcaaeb5bc83433
-          - 6a042b0a86fcaaeb5bc83515
+          - 6a59b36e02592c59f08f303f
+          - 6a4b2e1f14aeb4629abef4a3
+          - 6a1d099f9bf3ecf115d981c3
+          - 6a1d099f9bf3ecf115d981c1
+          - 6a03466b86fcaaeb5bc83411
+          - 6ad59e0b37d64fe192a6df0a
       schedule:
         articles_per_week: 1
         preferred_days:
@@ -62,15 +65,15 @@ brief:
         type: filter
         category_ids:
           - 6a00793e1104bbff809b7d09
-          - 6a00793e1104bbff809b7d1f
         tag_ids:
-          - 6a0348a886fcaaeb5bc83433
-          - 6a03466b86fcaaeb5bc8340e
-          - 6a03467486fcaaeb5bc83416
           - 6a0348d486fcaaeb5bc8345e
-          - 6a0b3329ac596b621e9355ed
-          - 6a0b3329ac596b621e9355ee
-          - 6a62e923f722718ae0aa28df
+          - 6a0348a886fcaaeb5bc83433
+          - 6a2f7ea132676a5c75e45162
+          - 6a47399f8991138315e0e94b
+          - 6a964804feed8e57e04e52a8
+          - 6abb31fe3391fdf402cd9dfb
+          - 6ac32b5264df7692b392be93
+          - 6a9a4843fcf666506ffcedf9
       schedule:
         articles_per_week: 1
         preferred_days:
@@ -119,8 +122,7 @@ brief:
           - Sunday
   seo_keywords_focus: []
   content_guidelines:
-    - "Celebrate wine and food culture. Always responsible: no heavy-drinking or
-      drunk content."
+    - "Celebrate wine and food culture. Always responsible: no heavy-drinking or drunk content."
   image_guidelines: null
   vertical: Food & Drink
   vertical_id: 6a00793d1104bbff809b7c3e
@@ -188,14 +190,10 @@ theme:
     footer_heading: "#f5e8c7"
     footer_link: "#d4c79d"
     footer_link_hover: "#ffffff"
-    header_bg_gradient: "linear-gradient(90deg, #0a0a0a 0%, #2d2418 25%, #6b4a1a
-      50%, #2d2418 75%, #0a0a0a 100%)"
-    subscribe_bg_gradient: "linear-gradient(135deg, #8a6508 0%, #b8860b 30%, #f5e8c7
-      50%, #b8860b 70%, #8a6508 100%)"
-    footer_bg_gradient: "linear-gradient(90deg, #0a0a0a 0%, #2d2418 25%, #6b4a1a
-      50%, #2d2418 75%, #0a0a0a 100%)"
-    must_reads_bg_gradient: "linear-gradient(135deg, #0a0a0a 0%, #3d2c1a 30%,
-      #6b4a1a 50%, #3d2c1a 70%, #0a0a0a 100%)"
+    header_bg_gradient: "linear-gradient(90deg, #0a0a0a 0%, #2d2418 25%, #6b4a1a 50%, #2d2418 75%, #0a0a0a 100%)"
+    subscribe_bg_gradient: "linear-gradient(135deg, #8a6508 0%, #b8860b 30%, #f5e8c7 50%, #b8860b 70%, #8a6508 100%)"
+    footer_bg_gradient: "linear-gradient(90deg, #0a0a0a 0%, #2d2418 25%, #6b4a1a 50%, #2d2418 75%, #0a0a0a 100%)"
+    must_reads_bg_gradient: "linear-gradient(135deg, #0a0a0a 0%, #3d2c1a 30%, #6b4a1a 50%, #3d2c1a 70%, #0a0a0a 100%)"
     hero_overlay_gradient: linear-gradient(180deg, transparent 45%, rgba(10,10,10,0.85) 100%)
   logo_height: 52
   menu_item_font_size: 14
