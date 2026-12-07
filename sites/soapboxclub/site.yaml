@@ -18,8 +18,7 @@ brief:
     - Food & Cooking
     - Pop Culture
     - Lifestyle
-  theme: "Lively takes on everyday life: hobbies and crafts, home and DIY, food
-    and cooking, pop culture and lifestyle."
+  theme: "Lively takes on everyday life: hobbies and crafts, home and DIY, food and cooking, pop culture and lifestyle."
   topics_v2:
     - name: Hobbies & Crafts
       source:
@@ -127,7 +126,7 @@ brief:
       - Friday
     preferred_time: 10:00
 groups:
-  - ready
+  - ncg
 iab_vertical_code: null
 layout:
   hero:
