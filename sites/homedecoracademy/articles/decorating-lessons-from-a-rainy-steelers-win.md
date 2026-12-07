@@ -21,7 +21,7 @@ source_url: >-
 source_item_id: 6b164b6755a76e575e62761c
 source_title: Steelers grind out ugly win over Texans to take solo lead in AFC North
 generated_by: claude
-featuredImage: /assets/images/homedecoracademy-general-article.webp
+featuredImage: /assets/images/decorating-lessons-from-a-rainy-steelers-win.webp
 quality_score: 75
 score_breakdown:
   seo_quality: 68
@@ -40,6 +40,9 @@ reading_time: 4
 topics:
   - Thrifty Decor Finds
   - Budget-Friendly Makeovers
+image_alt: >-
+  Bright modest living room with mismatched budget decor, warm lighting, and
+  rain visible through the window.
 ---
 The Pittsburgh Steelers beat the Houston Texans 13-10 on "Sunday Night Football," per Fox News, in a rainy game that wasn't pretty. Mason Rudolph led the team, the defense applied late pressure, and Chris Boswell kicked a clutch field goal. Pittsburgh improved to 8-4 and took sole possession of first place in the AFC North. Houston fell to 5-7.
 
