@@ -15,8 +15,7 @@ brief:
     - Candy & Snacks
     - Food & Drinks Trends
     - Cafés & Bakeries
-  theme: "Sweets, Snacks & Food Finds: Desserts & Baking · Candy & Snacks · Drinks
-    · Food Trends · Cafés & Bakeries"
+  theme: "Sweets, Snacks & Food Finds: Desserts & Baking · Candy & Snacks · Drinks · Food Trends · Cafés & Bakeries"
   topics_v2:
     - name: Desserts & Baking
       source:
@@ -97,7 +96,7 @@ brief:
       - Friday
     preferred_time: 10:00
 groups:
-  - ready
+  - ncg
 iab_vertical_code: null
 layout:
   hero:
