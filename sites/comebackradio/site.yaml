@@ -1,0 +1,191 @@
+domain: comebackradio.com
+active: true
+author: Olivia Powell
+brief:
+  audiences:
+    - Heavy streamers
+  audience_type_ids:
+    - 6a0079411104bbff809b80d3
+  tone: Upbeat, warm and knowledgeable
+  article_types:
+    listicle: 40
+    standard: 30
+    how-to: 20
+    review: 10
+  topics:
+    - Music News
+    - Classic Hits
+    - Artists & Albums
+    - Radio & Podcasts
+    - Live Music & Tours
+  theme: "Music for every generation: music news, classic hits, artists and
+    albums, radio and podcasts, concerts and festivals."
+  topics_v2:
+    - name: Music News
+      source:
+        type: filter
+        category_ids:
+          - 6a00793d1104bbff809b7c32
+          - 6a0079401104bbff809b7fe5
+          - 6a0079401104bbff809b7fed
+          - 6a0079401104bbff809b8009
+        tag_ids:
+          - 6a0b350dac596b621e935651
+          - 6a0b36c2ac596b621e93567e
+          - 6a04330d86fcaaeb5bc8367c
+          - 6a0b350eac596b621e935656
+          - 6ac47f3b64df7692b392bf7c
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Tuesday
+          - Friday
+    - name: Classic Hits
+      source:
+        type: filter
+        category_ids:
+          - 6a0079401104bbff809b7fe5
+          - 6a0079401104bbff809b7fff
+        tag_ids: []
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Tuesday
+          - Friday
+    - name: Artists & Albums
+      source:
+        type: filter
+        category_ids:
+          - 6a0079401104bbff809b8009
+          - 6a0079401104bbff809b7fed
+          - 6a0079401104bbff809b7fe5
+          - 6a0079401104bbff809b7fe1
+        tag_ids:
+          - 6a0b36c2ac596b621e93567e
+          - 6a0b350dac596b621e935651
+          - 6a04330d86fcaaeb5bc8367c
+          - 6a0b350eac596b621e935656
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Tuesday
+          - Friday
+    - name: Radio & Podcasts
+      source:
+        type: filter
+        category_ids:
+          - 6a0079401104bbff809b8054
+          - 6a0079401104bbff809b7fe9
+          - 6a0079401104bbff809b7feb
+        tag_ids:
+          - 6a044ccf86fcaaeb5bc83878
+          - 6a0b1bfda53fcab94b364993
+          - 6a033ab186fcaaeb5bc83333
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Tuesday
+          - Friday
+    - name: Live Music & Tours
+      source:
+        type: filter
+        category_ids:
+          - 6a0079401104bbff809b8009
+          - 6a0079401104bbff809b7fd3
+          - 6a00793d1104bbff809b7c32
+          - 6a00793d1104bbff809b7c35
+        tag_ids:
+          - 6a0b36c2ac596b621e93567e
+          - 6a0b350dac596b621e935651
+          - 6a04330d86fcaaeb5bc8367c
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Tuesday
+          - Friday
+  seo_keywords_focus: []
+  content_guidelines: []
+  image_guidelines: null
+  vertical: Entertainment
+  vertical_id: 6a00793d1104bbff809b7c32
+  review_percentage: 5
+  schedule:
+    articles_per_day: 1
+    preferred_days:
+      - Tuesday
+      - Friday
+    preferred_time: 10:00
+groups:
+  - ready
+iab_vertical_code: null
+layout:
+  hero:
+    enabled: true
+    count: 4
+  must_reads:
+    enabled: true
+    count: 5
+  whats_new:
+    enabled: true
+    count: 4
+  more_on:
+    enabled: true
+    page_size: 8
+  sidebar_topics:
+    auto: true
+    explicit: []
+  load_more:
+    page_size: 4
+scripts_vars: null
+site_name: Comeback Radio
+site_tagline: null
+theme:
+  base: sunset_strip
+  colors:
+    primary: "#7c1d2f"
+    accent: "#c2410c"
+    background: "#fff7ed"
+    secondary: "#fff7ed"
+    text: "#451a03"
+    muted: "#9a6b4e"
+    surface: "#fed7aa"
+    border: "#fdba74"
+    heading: "#451a03"
+    link: "#be123c"
+    link_hover: "#c2410c"
+    nav_link: "#fff7ed"
+    nav_link_hover: "#ffffff"
+    footer_bg: "#7c1d2f"
+    must_reads_bg: "#7c1d2f"
+    hero_title: "#fff7ed"
+    must_reads_title: "#fff7ed"
+    article_hero_title: "#fff7ed"
+    article_hero_meta: "#fdba74"
+    feed_title: "#451a03"
+    feed_desc: "#7c2d12"
+    feed_date: "#9a6b4e"
+    prose_heading: "#451a03"
+    prose_body: "#7c2d12"
+    category_header_text: "#fff7ed"
+    subscribe_heading: "#fff7ed"
+    footer_text: "#fed7aa"
+    footer_heading: "#fff7ed"
+    footer_link: "#fed7aa"
+    footer_link_hover: "#ffffff"
+    header_bg_gradient: "linear-gradient(135deg, #7c1d2f 0%, #be123c 35%, #c2410c
+      70%, #c2410c 100%)"
+    subscribe_bg_gradient: "linear-gradient(135deg, #831843 0%, #be123c 50%, #c2410c 100%)"
+    footer_bg_gradient: "linear-gradient(180deg, #be123c 0%, #831843 50%, #1f0408 100%)"
+    must_reads_bg_gradient: "linear-gradient(90deg, #c2410c 0%, #be123c 50%, #9d174d 100%)"
+    hero_overlay_gradient: linear-gradient(180deg, transparent 0%,
+      rgba(249,115,22,0.1) 45%, rgba(249,115,22,0.35) 80%, rgba(124,29,47,0.82)
+      100%)
+  logo_height: 52
+  menu_item_font_size: 14
+  fonts:
+    heading: Bebas Neue
+    body: Poppins
+  logo: /assets/logo.png
+  favicon: /assets/favicon.png
+tracking:
+  ga4: G-C0N2RP930C
