@@ -1,0 +1,190 @@
+domain: catsfavorites.com
+active: true
+author: Ben Bennett
+brief:
+  audiences:
+    - Pet owners
+  audience_type_ids:
+    - 6a0079411104bbff809b80dd
+  tone: Warm, caring and fun
+  article_types:
+    listicle: 40
+    standard: 30
+    how-to: 20
+    review: 10
+  topics:
+    - Cat Care
+    - Cat Food & Nutrition
+    - Cat Behavior
+    - Cat Breeds
+    - Cat Toys & Gear
+  theme: "A friendly guide for cat lovers: cat care, food and nutrition, behavior,
+    breeds, and the best toys and gear."
+  topics_v2:
+    - name: Cat Care
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7dcb
+          - 6a00793e1104bbff809b7dd7
+          - 6a00793e1104bbff809b7dd9
+          - 6a00793d1104bbff809b7c59
+        tag_ids:
+          - 6a044ced86fcaaeb5bc838a5
+          - 6a0b340bac596b621e93560f
+          - 6a0fdd2116f23264031d79eb
+          - 6a06a28afebc8d8d1c2ca45e
+          - 6a0fdf5016f23264031d7a05
+          - 6a0fdfa116f23264031d7a29
+          - 6a1831f80fc9210eaf31ab3b
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Tuesday
+    - name: Cat Food & Nutrition
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7dcb
+          - 6a00793e1104bbff809b7dd9
+          - 6a00793e1104bbff809b7dd7
+        tag_ids:
+          - 6a044ced86fcaaeb5bc838a5
+          - 6a0b340bac596b621e93560f
+          - 6a0fdd2116f23264031d79eb
+          - 6a0fdf5016f23264031d7a05
+          - 6a034da986fcaaeb5bc834e7
+          - 6a191a081e60b3e9a2208643
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Tuesday
+    - name: Cat Behavior
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7dcb
+        tag_ids:
+          - 6a044ced86fcaaeb5bc838a5
+          - 6a0fdfa116f23264031d7a29
+          - 6a0b340bac596b621e93560f
+          - 6a0fdd2116f23264031d79eb
+          - 6a0fdd4616f23264031d79fd
+          - 6a0b340bac596b621e935609
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Tuesday
+    - name: Cat Breeds
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7dcb
+          - 6a00793d1104bbff809b7c59
+        tag_ids:
+          - 6a044ced86fcaaeb5bc838a5
+          - 6a0b340bac596b621e93560f
+          - 6a0fdd2116f23264031d79eb
+          - 6a0fdfa116f23264031d7a29
+          - 6a0fdf5016f23264031d7a05
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Tuesday
+    - name: Cat Toys & Gear
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7dcb
+          - 6a00793e1104bbff809b7dd9
+          - 6a00793d1104bbff809b7c59
+        tag_ids:
+          - 6a044ced86fcaaeb5bc838a5
+          - 6a0b340bac596b621e93560f
+          - 6a2515e640722bf12ccf991d
+          - 6ac7908064df7692b392c1c8
+          - 6ac792c1ce7701ccb2411f8c
+          - 6a0fdd2116f23264031d79eb
+          - 6a0fdfa116f23264031d7a29
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Tuesday
+  seo_keywords_focus: []
+  content_guidelines:
+    - A general cat-care site. Never present it as a shop.
+  image_guidelines: null
+  vertical: Pets
+  vertical_id: 6a00793d1104bbff809b7c59
+  review_percentage: 5
+  schedule:
+    articles_per_day: 1
+    preferred_days:
+      - Tuesday
+    preferred_time: 10:00
+groups:
+  - ready
+iab_vertical_code: null
+layout:
+  hero:
+    enabled: true
+    count: 4
+  must_reads:
+    enabled: true
+    count: 5
+  whats_new:
+    enabled: true
+    count: 4
+  more_on:
+    enabled: true
+    page_size: 8
+  sidebar_topics:
+    auto: true
+    explicit: []
+  load_more:
+    page_size: 4
+scripts_vars: null
+site_name: Cat's Favorites
+site_tagline: null
+theme:
+  base: mocha
+  colors:
+    primary: "#3d2817"
+    accent: "#7a4a1f"
+    background: "#f4ede4"
+    secondary: "#f4ede4"
+    text: "#2a1810"
+    muted: "#7a6555"
+    surface: "#ebe2d4"
+    border: "#d6c9b6"
+    heading: "#2a1810"
+    link: "#3d2817"
+    link_hover: "#7a4a1f"
+    nav_link: "#f4ede4"
+    nav_link_hover: "#d9b890"
+    footer_bg: "#2a1810"
+    must_reads_bg: "#2a1810"
+    hero_title: "#f4ede4"
+    must_reads_title: "#f4ede4"
+    article_hero_title: "#f4ede4"
+    article_hero_meta: "#b8a48f"
+    feed_title: "#2a1810"
+    feed_desc: "#3d2817"
+    feed_date: "#7a6555"
+    prose_heading: "#2a1810"
+    prose_body: "#3d2817"
+    category_header_text: "#f4ede4"
+    subscribe_heading: "#f4ede4"
+    footer_text: "#b8a48f"
+    footer_heading: "#f4ede4"
+    footer_link: "#b8a48f"
+    footer_link_hover: "#d9b890"
+  logo_height: 52
+  menu_item_font_size: 14
+  fonts:
+    heading: Lora
+    body: Source Sans 3
+  logo: /assets/logo.png
+  favicon: /assets/favicon.png
+tracking:
+  ga4: G-KH7JM23S2Q
