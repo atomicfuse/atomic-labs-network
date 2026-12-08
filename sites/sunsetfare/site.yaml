@@ -1,0 +1,180 @@
+domain: sunsetfare.com
+active: true
+author: Leo Kim
+brief:
+  audiences:
+    - Foodies
+  audience_type_ids:
+    - 6a0079411104bbff809b80db
+  tone: Warm, friendly and practical
+  article_types:
+    listicle: 40
+    standard: 30
+    how-to: 20
+    review: 10
+  topics:
+    - Easy Recipes
+    - Healthy Eating
+    - Desserts & Baking
+    - World Cuisine
+    - Kitchen Tips
+  theme: "Good food made simple: easy recipes, healthy eating, desserts and
+    baking, dishes from around the world and smart kitchen tips."
+  topics_v2:
+    - name: Easy Recipes
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7d13
+          - 6a00793e1104bbff809b7d1d
+          - 6a00793e1104bbff809b7d15
+        tag_ids:
+          - 6a042b0a86fcaaeb5bc83515
+          - 6a034da986fcaaeb5bc834e7
+          - 6a1402bf16f23264031d7c63
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Thursday
+          - Sunday
+    - name: Healthy Eating
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7d1d
+          - 6a00793e1104bbff809b7d13
+          - 6a00793d1104bbff809b7c41
+        tag_ids:
+          - 6a034da986fcaaeb5bc834e7
+          - 6a034d6286fcaaeb5bc834b1
+          - 6a042b0a86fcaaeb5bc83515
+          - 6a8af2847453cef62ce8950d
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Thursday
+          - Sunday
+    - name: Desserts & Baking
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7d15
+        tag_ids: []
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Thursday
+          - Sunday
+    - name: World Cuisine
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7d0f
+          - 6a00793e1104bbff809b7d13
+        tag_ids:
+          - 6a1831cb0fc9210eaf31ab24
+          - 6a1402b016f23264031d7c5b
+          - 6a184bc4454e8b9490eacb2d
+          - 6a1831e10fc9210eaf31ab30
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Thursday
+          - Sunday
+    - name: Kitchen Tips
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7d13
+          - 6a00793e1104bbff809b7d55
+          - 6a00793e1104bbff809b7d1d
+        tag_ids:
+          - 6ac79519ce7701ccb2411f98
+          - 6a8af2847453cef62ce8950d
+          - 6aed43f01123ffa4dd38fd5f
+          - 6a042b0a86fcaaeb5bc83515
+          - 6ac7908064df7692b392c1c8
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Thursday
+          - Sunday
+  seo_keywords_focus: []
+  content_guidelines:
+    - Family-friendly food content. No alcohol-focused articles.
+  image_guidelines: null
+  vertical: Food & Drink
+  vertical_id: 6a00793d1104bbff809b7c3e
+  review_percentage: 5
+  schedule:
+    articles_per_day: 1
+    preferred_days:
+      - Thursday
+      - Sunday
+    preferred_time: 10:00
+groups:
+  - ready
+iab_vertical_code: null
+layout:
+  hero:
+    enabled: true
+    count: 4
+  must_reads:
+    enabled: true
+    count: 5
+  whats_new:
+    enabled: true
+    count: 4
+  more_on:
+    enabled: true
+    page_size: 8
+  sidebar_topics:
+    auto: true
+    explicit: []
+  load_more:
+    page_size: 4
+scripts_vars: null
+site_name: Sunset Fare
+site_tagline: null
+theme:
+  base: warm
+  colors:
+    primary: "#7c2d12"
+    accent: "#ea580c"
+    background: "#fffbeb"
+    secondary: "#1c1917"
+    text: "#1c1917"
+    muted: "#78716c"
+    surface: "#fef3c7"
+    border: "#d6d3d1"
+    heading: "#1c1917"
+    link: "#7c2d12"
+    link_hover: "#ea580c"
+    nav_link: "#ffffff"
+    nav_link_hover: "#ea580c"
+    footer_bg: "#1c1917"
+    must_reads_bg: "#1c1917"
+    hero_title: "#ffffff"
+    must_reads_title: "#ffffff"
+    article_hero_title: "#ffffff"
+    article_hero_meta: "#78716c"
+    feed_title: "#1c1917"
+    feed_desc: "#1c1917"
+    feed_date: "#78716c"
+    prose_heading: "#1c1917"
+    prose_body: "#292524"
+    category_header_text: "#ffffff"
+    subscribe_heading: "#7c2d12"
+    footer_text: "#a8a29e"
+    footer_heading: "#ffffff"
+    footer_link: "#a8a29e"
+    footer_link_hover: "#ffffff"
+  logo_height: 52
+  menu_item_font_size: 14
+  fonts:
+    heading: Inter
+    body: Inter
+  logo: /assets/logo.png
+  favicon: /assets/favicon.png
+tracking:
+  ga4: G-TEKX0Z6HJ2
