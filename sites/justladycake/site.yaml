@@ -1,0 +1,163 @@
+domain: justladycake.com
+active: true
+author: Daniel Sanders
+brief:
+  audiences:
+    - Foodies
+  audience_type_ids:
+    - 6a0079411104bbff809b80db
+  tone: Sweet, cheerful and encouraging
+  article_types:
+    listicle: 40
+    standard: 30
+    how-to: 20
+    review: 10
+  topics:
+    - Cake Recipes
+    - Baking Tips
+    - Cake Decorating
+    - Party Treats
+    - Desserts
+  theme: "Everything sweet: cake recipes, baking tips, cake decorating ideas,
+    party treats and easy desserts for home bakers."
+  topics_v2:
+    - name: Cake Recipes
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7d15
+          - 6a00793e1104bbff809b7d13
+        tag_ids: []
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Monday
+          - Friday
+    - name: Baking Tips
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7d15
+          - 6a00793e1104bbff809b7d13
+        tag_ids: []
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Monday
+          - Friday
+    - name: Cake Decorating
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7d15
+        tag_ids: []
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Monday
+          - Friday
+    - name: Party Treats
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7d15
+          - 6a00793e1104bbff809b7d57
+          - 6a00793e1104bbff809b7e27
+          - 6a00793e1104bbff809b7ce1
+        tag_ids: []
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Monday
+          - Friday
+    - name: Desserts
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7d15
+        tag_ids: []
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Monday
+          - Friday
+  seo_keywords_focus: []
+  content_guidelines:
+    - A general home-baking site. Never present it as a bakery or shop, and
+      never offer to sell or take orders.
+  image_guidelines: null
+  vertical: Food & Drink
+  vertical_id: 6a00793d1104bbff809b7c3e
+  review_percentage: 5
+  schedule:
+    articles_per_day: 1
+    preferred_days:
+      - Monday
+      - Friday
+    preferred_time: 10:00
+groups:
+  - ready
+iab_vertical_code: null
+layout:
+  hero:
+    enabled: true
+    count: 4
+  must_reads:
+    enabled: true
+    count: 5
+  whats_new:
+    enabled: true
+    count: 4
+  more_on:
+    enabled: true
+    page_size: 8
+  sidebar_topics:
+    auto: true
+    explicit: []
+  load_more:
+    page_size: 4
+scripts_vars: null
+site_name: Just Lady Cake
+site_tagline: null
+theme:
+  base: rose_garden
+  colors:
+    primary: "#831843"
+    accent: "#9d174d"
+    background: "#fff7f9"
+    secondary: "#fff7f9"
+    text: "#3d1029"
+    muted: "#9d6f81"
+    surface: "#fce7ef"
+    border: "#f4d4df"
+    heading: "#3d1029"
+    link: "#831843"
+    link_hover: "#9d174d"
+    nav_link: "#fff7f9"
+    nav_link_hover: "#f9a8d4"
+    footer_bg: "#581c3b"
+    must_reads_bg: "#581c3b"
+    hero_title: "#fff7f9"
+    must_reads_title: "#fff7f9"
+    article_hero_title: "#fff7f9"
+    article_hero_meta: "#d4a3b8"
+    feed_title: "#3d1029"
+    feed_desc: "#5c2240"
+    feed_date: "#9d6f81"
+    prose_heading: "#3d1029"
+    prose_body: "#5c2240"
+    category_header_text: "#fff7f9"
+    subscribe_heading: "#fff7f9"
+    footer_text: "#d4a3b8"
+    footer_heading: "#fff7f9"
+    footer_link: "#d4a3b8"
+    footer_link_hover: "#f9a8d4"
+  logo_height: 52
+  menu_item_font_size: 14
+  fonts:
+    heading: Playfair Display
+    body: Lora
+  logo: /assets/logo.png
+  favicon: /assets/favicon.png
+tracking:
+  ga4: G-WEDT4F7RLQ
