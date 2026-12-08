@@ -1,0 +1,154 @@
+domain: fairesite.com
+active: true
+author: Sarah Price
+brief:
+  audiences:
+    - Creatives
+  audience_type_ids:
+    - 6a0079411104bbff809b8095
+  tone: Playful, curious and storytelling
+  article_types:
+    listicle: 40
+    standard: 30
+    how-to: 20
+    review: 10
+  topics:
+    - Festivals & Events
+    - History
+    - Fantasy & Folklore
+    - Costumes & Crafts
+  theme: "A fun guide to festivals and the past: fairs and events, history,
+    fantasy and folklore, costumes and crafts."
+  topics_v2:
+    - name: Festivals & Events
+      source:
+        type: filter
+        category_ids:
+          - 6a00793d1104bbff809b7c35
+          - 6a0079401104bbff809b7fd7
+          - 6a00793d1104bbff809b7c47
+          - 6a00793e1104bbff809b7cf7
+        tag_ids:
+          - 6a33be3f32676a5c75e45646
+          - 6a3c388dcbbe345bde11678c
+          - 6a8d1233e04b499a4e888c33
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Saturday
+    - name: History
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7cc1
+          - 6a00793e1104bbff809b7cc5
+        tag_ids:
+          - 6a14158a16f23264031d7d4a
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Saturday
+    - name: Fantasy & Folklore
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7dc5
+          - 6a0079401104bbff809b7fd7
+        tag_ids:
+          - 6a03386586fcaaeb5bc832f0
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Saturday
+    - name: Costumes & Crafts
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7cf9
+          - 6a00793e1104bbff809b7d2b
+          - 6a00793e1104bbff809b7d33
+          - 6a00793e1104bbff809b7d31
+        tag_ids: []
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Saturday
+  seo_keywords_focus: []
+  content_guidelines:
+    - Family-friendly. History and fantasy as fun stories; no war gore or
+      politics.
+  image_guidelines: null
+  vertical: Hobbies & Interests
+  vertical_id: 6a00793d1104bbff809b7c44
+  review_percentage: 5
+  schedule:
+    articles_per_day: 1
+    preferred_days:
+      - Saturday
+    preferred_time: 10:00
+groups:
+  - ready
+iab_vertical_code: null
+layout:
+  hero:
+    enabled: true
+    count: 4
+  must_reads:
+    enabled: true
+    count: 5
+  whats_new:
+    enabled: true
+    count: 4
+  more_on:
+    enabled: true
+    page_size: 8
+  sidebar_topics:
+    auto: true
+    explicit: []
+  load_more:
+    page_size: 4
+scripts_vars: null
+site_name: Faire Site
+site_tagline: null
+theme:
+  base: forest_night
+  colors:
+    primary: "#0a1410"
+    accent: "#ca8a04"
+    background: "#0f1d16"
+    secondary: "#0f1d16"
+    text: "#e4e9e2"
+    muted: "#a0afa3"
+    surface: "#162a1f"
+    border: "#1c3024"
+    heading: "#e4e9e2"
+    link: "#86b08a"
+    link_hover: "#facc15"
+    nav_link: "#e4e9e2"
+    nav_link_hover: "#facc15"
+    footer_bg: "#06100a"
+    must_reads_bg: "#162a1f"
+    hero_title: "#e4e9e2"
+    must_reads_title: "#e4e9e2"
+    article_hero_title: "#e4e9e2"
+    article_hero_meta: "#a0afa3"
+    feed_title: "#e4e9e2"
+    feed_desc: "#c8d2c5"
+    feed_date: "#a0afa3"
+    prose_heading: "#e4e9e2"
+    prose_body: "#c8d2c5"
+    category_header_text: "#e4e9e2"
+    subscribe_heading: "#0f1d16"
+    footer_text: "#a0afa3"
+    footer_heading: "#e4e9e2"
+    footer_link: "#a0afa3"
+    footer_link_hover: "#facc15"
+  logo_height: 52
+  menu_item_font_size: 14
+  fonts:
+    heading: Lora
+    body: Source Sans 3
+  logo: /assets/logo.png
+  favicon: /assets/favicon.png
+tracking:
+  ga4: G-VR0W0JF50T
