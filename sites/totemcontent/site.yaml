@@ -1,0 +1,191 @@
+domain: totemcontent.com
+active: true
+author: Ben Torres
+brief:
+  audiences:
+    - Social media users
+  audience_type_ids:
+    - 6a0079411104bbff809b80cd
+  tone: Fun, sharp and conversational
+  article_types:
+    listicle: 40
+    standard: 30
+    how-to: 20
+    review: 10
+  topics:
+    - Movies
+    - TV Shows
+    - Streaming
+    - Celebrities
+    - Viral Trends
+  theme: "Pop culture for everyone: movies, TV shows, streaming picks, celebrities
+    and the trends everyone is talking about."
+  topics_v2:
+    - name: Movies
+      source:
+        type: filter
+        category_ids:
+          - 6a0079401104bbff809b7fd9
+        tag_ids:
+          - 6a14488116f23264031d7fed
+          - 6a1417f816f23264031d7d70
+          - 6a37c7b7cbbe345bde1163b3
+          - 6a0435ac86fcaaeb5bc836f7
+          - 6a008aba2a0a294c696af843
+          - 6a37c7b9cbbe345bde1163bc
+          - 6a03386586fcaaeb5bc832f0
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Wednesday
+    - name: TV Shows
+      source:
+        type: filter
+        category_ids:
+          - 6a0079401104bbff809b7fdb
+          - 6a00793d1104bbff809b7c32
+        tag_ids:
+          - 6a0b1bfda53fcab94b364993
+          - 6a008aba2a0a294c696af843
+          - 6a04548486fcaaeb5bc83956
+          - 6a14488116f23264031d7fed
+          - 6a37c7b7cbbe345bde1163b3
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Wednesday
+    - name: Streaming
+      source:
+        type: filter
+        category_ids:
+          - 6a0079401104bbff809b7fdb
+          - 6a0079401104bbff809b7fd9
+          - 6a00793f1104bbff809b7f29
+        tag_ids:
+          - 6a008aba2a0a294c696af843
+          - 6a0b1bfda53fcab94b364993
+          - 6a14488116f23264031d7fed
+          - 6a37c7b7cbbe345bde1163b3
+          - 6a1417f816f23264031d7d70
+          - 6a04548486fcaaeb5bc83956
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Wednesday
+    - name: Celebrities
+      source:
+        type: filter
+        category_ids:
+          - 6a00793d1104bbff809b7c5f
+          - 6a00793e1104bbff809b7de3
+          - 6a00793e1104bbff809b7de7
+        tag_ids:
+          - 6a0b350dac596b621e935651
+          - 6a0b36b7ac596b621e935675
+          - 6a981f075fa61901da3eb392
+          - 6a0bca2816f23264031d77de
+          - 6a0b350eac596b621e935656
+          - 6a0bca0116f23264031d77d0
+          - 6a0b36c2ac596b621e93567e
+          - 6a0435ac86fcaaeb5bc836f7
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Wednesday
+    - name: Viral Trends
+      source:
+        type: filter
+        category_ids:
+          - 6a0079401104bbff809b8052
+          - 6a00793d1104bbff809b7c5f
+          - 6a00793e1104bbff809b7de9
+        tag_ids:
+          - 6a033ac586fcaaeb5bc8333f
+          - 6a0bca2816f23264031d77de
+          - 6a0b350eac596b621e935656
+          - 6a0b340bac596b621e935609
+          - 6a0b340bac596b621e93560c
+          - 6a033ab186fcaaeb5bc83333
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Wednesday
+  seo_keywords_focus: []
+  content_guidelines:
+    - Light entertainment only. No celebrity scandals involving crime, death or
+      politics.
+  image_guidelines: null
+  vertical: Pop Culture
+  vertical_id: 6a00793d1104bbff809b7c5f
+  review_percentage: 5
+  schedule:
+    articles_per_day: 1
+    preferred_days:
+      - Wednesday
+    preferred_time: 10:00
+groups:
+  - ready
+iab_vertical_code: null
+layout:
+  hero:
+    enabled: true
+    count: 4
+  must_reads:
+    enabled: true
+    count: 5
+  whats_new:
+    enabled: true
+    count: 4
+  more_on:
+    enabled: true
+    page_size: 8
+  sidebar_topics:
+    auto: true
+    explicit: []
+  load_more:
+    page_size: 4
+scripts_vars: null
+site_name: Totem Content
+site_tagline: null
+theme:
+  base: editorial_black
+  colors:
+    primary: "#18181b"
+    accent: "#be185d"
+    background: "#fafafa"
+    secondary: "#fafafa"
+    text: "#09090b"
+    muted: "#64748b"
+    surface: "#f4f4f5"
+    border: "#e4e4e7"
+    heading: "#09090b"
+    link: "#18181b"
+    link_hover: "#be185d"
+    nav_link: "#fafafa"
+    nav_link_hover: "#f472b6"
+    footer_bg: "#18181b"
+    must_reads_bg: "#18181b"
+    hero_title: "#fafafa"
+    must_reads_title: "#fafafa"
+    article_hero_title: "#fafafa"
+    article_hero_meta: "#a1a1aa"
+    feed_title: "#09090b"
+    feed_desc: "#27272a"
+    feed_date: "#71717a"
+    prose_heading: "#09090b"
+    prose_body: "#27272a"
+    category_header_text: "#fafafa"
+    subscribe_heading: "#fafafa"
+    footer_text: "#a1a1aa"
+    footer_heading: "#fafafa"
+    footer_link: "#a1a1aa"
+    footer_link_hover: "#f472b6"
+  logo_height: 52
+  menu_item_font_size: 14
+  fonts:
+    heading: Playfair Display
+    body: Inter
+  logo: /assets/logo.png
+  favicon: /assets/favicon.png
+tracking:
+  ga4: G-LDGZDP9XMN
