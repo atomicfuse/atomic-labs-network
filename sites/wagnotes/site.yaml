@@ -1,0 +1,200 @@
+domain: wagnotes.com
+active: true
+author: Lucas West
+brief:
+  audiences:
+    - Pet owners
+  audience_type_ids:
+    - 6a0079411104bbff809b80dd
+  tone: Friendly, upbeat and practical
+  article_types:
+    listicle: 40
+    standard: 30
+    how-to: 20
+    review: 10
+  topics:
+    - Dog Care
+    - Dog Training
+    - Dog Breeds
+    - Dog Health
+    - Dog Gear
+  theme: "Happy dogs, happy owners: dog care, training, breeds, health and the
+    best gear for every dog."
+  topics_v2:
+    - name: Dog Care
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7dcd
+          - 6a00793d1104bbff809b7c59
+          - 6a00793e1104bbff809b7dd7
+          - 6a00793e1104bbff809b7dd9
+        tag_ids:
+          - 6a044ced86fcaaeb5bc838a4
+          - 6a0fdd2116f23264031d79eb
+          - 6a0b340bac596b621e93560f
+          - 6a0fdf5016f23264031d7a05
+          - 6a06a28afebc8d8d1c2ca45e
+          - 6a0fdd2316f23264031d79ed
+          - 6a0fdfa116f23264031d7a29
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Monday
+          - Saturday
+    - name: Dog Training
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7dcd
+          - 6a00793d1104bbff809b7c59
+        tag_ids:
+          - 6a044ced86fcaaeb5bc838a4
+          - 6a0fdd2316f23264031d79ed
+          - 6a0fdd2116f23264031d79eb
+          - 6a0fdfa116f23264031d7a29
+          - 6a0b340bac596b621e93560f
+          - 6a0fe1bf16f23264031d7a3b
+          - 6ab5fc755b22be6773eca0be
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Monday
+          - Saturday
+    - name: Dog Breeds
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7dcd
+          - 6a00793d1104bbff809b7c59
+        tag_ids:
+          - 6a044ced86fcaaeb5bc838a4
+          - 6a0b340bac596b621e93560f
+          - 6a0fdd2116f23264031d79eb
+          - 6a0fdd2116f23264031d79e9
+          - 6a0fdd2316f23264031d79ed
+          - 6a0fdf5016f23264031d7a05
+          - 6a0fdfa116f23264031d7a29
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Monday
+          - Saturday
+    - name: Dog Health
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7dcd
+          - 6a00793e1104bbff809b7dd7
+          - 6a00793e1104bbff809b7dd9
+        tag_ids:
+          - 6a044ced86fcaaeb5bc838a4
+          - 6a0fdf5016f23264031d7a05
+          - 6a0fdd2116f23264031d79eb
+          - 6a0b340bac596b621e93560f
+          - 6a06a28afebc8d8d1c2ca45e
+          - 6a1831f80fc9210eaf31ab3c
+          - 6a0fdfa116f23264031d7a29
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Monday
+          - Saturday
+    - name: Dog Gear
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7dd9
+          - 6a00793e1104bbff809b7dcd
+        tag_ids:
+          - 6a044ced86fcaaeb5bc838a4
+          - 6a2515e640722bf12ccf991d
+          - 6a0b340bac596b621e93560f
+          - 6a06a28afebc8d8d1c2ca45e
+          - 6a0fdd2116f23264031d79eb
+          - 6a0fdd2316f23264031d79ed
+          - 6ac7908064df7692b392c1c8
+          - 6ac792c1ce7701ccb2411f8c
+      schedule:
+        articles_per_week: 1
+        preferred_days:
+          - Monday
+          - Saturday
+  seo_keywords_focus: []
+  content_guidelines: []
+  image_guidelines: null
+  vertical: Pets
+  vertical_id: 6a00793d1104bbff809b7c59
+  review_percentage: 5
+  schedule:
+    articles_per_day: 1
+    preferred_days:
+      - Monday
+      - Saturday
+    preferred_time: 10:00
+groups:
+  - ready
+iab_vertical_code: null
+layout:
+  hero:
+    enabled: true
+    count: 4
+  must_reads:
+    enabled: true
+    count: 5
+  whats_new:
+    enabled: true
+    count: 4
+  more_on:
+    enabled: true
+    page_size: 8
+  sidebar_topics:
+    auto: true
+    explicit: []
+  load_more:
+    page_size: 4
+scripts_vars: null
+site_name: Wag Notes
+site_tagline: null
+theme:
+  base: scandi
+  colors:
+    primary: "#1c1c1c"
+    accent: "#3a3a3a"
+    background: "#f5f3ef"
+    secondary: "#f5f3ef"
+    text: "#1c1c1c"
+    muted: "#a0a0a0"
+    surface: "#ebe8e2"
+    border: "#d6d2c9"
+    heading: "#1c1c1c"
+    link: "#1c1c1c"
+    link_hover: "#5a5a5a"
+    nav_link: "#f5f3ef"
+    nav_link_hover: "#d6d2c9"
+    footer_bg: "#1c1c1c"
+    must_reads_bg: "#1c1c1c"
+    hero_title: "#f5f3ef"
+    must_reads_title: "#f5f3ef"
+    article_hero_title: "#f5f3ef"
+    article_hero_meta: "#a0a0a0"
+    feed_title: "#1c1c1c"
+    feed_desc: "#2a2a2a"
+    feed_date: "#a0a0a0"
+    prose_heading: "#1c1c1c"
+    prose_body: "#2a2a2a"
+    category_header_text: "#f5f3ef"
+    subscribe_heading: "#f5f3ef"
+    footer_text: "#a0a0a0"
+    footer_heading: "#f5f3ef"
+    footer_link: "#a0a0a0"
+    footer_link_hover: "#f5f3ef"
+  logo_height: 52
+  menu_item_font_size: 14
+  fonts:
+    heading: Manrope
+    body: Manrope
+  logo: /assets/logo.png
+  favicon: /assets/favicon.png
+tracking:
+  ga4: G-Y7FCET7XWY
