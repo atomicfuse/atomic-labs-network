@@ -19,6 +19,25 @@ sites:
     vertical: Family and Relationships
     worker_pending_dns: false
     zone_id: a5e5c710ef2fa56f03b7a721a8216c51
+  - domain: bbsdoorgames
+    cf_apo: false
+    company: null
+    created_at: 2026-12-08T19:29:39.537Z
+    custom_domain: null
+    exclusivity: null
+    fixed_ad: false
+    ga_info: null
+    last_updated: 2026-12-08T19:29:39.537Z
+    ob_epid: null
+    pages_project: null
+    pages_subdomain: null
+    preview_url: https://atomic-site-worker-staging.accounts-4a8.workers.dev/?_atl_site=bbsdoorgames
+    saved_previews: null
+    site_id: "6758179537851"
+    staging_branch: staging/bbsdoorgames
+    status: Staging
+    vertical: Video Gaming
+    zone_id: null
   - domain: bestpaleosecrets
     cf_apo: false
     company: null
@@ -79,6 +98,25 @@ sites:
     vertical: Automotive
     worker_pending_dns: false
     zone_id: 40bfa87923bf32f7ae54ea1688b4e3e1
+  - domain: catsfavorites
+    cf_apo: false
+    company: null
+    created_at: 2026-12-08T19:21:29.420Z
+    custom_domain: null
+    exclusivity: null
+    fixed_ad: false
+    ga_info: null
+    last_updated: 2026-12-08T19:21:29.420Z
+    ob_epid: null
+    pages_project: null
+    pages_subdomain: null
+    preview_url: https://atomic-site-worker-staging.accounts-4a8.workers.dev/?_atl_site=catsfavorites
+    saved_previews: null
+    site_id: "6757689420121"
+    staging_branch: staging/catsfavorites
+    status: Staging
+    vertical: Pets
+    zone_id: null
   - domain: coffeeactually
     cf_apo: false
     company: null
@@ -99,6 +137,26 @@ sites:
     vertical: Food & Drink
     worker_pending_dns: false
     zone_id: a1759edd477839bb7a752e0ecb61f570
+  - domain: comebackradio
+    cf_apo: false
+    company: null
+    created_at: 2026-12-08T19:10:34.389Z
+    custom_domain: comebackradio.com
+    exclusivity: null
+    fixed_ad: false
+    ga_info: null
+    last_updated: 2026-12-08T20:05:41.430Z
+    ob_epid: null
+    pages_project: null
+    pages_subdomain: null
+    preview_url: https://atomic-site-worker-staging.accounts-4a8.workers.dev/?_atl_site=comebackradio
+    saved_previews: null
+    site_id: "6757034389277"
+    staging_branch: staging/comebackradio
+    status: Live
+    vertical: Entertainment
+    zone_id: 8dff24d362dbfc43d45fe7fbe7baeaa6
+    worker_pending_dns: false
   - domain: cost-edit
     cf_apo: false
     company: null
@@ -418,6 +476,25 @@ sites:
     vertical: Food & Drink
     worker_pending_dns: false
     zone_id: 5caf2d452d92f4e00b5df2e393eee9c3
+  - domain: fairesite
+    cf_apo: false
+    company: null
+    created_at: 2026-12-08T19:17:29.006Z
+    custom_domain: null
+    exclusivity: null
+    fixed_ad: false
+    ga_info: null
+    last_updated: 2026-12-08T19:17:29.006Z
+    ob_epid: null
+    pages_project: null
+    pages_subdomain: null
+    preview_url: https://atomic-site-worker-staging.accounts-4a8.workers.dev/?_atl_site=fairesite
+    saved_previews: null
+    site_id: "6757449006773"
+    staging_branch: staging/fairesite
+    status: Staging
+    vertical: Hobbies & Interests
+    zone_id: null
   - domain: fashionnewsbee
     cf_apo: false
     company: ATL
@@ -797,6 +874,25 @@ sites:
     vertical: Travel
     worker_pending_dns: false
     zone_id: 09d5991a0deeaa899f1d4673a503afb0
+  - domain: justladycake
+    cf_apo: false
+    company: null
+    created_at: 2026-12-08T19:19:13.755Z
+    custom_domain: null
+    exclusivity: null
+    fixed_ad: false
+    ga_info: null
+    last_updated: 2026-12-08T19:19:13.755Z
+    ob_epid: null
+    pages_project: null
+    pages_subdomain: null
+    preview_url: https://atomic-site-worker-staging.accounts-4a8.workers.dev/?_atl_site=justladycake
+    saved_previews: null
+    site_id: "6757553755720"
+    staging_branch: staging/justladycake
+    status: Staging
+    vertical: Food & Drink
+    zone_id: null
   - domain: keytalkscom
     cf_apo: false
     company: null
@@ -977,6 +1073,25 @@ sites:
     vertical: Technology & Computing
     worker_pending_dns: false
     zone_id: d0b77cca61b51acdf4828c12a9f0b19e
+  - domain: minorminor
+    cf_apo: false
+    company: null
+    created_at: 2026-12-08T19:24:07.485Z
+    custom_domain: null
+    exclusivity: null
+    fixed_ad: false
+    ga_info: null
+    last_updated: 2026-12-08T19:24:07.485Z
+    ob_epid: null
+    pages_project: null
+    pages_subdomain: null
+    preview_url: https://atomic-site-worker-staging.accounts-4a8.workers.dev/?_atl_site=minorminor
+    saved_previews: null
+    site_id: "6757847485131"
+    staging_branch: staging/minorminor
+    status: Staging
+    vertical: Entertainment
+    zone_id: null
   - domain: motor-primer
     cf_apo: false
     company: null
@@ -1437,6 +1552,25 @@ sites:
     vertical: Sports
     worker_pending_dns: false
     zone_id: 61dc1f5d027aff2ed7c41143e36d2f62
+  - domain: soulgumbo
+    cf_apo: false
+    company: null
+    created_at: 2026-12-08T19:25:46.112Z
+    custom_domain: null
+    exclusivity: null
+    fixed_ad: false
+    ga_info: null
+    last_updated: 2026-12-08T19:25:46.112Z
+    ob_epid: null
+    pages_project: null
+    pages_subdomain: null
+    preview_url: https://atomic-site-worker-staging.accounts-4a8.workers.dev/?_atl_site=soulgumbo
+    saved_previews: null
+    site_id: "6757946112947"
+    staging_branch: staging/soulgumbo
+    status: Staging
+    vertical: Entertainment
+    zone_id: null
   - domain: soundmana
     cf_apo: false
     company: null
@@ -1445,7 +1579,7 @@ sites:
     exclusivity: null
     fixed_ad: false
     ga_info: null
-    last_updated: 2026-12-06T13:07:07.215Z
+    last_updated: 2026-12-06T12:16:08.972Z
     ob_epid: null
     pages_project: null
     pages_subdomain: null
@@ -1577,6 +1711,25 @@ sites:
     vertical: Food & Drink
     zone_id: ce3e47023da89446b19a0c30de2a2fa2
     worker_pending_dns: false
+  - domain: sunsetfare
+    cf_apo: false
+    company: null
+    created_at: 2026-12-08T19:14:37.332Z
+    custom_domain: null
+    exclusivity: null
+    fixed_ad: false
+    ga_info: null
+    last_updated: 2026-12-08T19:14:37.332Z
+    ob_epid: null
+    pages_project: null
+    pages_subdomain: null
+    preview_url: https://atomic-site-worker-staging.accounts-4a8.workers.dev/?_atl_site=sunsetfare
+    saved_previews: null
+    site_id: "6757277332864"
+    staging_branch: staging/sunsetfare
+    status: Staging
+    vertical: Food & Drink
+    zone_id: null
   - domain: tastetrailjournal
     cf_apo: false
     company: null
@@ -1797,6 +1950,25 @@ sites:
     vertical: Entertainment
     zone_id: 9517b3450cd9d6fff08f6b8675f42580
     worker_pending_dns: false
+  - domain: totemcontent
+    cf_apo: false
+    company: null
+    created_at: 2026-12-08T19:12:28.190Z
+    custom_domain: null
+    exclusivity: null
+    fixed_ad: false
+    ga_info: null
+    last_updated: 2026-12-08T19:12:28.190Z
+    ob_epid: null
+    pages_project: null
+    pages_subdomain: null
+    preview_url: https://atomic-site-worker-staging.accounts-4a8.workers.dev/?_atl_site=totemcontent
+    saved_previews: null
+    site_id: "6757148190073"
+    staging_branch: staging/totemcontent
+    status: Staging
+    vertical: Pop Culture
+    zone_id: null
   - domain: travelbeautytips
     cf_apo: false
     company: ATL
@@ -1957,6 +2129,25 @@ sites:
     vertical: Entertainment
     worker_pending_dns: false
     zone_id: c675eae76187dc37f3485d6607a4e2e5
+  - domain: wagnotes
+    cf_apo: false
+    company: null
+    created_at: 2026-12-08T19:27:54.432Z
+    custom_domain: null
+    exclusivity: null
+    fixed_ad: false
+    ga_info: null
+    last_updated: 2026-12-08T19:27:54.432Z
+    ob_epid: null
+    pages_project: null
+    pages_subdomain: null
+    preview_url: https://atomic-site-worker-staging.accounts-4a8.workers.dev/?_atl_site=wagnotes
+    saved_previews: null
+    site_id: "6758074432681"
+    staging_branch: staging/wagnotes
+    status: Staging
+    vertical: Pets
+    zone_id: null
   - domain: weather-side-kick
     cf_apo: false
     company: null
@@ -2097,196 +2288,6 @@ sites:
     vertical: Food & Drink
     zone_id: 99ae10b3318a3dd44e9b2ee07b9a4b4c
     worker_pending_dns: false
-  - domain: comebackradio
-    company: null
-    vertical: Entertainment
-    status: Staging
-    site_id: "6757034389277"
-    exclusivity: null
-    ob_epid: null
-    ga_info: null
-    cf_apo: false
-    fixed_ad: false
-    last_updated: 2026-12-08T19:10:34.389Z
-    created_at: 2026-12-08T19:10:34.389Z
-    pages_project: null
-    pages_subdomain: null
-    zone_id: null
-    staging_branch: staging/comebackradio
-    preview_url: https://atomic-site-worker-staging.accounts-4a8.workers.dev/?_atl_site=comebackradio
-    saved_previews: null
-    custom_domain: null
-  - domain: totemcontent
-    company: null
-    vertical: Pop Culture
-    status: Staging
-    site_id: "6757148190073"
-    exclusivity: null
-    ob_epid: null
-    ga_info: null
-    cf_apo: false
-    fixed_ad: false
-    last_updated: 2026-12-08T19:12:28.190Z
-    created_at: 2026-12-08T19:12:28.190Z
-    pages_project: null
-    pages_subdomain: null
-    zone_id: null
-    staging_branch: staging/totemcontent
-    preview_url: https://atomic-site-worker-staging.accounts-4a8.workers.dev/?_atl_site=totemcontent
-    saved_previews: null
-    custom_domain: null
-  - domain: sunsetfare
-    company: null
-    vertical: Food & Drink
-    status: Staging
-    site_id: "6757277332864"
-    exclusivity: null
-    ob_epid: null
-    ga_info: null
-    cf_apo: false
-    fixed_ad: false
-    last_updated: 2026-12-08T19:14:37.332Z
-    created_at: 2026-12-08T19:14:37.332Z
-    pages_project: null
-    pages_subdomain: null
-    zone_id: null
-    staging_branch: staging/sunsetfare
-    preview_url: https://atomic-site-worker-staging.accounts-4a8.workers.dev/?_atl_site=sunsetfare
-    saved_previews: null
-    custom_domain: null
-  - domain: fairesite
-    company: null
-    vertical: Hobbies & Interests
-    status: Staging
-    site_id: "6757449006773"
-    exclusivity: null
-    ob_epid: null
-    ga_info: null
-    cf_apo: false
-    fixed_ad: false
-    last_updated: 2026-12-08T19:17:29.006Z
-    created_at: 2026-12-08T19:17:29.006Z
-    pages_project: null
-    pages_subdomain: null
-    zone_id: null
-    staging_branch: staging/fairesite
-    preview_url: https://atomic-site-worker-staging.accounts-4a8.workers.dev/?_atl_site=fairesite
-    saved_previews: null
-    custom_domain: null
-  - domain: justladycake
-    company: null
-    vertical: Food & Drink
-    status: Staging
-    site_id: "6757553755720"
-    exclusivity: null
-    ob_epid: null
-    ga_info: null
-    cf_apo: false
-    fixed_ad: false
-    last_updated: 2026-12-08T19:19:13.755Z
-    created_at: 2026-12-08T19:19:13.755Z
-    pages_project: null
-    pages_subdomain: null
-    zone_id: null
-    staging_branch: staging/justladycake
-    preview_url: https://atomic-site-worker-staging.accounts-4a8.workers.dev/?_atl_site=justladycake
-    saved_previews: null
-    custom_domain: null
-  - domain: catsfavorites
-    company: null
-    vertical: Pets
-    status: Staging
-    site_id: "6757689420121"
-    exclusivity: null
-    ob_epid: null
-    ga_info: null
-    cf_apo: false
-    fixed_ad: false
-    last_updated: 2026-12-08T19:21:29.420Z
-    created_at: 2026-12-08T19:21:29.420Z
-    pages_project: null
-    pages_subdomain: null
-    zone_id: null
-    staging_branch: staging/catsfavorites
-    preview_url: https://atomic-site-worker-staging.accounts-4a8.workers.dev/?_atl_site=catsfavorites
-    saved_previews: null
-    custom_domain: null
-  - domain: minorminor
-    company: null
-    vertical: Entertainment
-    status: Staging
-    site_id: "6757847485131"
-    exclusivity: null
-    ob_epid: null
-    ga_info: null
-    cf_apo: false
-    fixed_ad: false
-    last_updated: 2026-12-08T19:24:07.485Z
-    created_at: 2026-12-08T19:24:07.485Z
-    pages_project: null
-    pages_subdomain: null
-    zone_id: null
-    staging_branch: staging/minorminor
-    preview_url: https://atomic-site-worker-staging.accounts-4a8.workers.dev/?_atl_site=minorminor
-    saved_previews: null
-    custom_domain: null
-  - domain: soulgumbo
-    company: null
-    vertical: Entertainment
-    status: Staging
-    site_id: "6757946112947"
-    exclusivity: null
-    ob_epid: null
-    ga_info: null
-    cf_apo: false
-    fixed_ad: false
-    last_updated: 2026-12-08T19:25:46.112Z
-    created_at: 2026-12-08T19:25:46.112Z
-    pages_project: null
-    pages_subdomain: null
-    zone_id: null
-    staging_branch: staging/soulgumbo
-    preview_url: https://atomic-site-worker-staging.accounts-4a8.workers.dev/?_atl_site=soulgumbo
-    saved_previews: null
-    custom_domain: null
-  - domain: wagnotes
-    company: null
-    vertical: Pets
-    status: Staging
-    site_id: "6758074432681"
-    exclusivity: null
-    ob_epid: null
-    ga_info: null
-    cf_apo: false
-    fixed_ad: false
-    last_updated: 2026-12-08T19:27:54.432Z
-    created_at: 2026-12-08T19:27:54.432Z
-    pages_project: null
-    pages_subdomain: null
-    zone_id: null
-    staging_branch: staging/wagnotes
-    preview_url: https://atomic-site-worker-staging.accounts-4a8.workers.dev/?_atl_site=wagnotes
-    saved_previews: null
-    custom_domain: null
-  - domain: bbsdoorgames
-    company: null
-    vertical: Video Gaming
-    status: Staging
-    site_id: "6758179537851"
-    exclusivity: null
-    ob_epid: null
-    ga_info: null
-    cf_apo: false
-    fixed_ad: false
-    last_updated: 2026-12-08T19:29:39.537Z
-    created_at: 2026-12-08T19:29:39.537Z
-    pages_project: null
-    pages_subdomain: null
-    zone_id: null
-    staging_branch: staging/bbsdoorgames
-    preview_url: https://atomic-site-worker-staging.accounts-4a8.workers.dev/?_atl_site=bbsdoorgames
-    saved_previews: null
-    custom_domain: null
 deleted:
   - domain: chaibeseret
     cf_apo: false
@@ -2326,9 +2327,3 @@ deleted:
     status: deleted
     vertical: Travel
     zone_id: null
-history:
-  - domain: geektones
-    custom_domain: geektones.com
-    company: null
-    vertical: Hobbies & Interests
-    permanently_deleted_at: 2026-12-07T09:28:38.828Z
