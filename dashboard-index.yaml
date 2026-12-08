@@ -106,7 +106,7 @@ sites:
     exclusivity: null
     fixed_ad: false
     ga_info: null
-    last_updated: 2026-12-08T20:11:52.924Z
+    last_updated: 2026-12-08T19:21:29.420Z
     ob_epid: null
     pages_project: null
     pages_subdomain: null
@@ -1080,11 +1080,11 @@ sites:
     cf_apo: false
     company: null
     created_at: 2026-12-08T19:24:07.485Z
-    custom_domain: null
+    custom_domain: minorminor.com
     exclusivity: null
     fixed_ad: false
     ga_info: null
-    last_updated: 2026-12-08T19:24:07.485Z
+    last_updated: 2026-12-08T20:13:08.356Z
     ob_epid: null
     pages_project: null
     pages_subdomain: null
@@ -1092,9 +1092,10 @@ sites:
     saved_previews: null
     site_id: "6757847485131"
     staging_branch: staging/minorminor
-    status: Staging
+    status: Live
     vertical: Entertainment
-    zone_id: null
+    zone_id: 3f8145941c2a8fb7c84dbe45250ef2a3
+    worker_pending_dns: false
   - domain: motor-primer
     cf_apo: false
     company: null
