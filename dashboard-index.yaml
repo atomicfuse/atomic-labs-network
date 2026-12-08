@@ -145,7 +145,7 @@ sites:
     exclusivity: null
     fixed_ad: false
     ga_info: null
-    last_updated: 2026-12-08T20:05:41.430Z
+    last_updated: 2026-12-08T19:10:34.389Z
     ob_epid: null
     pages_project: null
     pages_subdomain: null
@@ -1954,11 +1954,11 @@ sites:
     cf_apo: false
     company: null
     created_at: 2026-12-08T19:12:28.190Z
-    custom_domain: null
+    custom_domain: totemcontent.com
     exclusivity: null
     fixed_ad: false
     ga_info: null
-    last_updated: 2026-12-08T19:12:28.190Z
+    last_updated: 2026-12-08T20:06:58.301Z
     ob_epid: null
     pages_project: null
     pages_subdomain: null
@@ -1966,9 +1966,10 @@ sites:
     saved_previews: null
     site_id: "6757148190073"
     staging_branch: staging/totemcontent
-    status: Staging
+    status: Live
     vertical: Pop Culture
-    zone_id: null
+    zone_id: 6e912e68b1b90e1c6ae4d015cf3592b3
+    worker_pending_dns: false
   - domain: travelbeautytips
     cf_apo: false
     company: ATL
