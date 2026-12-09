@@ -18,8 +18,7 @@ brief:
     - Streaming
     - Celebrities
     - Viral Trends
-  theme: "Pop culture for everyone: movies, TV shows, streaming picks, celebrities
-    and the trends everyone is talking about."
+  theme: "Pop culture for everyone: movies, TV shows, streaming picks, celebrities and the trends everyone is talking about."
   topics_v2:
     - name: Movies
       source:
@@ -112,8 +111,7 @@ brief:
           - Wednesday
   seo_keywords_focus: []
   content_guidelines:
-    - Light entertainment only. No celebrity scandals involving crime, death or
-      politics.
+    - Light entertainment only. No celebrity scandals involving crime, death or politics.
   image_guidelines: null
   vertical: Pop Culture
   vertical_id: 6a00793d1104bbff809b7c5f
@@ -180,12 +178,13 @@ theme:
     footer_heading: "#fafafa"
     footer_link: "#a1a1aa"
     footer_link_hover: "#f472b6"
-  logo_height: 52
-  menu_item_font_size: 14
+  logo_height: 62
+  menu_item_font_size: 15
   fonts:
     heading: Playfair Display
     body: Inter
   logo: /assets/logo.png
   favicon: /assets/favicon.png
+  logo_height_footer: 76
 tracking:
   ga4: G-LDGZDP9XMN
