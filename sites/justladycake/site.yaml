@@ -18,8 +18,7 @@ brief:
     - Cake Decorating
     - Party Treats
     - Desserts
-  theme: "Everything sweet: cake recipes, baking tips, cake decorating ideas,
-    party treats and easy desserts for home bakers."
+  theme: "Everything sweet: cake recipes, baking tips, cake decorating ideas, party treats and easy desserts for home bakers."
   topics_v2:
     - name: Cake Recipes
       source:
@@ -83,8 +82,7 @@ brief:
           - Friday
   seo_keywords_focus: []
   content_guidelines:
-    - A general home-baking site. Never present it as a bakery or shop, and
-      never offer to sell or take orders.
+    - A general home-baking site. Never present it as a bakery or shop, and never offer to sell or take orders.
   image_guidelines: null
   vertical: Food & Drink
   vertical_id: 6a00793d1104bbff809b7c3e
@@ -152,12 +150,13 @@ theme:
     footer_heading: "#fff7f9"
     footer_link: "#d4a3b8"
     footer_link_hover: "#f9a8d4"
-  logo_height: 52
-  menu_item_font_size: 14
+  logo_height: 62
+  menu_item_font_size: 15
   fonts:
     heading: Playfair Display
     body: Lora
   logo: /assets/logo.png
   favicon: /assets/favicon.png
+  logo_height_footer: 76
 tracking:
   ga4: G-WEDT4F7RLQ
