@@ -18,8 +18,7 @@ brief:
     - Dog Breeds
     - Dog Health
     - Dog Gear
-  theme: "Happy dogs, happy owners: dog care, training, breeds, health and the
-    best gear for every dog."
+  theme: "Happy dogs, happy owners: dog care, training, breeds, health and the best gear for every dog."
   topics_v2:
     - name: Dog Care
       source:
@@ -189,12 +188,13 @@ theme:
     footer_heading: "#f5f3ef"
     footer_link: "#a0a0a0"
     footer_link_hover: "#f5f3ef"
-  logo_height: 52
-  menu_item_font_size: 14
+  logo_height: 62
+  menu_item_font_size: 15
   fonts:
     heading: Manrope
     body: Manrope
   logo: /assets/logo.png
   favicon: /assets/favicon.png
+  logo_height_footer: 76
 tracking:
   ga4: G-Y7FCET7XWY
