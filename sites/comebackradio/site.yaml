@@ -18,8 +18,7 @@ brief:
     - Artists & Albums
     - Radio & Podcasts
     - Live Music & Tours
-  theme: "Music for every generation: music news, classic hits, artists and
-    albums, radio and podcasts, concerts and festivals."
+  theme: "Music for every generation: music news, classic hits, artists and albums, radio and podcasts, concerts and festivals."
   topics_v2:
     - name: Music News
       source:
@@ -172,20 +171,18 @@ theme:
     footer_heading: "#fff7ed"
     footer_link: "#fed7aa"
     footer_link_hover: "#ffffff"
-    header_bg_gradient: "linear-gradient(135deg, #7c1d2f 0%, #be123c 35%, #c2410c
-      70%, #c2410c 100%)"
+    header_bg_gradient: "linear-gradient(135deg, #7c1d2f 0%, #be123c 35%, #c2410c 70%, #c2410c 100%)"
     subscribe_bg_gradient: "linear-gradient(135deg, #831843 0%, #be123c 50%, #c2410c 100%)"
     footer_bg_gradient: "linear-gradient(180deg, #be123c 0%, #831843 50%, #1f0408 100%)"
     must_reads_bg_gradient: "linear-gradient(90deg, #c2410c 0%, #be123c 50%, #9d174d 100%)"
-    hero_overlay_gradient: linear-gradient(180deg, transparent 0%,
-      rgba(249,115,22,0.1) 45%, rgba(249,115,22,0.35) 80%, rgba(124,29,47,0.82)
-      100%)
-  logo_height: 52
-  menu_item_font_size: 14
+    hero_overlay_gradient: linear-gradient(180deg, transparent 0%, rgba(249,115,22,0.1) 45%, rgba(249,115,22,0.35) 80%, rgba(124,29,47,0.82) 100%)
+  logo_height: 56
+  menu_item_font_size: 15
   fonts:
     heading: Bebas Neue
     body: Poppins
   logo: /assets/logo.png
   favicon: /assets/favicon.png
+  logo_height_footer: 76
 tracking:
   ga4: G-C0N2RP930C
