@@ -18,8 +18,7 @@ brief:
     - Cat Behavior
     - Cat Breeds
     - Cat Toys & Gear
-  theme: "A friendly guide for cat lovers: cat care, food and nutrition, behavior,
-    breeds, and the best toys and gear."
+  theme: "A friendly guide for cat lovers: cat care, food and nutrition, behavior, breeds, and the best toys and gear."
   topics_v2:
     - name: Cat Care
       source:
@@ -179,12 +178,13 @@ theme:
     footer_heading: "#f4ede4"
     footer_link: "#b8a48f"
     footer_link_hover: "#d9b890"
-  logo_height: 52
-  menu_item_font_size: 14
+  logo_height: 62
+  menu_item_font_size: 15
   fonts:
     heading: Lora
     body: Source Sans 3
   logo: /assets/logo.png
   favicon: /assets/favicon.png
+  logo_height_footer: 76
 tracking:
   ga4: G-KH7JM23S2Q
