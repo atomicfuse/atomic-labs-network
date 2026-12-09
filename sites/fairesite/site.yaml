@@ -17,8 +17,7 @@ brief:
     - History
     - Fantasy & Folklore
     - Costumes & Crafts
-  theme: "A fun guide to festivals and the past: fairs and events, history,
-    fantasy and folklore, costumes and crafts."
+  theme: "A fun guide to festivals and the past: fairs and events, history, fantasy and folklore, costumes and crafts."
   topics_v2:
     - name: Festivals & Events
       source:
@@ -75,8 +74,7 @@ brief:
           - Saturday
   seo_keywords_focus: []
   content_guidelines:
-    - Family-friendly. History and fantasy as fun stories; no war gore or
-      politics.
+    - Family-friendly. History and fantasy as fun stories; no war gore or politics.
   image_guidelines: null
   vertical: Hobbies & Interests
   vertical_id: 6a00793d1104bbff809b7c44
@@ -143,12 +141,13 @@ theme:
     footer_heading: "#e4e9e2"
     footer_link: "#a0afa3"
     footer_link_hover: "#facc15"
-  logo_height: 52
-  menu_item_font_size: 14
+  logo_height: 62
+  menu_item_font_size: 15
   fonts:
     heading: Lora
     body: Source Sans 3
   logo: /assets/logo.png
   favicon: /assets/favicon.png
+  logo_height_footer: 76
 tracking:
   ga4: G-VR0W0JF50T
