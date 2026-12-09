@@ -16,8 +16,7 @@ brief:
     - Music Production
     - Soundtracks
     - Asian Pop Culture
-  theme: "Indie culture for fans: indie music, anime, video game music, music
-    production tips and Japanese pop culture."
+  theme: "Indie culture for fans: indie music, anime, video game music, music production tips and Japanese pop culture."
   topics_v2:
     - name: Indie Music
       source:
@@ -163,12 +162,13 @@ theme:
     footer_heading: "#f0f3f8"
     footer_link: "#9aa3b8"
     footer_link_hover: "#e94560"
-  logo_height: 52
-  menu_item_font_size: 14
+  logo_height: 62
+  menu_item_font_size: 15
   fonts:
     heading: Manrope
     body: Inter
   logo: /assets/logo.png
   favicon: /assets/favicon.png
+  logo_height_footer: 76
 tracking:
   ga4: G-R17FHQM00J
