@@ -1,5 +1,532 @@
 [
   {
+    "timestamp": "2026-12-09T07:05:05.884Z",
+    "timezone": "EST",
+    "forced": false,
+    "sites": [
+      {
+        "domain": "dailywonderlab",
+        "status": "no_content",
+        "articlesCreated": 0,
+        "articlesRequested": 1,
+        "message": "All 1 item(s) checked were duplicates"
+      },
+      {
+        "domain": "scoopella",
+        "status": "success",
+        "articlesCreated": 2,
+        "articlesRequested": 2
+      },
+      {
+        "domain": "minorminor",
+        "status": "no_content",
+        "articlesCreated": 0,
+        "articlesRequested": 1,
+        "message": "All 8 item(s) checked were duplicates"
+      },
+      {
+        "domain": "game-drop-wire",
+        "status": "no_content",
+        "articlesCreated": 0,
+        "articlesRequested": 1,
+        "message": "All 3 item(s) checked were duplicates"
+      },
+      {
+        "domain": "sciencenotesdaily",
+        "status": "success",
+        "articlesCreated": 2,
+        "articlesRequested": 2
+      },
+      {
+        "domain": "popstorylab",
+        "status": "success",
+        "articlesCreated": 2,
+        "articlesRequested": 2
+      },
+      {
+        "domain": "gadgetskoala",
+        "status": "success",
+        "articlesCreated": 1,
+        "articlesRequested": 2
+      },
+      {
+        "domain": "decotricksworld",
+        "status": "success",
+        "articlesCreated": 2,
+        "articlesRequested": 2
+      },
+      {
+        "domain": "thetastebrief",
+        "status": "success",
+        "articlesCreated": 2,
+        "articlesRequested": 2
+      },
+      {
+        "domain": "hiddenstorydaily",
+        "status": "success",
+        "articlesCreated": 1,
+        "articlesRequested": 1
+      },
+      {
+        "domain": "roadsandviews",
+        "status": "success",
+        "articlesCreated": 2,
+        "articlesRequested": 2
+      },
+      {
+        "domain": "graffitipink",
+        "status": "success",
+        "articlesCreated": 1,
+        "articlesRequested": 1
+      },
+      {
+        "domain": "motorbriefdaily",
+        "status": "success",
+        "articlesCreated": 2,
+        "articlesRequested": 2
+      },
+      {
+        "domain": "bestpaleosecrets",
+        "status": "success",
+        "articlesCreated": 1,
+        "articlesRequested": 1
+      },
+      {
+        "domain": "soapboxclub",
+        "status": "success",
+        "articlesCreated": 1,
+        "articlesRequested": 1
+      },
+      {
+        "domain": "journeypeaks",
+        "status": "success",
+        "articlesCreated": 2,
+        "articlesRequested": 2
+      },
+      {
+        "domain": "totemcontent",
+        "status": "no_content",
+        "articlesCreated": 0,
+        "articlesRequested": 1,
+        "message": "All 20 item(s) checked were duplicates"
+      },
+      {
+        "domain": "gamerswiredaily",
+        "status": "success",
+        "articlesCreated": 2,
+        "articlesRequested": 2
+      },
+      {
+        "domain": "nflnewsinsider",
+        "status": "success",
+        "articlesCreated": 4,
+        "articlesRequested": 4
+      },
+      {
+        "domain": "storynewscorner",
+        "status": "success",
+        "articlesCreated": 1,
+        "articlesRequested": 1
+      },
+      {
+        "domain": "babyparenttrends",
+        "status": "success",
+        "articlesCreated": 2,
+        "articlesRequested": 2
+      },
+      {
+        "domain": "glazepost",
+        "status": "success",
+        "articlesCreated": 4,
+        "articlesRequested": 4
+      },
+      {
+        "domain": "paleobeasts",
+        "status": "success",
+        "articlesCreated": 2,
+        "articlesRequested": 2
+      },
+      {
+        "domain": "travelclearly",
+        "status": "success",
+        "articlesCreated": 2,
+        "articlesRequested": 2
+      },
+      {
+        "domain": "tastetrailjournal",
+        "status": "success",
+        "articlesCreated": 5,
+        "articlesRequested": 5
+      },
+      {
+        "domain": "decoratinglabs",
+        "status": "success",
+        "articlesCreated": 2,
+        "articlesRequested": 2
+      },
+      {
+        "domain": "foreverhealty",
+        "status": "success",
+        "articlesCreated": 2,
+        "articlesRequested": 2
+      }
+    ],
+    "skipped": [
+      {
+        "domain": "buzzsoaps",
+        "reason": "not a preferred day (Tuesday)"
+      },
+      {
+        "domain": "bbsdoorgames",
+        "reason": "not a preferred day (Sunday)"
+      },
+      {
+        "domain": "carsnewsmag",
+        "reason": "not a preferred day (Monday)"
+      },
+      {
+        "domain": "comebackradio",
+        "reason": "not a preferred day (Tuesday, Friday)"
+      },
+      {
+        "domain": "coffeeactually",
+        "reason": "not a preferred day (Tuesday)"
+      },
+      {
+        "domain": "cozysupper",
+        "reason": "not a preferred day (Friday)"
+      },
+      {
+        "domain": "catsfavorites",
+        "reason": "not a preferred day (Tuesday)"
+      },
+      {
+        "domain": "cost-edit",
+        "reason": "not a preferred day (Monday, Friday)"
+      },
+      {
+        "domain": "culturebriefdaily",
+        "reason": "not a preferred day (Tuesday)"
+      },
+      {
+        "domain": "culturesidenotes",
+        "reason": "not a preferred day (Monday)"
+      },
+      {
+        "domain": "dailybuzz",
+        "reason": "not a preferred day (Tuesday, Friday)"
+      },
+      {
+        "domain": "danatest",
+        "reason": "grid template"
+      },
+      {
+        "domain": "decoratingmom",
+        "reason": "not a preferred day (Sunday)"
+      },
+      {
+        "domain": "dinnermag",
+        "reason": "not a preferred day (Monday)"
+      },
+      {
+        "domain": "diydecorschool",
+        "reason": "not a preferred day (Thursday)"
+      },
+      {
+        "domain": "dramadispatch",
+        "reason": "not a preferred day (Thursday)"
+      },
+      {
+        "domain": "everydaytasting",
+        "reason": "not a preferred day (Monday, Friday)"
+      },
+      {
+        "domain": "dogslabs",
+        "reason": "not a preferred day (Thursday)"
+      },
+      {
+        "domain": "eznutritiontips",
+        "reason": "not a preferred day (Sunday)"
+      },
+      {
+        "domain": "fashionnewsbee",
+        "reason": "not a preferred day (Tuesday)"
+      },
+      {
+        "domain": "fairesite",
+        "reason": "not a preferred day (Saturday)"
+      },
+      {
+        "domain": "gamingnewsalley",
+        "reason": "not a preferred day (Monday)"
+      },
+      {
+        "domain": "geekytraveler",
+        "reason": "not a preferred day (Thursday)"
+      },
+      {
+        "domain": "geekystudios",
+        "reason": "not a preferred day (Tuesday)"
+      },
+      {
+        "domain": "giantsavings",
+        "reason": "not a preferred day (Sunday)"
+      },
+      {
+        "domain": "gigsfreaks",
+        "reason": "not a preferred day (Tuesday)"
+      },
+      {
+        "domain": "herbalexplorations",
+        "reason": "not a preferred day (Tuesday, Saturday)"
+      },
+      {
+        "domain": "how-nature-works",
+        "reason": "not a preferred day (Monday, Friday)"
+      },
+      {
+        "domain": "holywinecellars",
+        "reason": "not a preferred day (Thursday, Sunday)"
+      },
+      {
+        "domain": "homedecoracademy",
+        "reason": "not a preferred day (Monday, Friday)"
+      },
+      {
+        "domain": "hypezen",
+        "reason": "grid template"
+      },
+      {
+        "domain": "justladycake",
+        "reason": "not a preferred day (Monday, Friday)"
+      },
+      {
+        "domain": "lerabliere",
+        "reason": "not a preferred day (Tuesday, Thursday)"
+      },
+      {
+        "domain": "keytalkscom",
+        "reason": "not a preferred day (Monday, Friday)"
+      },
+      {
+        "domain": "lookuplorecom",
+        "reason": "not a preferred day (Monday, Friday)"
+      },
+      {
+        "domain": "medicalnewsalley",
+        "reason": "not a preferred day (Tuesday)"
+      },
+      {
+        "domain": "medicalnewscorner",
+        "reason": "not a preferred day (Monday)"
+      },
+      {
+        "domain": "miles-memo",
+        "reason": "not a preferred day (Monday, Friday)"
+      },
+      {
+        "domain": "milesandwords",
+        "reason": "not a preferred day (Sunday)"
+      },
+      {
+        "domain": "mindmedications",
+        "reason": "not a preferred day (Monday)"
+      },
+      {
+        "domain": "mindsbit",
+        "reason": "not a preferred day (Tuesday)"
+      },
+      {
+        "domain": "motor-primer",
+        "reason": "not a preferred day (Monday, Friday)"
+      },
+      {
+        "domain": "motorhubdaily",
+        "reason": "not a preferred day (Monday)"
+      },
+      {
+        "domain": "msmax",
+        "reason": "not a preferred day (Monday, Friday)"
+      },
+      {
+        "domain": "muvizz",
+        "reason": "not a preferred day (Monday)"
+      },
+      {
+        "domain": "pantry-crisp",
+        "reason": "not a preferred day (Monday, Friday)"
+      },
+      {
+        "domain": "newcarinv",
+        "reason": "not a preferred day (Monday, Thursday)"
+      },
+      {
+        "domain": "peekglow",
+        "reason": "not a preferred day (Monday)"
+      },
+      {
+        "domain": "popnewslanecom",
+        "reason": "not a preferred day (Thursday)"
+      },
+      {
+        "domain": "popnsnap",
+        "reason": "not a preferred day (Sunday)"
+      },
+      {
+        "domain": "qxnews",
+        "reason": "grid template"
+      },
+      {
+        "domain": "realpy",
+        "reason": "not a preferred day (Monday, Friday)"
+      },
+      {
+        "domain": "sciencenewsdesk",
+        "reason": "not a preferred day (Thursday)"
+      },
+      {
+        "domain": "sciencenewslab",
+        "reason": "not a preferred day (Monday)"
+      },
+      {
+        "domain": "sciencelogiclab",
+        "reason": "not a preferred day (Monday, Friday)"
+      },
+      {
+        "domain": "soundmana",
+        "reason": "not a preferred day (Friday)"
+      },
+      {
+        "domain": "starfellows",
+        "reason": "not a preferred day (Tuesday, Sunday)"
+      },
+      {
+        "domain": "soccernewsreports",
+        "reason": "not a preferred day (Monday)"
+      },
+      {
+        "domain": "soulgumbo",
+        "reason": "not a preferred day (Thursday)"
+      },
+      {
+        "domain": "storybuzzdaily",
+        "reason": "not a preferred day (Monday)"
+      },
+      {
+        "domain": "stroylab",
+        "reason": "not a preferred day (Tuesday)"
+      },
+      {
+        "domain": "sugarlicks",
+        "reason": "not a preferred day (Tuesday, Friday)"
+      },
+      {
+        "domain": "sunsetfare",
+        "reason": "not a preferred day (Thursday, Sunday)"
+      },
+      {
+        "domain": "stylenests",
+        "reason": "not a preferred day (Monday, Friday)"
+      },
+      {
+        "domain": "the-curiousky",
+        "reason": "not a preferred day (Monday, Friday)"
+      },
+      {
+        "domain": "the-trail-talk",
+        "reason": "not a preferred day (Monday, Friday)"
+      },
+      {
+        "domain": "the-next-detour",
+        "reason": "not a preferred day (Monday, Friday)"
+      },
+      {
+        "domain": "the-weather-why",
+        "reason": "not a preferred day (Monday, Friday)"
+      },
+      {
+        "domain": "thehauntedcannery",
+        "reason": "not a preferred day (Monday, Saturday)"
+      },
+      {
+        "domain": "thedailybuzzbrief",
+        "reason": "not a preferred day (Tuesday)"
+      },
+      {
+        "domain": "thewonderkeepers",
+        "reason": "not a preferred day (Thursday)"
+      },
+      {
+        "domain": "theroommuse",
+        "reason": "not a preferred day (Thursday)"
+      },
+      {
+        "domain": "todayspotlight",
+        "reason": "not a preferred day (Friday)"
+      },
+      {
+        "domain": "travelbeautytips",
+        "reason": "not a preferred day (Sunday)"
+      },
+      {
+        "domain": "trendscores",
+        "reason": "not a preferred day (Thursday)"
+      },
+      {
+        "domain": "tvshowbox",
+        "reason": "not a preferred day (Monday)"
+      },
+      {
+        "domain": "travelnights",
+        "reason": "not a preferred day (Tuesday)"
+      },
+      {
+        "domain": "tvshowsmag",
+        "reason": "not a preferred day (Tuesday)"
+      },
+      {
+        "domain": "useminds",
+        "reason": "not a preferred day (Monday)"
+      },
+      {
+        "domain": "viralsides",
+        "reason": "not a preferred day (Sunday)"
+      },
+      {
+        "domain": "weather-side-kick",
+        "reason": "not a preferred day (Monday, Friday)"
+      },
+      {
+        "domain": "wagnotes",
+        "reason": "not a preferred day (Monday, Saturday)"
+      },
+      {
+        "domain": "wineoceans",
+        "reason": "not a preferred day (Sunday)"
+      },
+      {
+        "domain": "womendivision",
+        "reason": "not a preferred day (Sunday)"
+      },
+      {
+        "domain": "wondernewslab",
+        "reason": "not a preferred day (Tuesday)"
+      },
+      {
+        "domain": "wtpop",
+        "reason": "not a preferred day (Sunday)"
+      },
+      {
+        "domain": "zestguide",
+        "reason": "not a preferred day (Monday)"
+      },
+      {
+        "domain": "yogaterritory",
+        "reason": "not a preferred day (Monday)"
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-08T07:03:55.342Z",
     "timezone": "EST",
     "forced": false,
@@ -16060,229 +16587,6 @@
       {
         "domain": "danatest",
         "reason": "grid template"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-09-28T06:01:51.877Z",
-    "timezone": "EST",
-    "forced": false,
-    "sites": [
-      {
-        "domain": "gamingnewsalley",
-        "status": "success",
-        "articlesCreated": 2,
-        "articlesRequested": 2
-      },
-      {
-        "domain": "soccernewsreports",
-        "status": "success",
-        "articlesCreated": 2,
-        "articlesRequested": 2
-      },
-      {
-        "domain": "mindmedications",
-        "status": "success",
-        "articlesCreated": 2,
-        "articlesRequested": 2
-      },
-      {
-        "domain": "carsnewsmag",
-        "status": "success",
-        "articlesCreated": 2,
-        "articlesRequested": 2
-      },
-      {
-        "domain": "muvizz",
-        "status": "success",
-        "articlesCreated": 2,
-        "articlesRequested": 2
-      },
-      {
-        "domain": "useminds",
-        "status": "success",
-        "articlesCreated": 2,
-        "articlesRequested": 2
-      },
-      {
-        "domain": "sciencenewslab",
-        "status": "success",
-        "articlesCreated": 2,
-        "articlesRequested": 2
-      },
-      {
-        "domain": "medicalnewscorner",
-        "status": "success",
-        "articlesCreated": 2,
-        "articlesRequested": 2
-      },
-      {
-        "domain": "hiddenstorydaily",
-        "status": "success",
-        "articlesCreated": 1,
-        "articlesRequested": 1
-      },
-      {
-        "domain": "yogaterritory",
-        "status": "success",
-        "articlesCreated": 2,
-        "articlesRequested": 2
-      },
-      {
-        "domain": "tvshowbox",
-        "status": "success",
-        "articlesCreated": 2,
-        "articlesRequested": 2
-      }
-    ],
-    "skipped": [
-      {
-        "domain": "babyparenttrends",
-        "reason": "not a preferred day (Wednesday)"
-      },
-      {
-        "domain": "buzzsoaps",
-        "reason": "not a preferred day (Tuesday)"
-      },
-      {
-        "domain": "cleanmotiondaily",
-        "reason": "not a preferred day (Wednesday)"
-      },
-      {
-        "domain": "coffeeactually",
-        "reason": "not a preferred day (Tuesday)"
-      },
-      {
-        "domain": "decoratinglabs",
-        "reason": "not a preferred day (Wednesday)"
-      },
-      {
-        "domain": "decoratingmom",
-        "reason": "not a preferred day (Sunday)"
-      },
-      {
-        "domain": "decotricksworld",
-        "reason": "not a preferred day (Wednesday)"
-      },
-      {
-        "domain": "diydecorschool",
-        "reason": "not a preferred day (Thursday)"
-      },
-      {
-        "domain": "dogslabs",
-        "reason": "not a preferred day (Thursday)"
-      },
-      {
-        "domain": "dramadispatch",
-        "reason": "not a preferred day (Thursday)"
-      },
-      {
-        "domain": "eznutritiontips",
-        "reason": "not a preferred day (Sunday)"
-      },
-      {
-        "domain": "fashionnewsbee",
-        "reason": "not a preferred day (Tuesday)"
-      },
-      {
-        "domain": "foreverhealty",
-        "reason": "not a preferred day (Wednesday)"
-      },
-      {
-        "domain": "gadgetskoala",
-        "reason": "not a preferred day (Wednesday)"
-      },
-      {
-        "domain": "gamerswiredaily",
-        "reason": "not a preferred day (Wednesday)"
-      },
-      {
-        "domain": "geekystudios",
-        "reason": "not a preferred day (Tuesday)"
-      },
-      {
-        "domain": "geekytraveler",
-        "reason": "not a preferred day (Thursday)"
-      },
-      {
-        "domain": "giantsavings",
-        "reason": "not a preferred day (Sunday)"
-      },
-      {
-        "domain": "gigsfreaks",
-        "reason": "not a preferred day (Tuesday)"
-      },
-      {
-        "domain": "journeypeaks",
-        "reason": "not a preferred day (Wednesday)"
-      },
-      {
-        "domain": "medicalnewsalley",
-        "reason": "not a preferred day (Tuesday)"
-      },
-      {
-        "domain": "milesandwords",
-        "reason": "not a preferred day (Sunday)"
-      },
-      {
-        "domain": "mindsbit",
-        "reason": "not a preferred day (Tuesday)"
-      },
-      {
-        "domain": "paleobeasts",
-        "reason": "not a preferred day (Wednesday)"
-      },
-      {
-        "domain": "popnsnap",
-        "reason": "not a preferred day (Sunday)"
-      },
-      {
-        "domain": "stroylab",
-        "reason": "not a preferred day (Tuesday)"
-      },
-      {
-        "domain": "thewonderkeepers",
-        "reason": "not a preferred day (Thursday)"
-      },
-      {
-        "domain": "travelbeautytips",
-        "reason": "not a preferred day (Sunday)"
-      },
-      {
-        "domain": "travelclearly",
-        "reason": "not a preferred day (Wednesday)"
-      },
-      {
-        "domain": "travelnights",
-        "reason": "not a preferred day (Tuesday)"
-      },
-      {
-        "domain": "trendscores",
-        "reason": "not a preferred day (Thursday)"
-      },
-      {
-        "domain": "tvshowsmag",
-        "reason": "not a preferred day (Tuesday)"
-      },
-      {
-        "domain": "viralsides",
-        "reason": "not a preferred day (Sunday)"
-      },
-      {
-        "domain": "wineoceans",
-        "reason": "not a preferred day (Sunday)"
-      },
-      {
-        "domain": "womendivision",
-        "reason": "not a preferred day (Sunday)"
-      },
-      {
-        "domain": "wtpop",
-        "reason": "not a preferred day (Sunday)"
-      },
-      {
-        "domain": "danatest",
-        "reason": "not a preferred day (Thursday)"
       }
     ]
   }
