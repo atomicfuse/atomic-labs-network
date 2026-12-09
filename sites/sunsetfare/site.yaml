@@ -18,8 +18,7 @@ brief:
     - Desserts & Baking
     - World Cuisine
     - Kitchen Tips
-  theme: "Good food made simple: easy recipes, healthy eating, desserts and
-    baking, dishes from around the world and smart kitchen tips."
+  theme: "Good food made simple: easy recipes, healthy eating, desserts and baking, dishes from around the world and smart kitchen tips."
   topics_v2:
     - name: Easy Recipes
       source:
@@ -169,12 +168,13 @@ theme:
     footer_heading: "#ffffff"
     footer_link: "#a8a29e"
     footer_link_hover: "#ffffff"
-  logo_height: 52
-  menu_item_font_size: 14
+  logo_height: 56
+  menu_item_font_size: 15
   fonts:
     heading: Inter
     body: Inter
   logo: /assets/logo.png
   favicon: /assets/favicon.png
+  logo_height_footer: 76
 tracking:
   ga4: G-TEKX0Z6HJ2
