@@ -18,8 +18,7 @@ brief:
     - Game Reviews
     - Gaming History
     - Indie Titles
-  theme: "For players who love games old and new: retro gaming, PC gaming,
-    reviews, gaming history and indie titles."
+  theme: "For players who love games old and new: retro gaming, PC gaming, reviews, gaming history and indie titles."
   topics_v2:
     - name: Retro Gaming
       source:
@@ -84,8 +83,7 @@ brief:
           - Sunday
   seo_keywords_focus: []
   content_guidelines:
-    - Family-friendly gaming coverage. No gambling, casino or loot-box betting
-      content.
+    - Family-friendly gaming coverage. No gambling, casino or loot-box betting content.
   image_guidelines: null
   vertical: Video Gaming
   vertical_id: 6a00793d1104bbff809b7c7d
@@ -156,14 +154,14 @@ theme:
     subscribe_bg_gradient: "linear-gradient(135deg, #14532d 0%, #16a34a 50%, #14532d 100%)"
     footer_bg_gradient: "linear-gradient(90deg, #020617 0%, #064e3b 50%, #020617 100%)"
     must_reads_bg_gradient: "linear-gradient(135deg, #020617 0%, #14532d 50%, #020617 100%)"
-    hero_overlay_gradient: linear-gradient(180deg, transparent 0%,
-      rgba(22,163,74,0.15) 50%, rgba(2,6,23,0.92) 100%)
-  logo_height: 52
-  menu_item_font_size: 14
+    hero_overlay_gradient: linear-gradient(180deg, transparent 0%, rgba(22,163,74,0.15) 50%, rgba(2,6,23,0.92) 100%)
+  logo_height: 62
+  menu_item_font_size: 15
   fonts:
     heading: Space Grotesk
     body: Source Sans 3
   logo: /assets/logo.png
   favicon: /assets/favicon.png
+  logo_height_footer: 76
 tracking:
   ga4: G-4EEQT50WNP
