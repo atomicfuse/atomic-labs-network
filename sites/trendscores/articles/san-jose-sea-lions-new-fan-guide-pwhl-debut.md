@@ -21,7 +21,7 @@ source_url: >-
 source_item_id: 6b1a3fe560fedb20ed45e214
 source_title: san jose sea lions
 generated_by: claude
-featuredImage: /assets/images/trendscores-general-article.webp
+featuredImage: /assets/images/san-jose-sea-lions-new-fan-guide-pwhl-debut.webp
 quality_score: 55
 score_breakdown:
   seo_quality: 62
@@ -39,6 +39,9 @@ quality_note: >-
 reading_time: 3
 topics:
   - Teams
+image_alt: >-
+  First-time hockey fan watches a packed arena from the lower bowl during a
+  women’s game.
 ---
 The San Jose Sea Lions played their PWHL debut at SAP Center, and Minnesota won it 3-1 in front of a record crowd, according to the league's own game recap. If you're just catching up on the team, this is the short version: what happened, why the crowd is the real story, and what to keep an eye on as the franchise finds its identity.
 
