@@ -21,7 +21,7 @@ source_url: >-
 source_item_id: 6b19eb9210c0bb514e7bcb01
 source_title: D'Andre Swift limited in Bears practice Wednesday
 generated_by: claude
-featuredImage: /assets/images/trendscores-general-article.webp
+featuredImage: /assets/images/dandre-swift-knee-limited-practice-bears-dolphins.webp
 quality_score: 60
 score_breakdown:
   seo_quality: 62
@@ -39,6 +39,9 @@ quality_note: >-
 reading_time: 4
 topics:
   - Standings
+image_alt: >-
+  Football helmet and ball sit beside an indoor practice field as a player
+  watches drills from the sideline.
 ---
 D'Andre Swift was limited in Chicago's practice on Wednesday with a knee injury, per NBC Sports, putting the Bears running back on the injury report ahead of Sunday's road game against the Dolphins. Limited is not out. It is, though, the first data point in a week of them, and you can use it to make sensible decisions instead of nervous ones.
 
