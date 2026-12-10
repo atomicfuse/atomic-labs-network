@@ -20,7 +20,7 @@ source_url: 'https://www.cbr.com/greatest-single-player-games-release-since-2010
 source_item_id: 6b124fdc444c59acb194f97c
 source_title: '10 Greatest Single-Player Games Release Since 2010, Ranked'
 generated_by: claude
-featuredImage: /assets/images/bbsdoorgames-general-article.webp
+featuredImage: /assets/images/standout-single-player-games-since-2010-ranked.webp
 quality_score: 73
 score_breakdown:
   seo_quality: 66
@@ -37,6 +37,9 @@ quality_note: >-
 reading_time: 3
 topics:
   - Game Reviews
+image_alt: >-
+  Game controller surrounded by five miniature worlds representing varied
+  single-player gaming experiences.
 ---
 CBR recently ranked the 10 greatest single-player games released since 2010, with Portal 2 and Hollow Knight named in its description as two of the standouts. We only have firm details on five names from that list: Undertale, Stardew Valley, Alien: Isolation, Clair Obscur: Expedition 33 and Hades. So that's what we're ranking, and we're not going to pretend to know the other five.
 
