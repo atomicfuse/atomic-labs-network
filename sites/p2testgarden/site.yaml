@@ -2,7 +2,8 @@ domain: p2testgarden
 site_name: P2 Test Garden
 site_tagline: Test site for the MCP, safe to delete
 author: Lucas Parker
-groups: []
+groups:
+  - ready
 active: true
 brief:
   audiences: []
@@ -61,8 +62,7 @@ brief:
   schedule:
     articles_per_day: 1
     preferred_days:
-      - Monday
-      - Wednesday
+      - Thursday
     preferred_time: 10:00
 theme:
   base: classic
@@ -86,7 +86,7 @@ theme:
     prose_heading: "#1a1a2e"
     prose_body: "#1a1a2e"
     category_header_text: "#ffffff"
-  logo_height: 62
+  logo_height: 56
   menu_item_font_size: 15
   logo_height_footer: 76
   fonts:
@@ -112,3 +112,5 @@ layout:
     explicit: []
   load_more:
     page_size: 4
+tracking:
+  ga4: G-TEST123456
