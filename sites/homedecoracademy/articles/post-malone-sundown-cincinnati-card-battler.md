@@ -20,7 +20,7 @@ source_url: >-
 source_item_id: 6b1b8a5d60fedb20ed45e36c
 source_title: Cincinnati developer unveils Post Malone collab at Game Awards
 generated_by: claude
-featuredImage: /assets/images/homedecoracademy-general-article.webp
+featuredImage: /assets/images/post-malone-sundown-cincinnati-card-battler.webp
 quality_score: 53
 score_breakdown:
   seo_quality: 55
@@ -39,6 +39,9 @@ reading_time: 2
 topics:
   - Budget-Friendly Makeovers
   - Thrifty Decor Finds
+image_alt: >-
+  Developers arrange sci-fi Western cards on a tactical grid in a bright indie
+  game studio.
 ---
 Post Malone's new game, **Sundown**, was unveiled at The Game Awards, and it was built with a small Cincinnati studio. Per Citybeat, local indie developer Gylee Games showed off the sci-fi Western tactical card game on one of the industry's biggest stages. Here's what's known about it, and why a decorating-minded site is paying attention.
 
