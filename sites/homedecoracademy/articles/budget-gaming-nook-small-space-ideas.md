@@ -19,7 +19,7 @@ source_url: 'https://www.wired.com/story/gta-vi-nearly-sweeps-the-game-awards/'
 source_item_id: 6b1b8a5d60fedb20ed45e36f
 source_title: ‘GTA VI’ Wins Game of the Year Because of Course It Does
 generated_by: claude
-featuredImage: /assets/images/homedecoracademy-general-article.webp
+featuredImage: /assets/images/budget-gaming-nook-small-space-ideas.webp
 quality_score: 81
 score_breakdown:
   seo_quality: 80
@@ -38,6 +38,9 @@ reading_time: 4
 topics:
   - Thrifty Decor Finds
   - Budget-Friendly Makeovers
+image_alt: >-
+  Compact gaming nook with a desk, monitor, warm lamp, and neatly arranged
+  budget-friendly decor.
 ---
 Gaming is in the spotlight this week. Per Wired, *GTA VI* took Game of the Year at The Game Awards, and plenty of people are likely thinking about how and where they play. You don't need a dedicated game room to enjoy a big new release. With a spare corner, a few inexpensive swaps, and about an afternoon, you can build a gaming nook that looks like part of your home instead of a pile of cables.
 
