@@ -1,0 +1,114 @@
+domain: p2testgarden
+site_name: P2 Test Garden
+site_tagline: Test site for the MCP, safe to delete
+author: Lucas Parker
+groups: []
+active: true
+brief:
+  audiences: []
+  tone: ""
+  article_types:
+    listicle: 40
+    standard: 30
+    how-to: 20
+    review: 10
+  topics:
+    - Balcony Gardening
+    - Houseplant Care
+    - Urban Composting
+    - Windowsill Herbs
+  topics_v2:
+    - name: Balcony Gardening
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7d4f
+          - 6a00793d1104bbff809b7c4a
+          - 6a00793e1104bbff809b7d63
+        tag_ids:
+          - 6a042b0a86fcaaeb5bc83515
+          - 6a13f95216f23264031d7b10
+    - name: Houseplant Care
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7d4f
+          - 6a00793d1104bbff809b7c4a
+          - 6a00793e1104bbff809b7d5f
+        tag_ids:
+          - 6a13f95216f23264031d7b10
+          - 6a042b0a86fcaaeb5bc83515
+    - name: Urban Composting
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7d4f
+          - 6a00793e1104bbff809b7e1b
+        tag_ids:
+          - 6a0bf43616f23264031d78de
+    - name: Windowsill Herbs
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7d4f
+          - 6a00793e1104bbff809b7d13
+        tag_ids: []
+  seo_keywords_focus: []
+  content_guidelines: []
+  vertical: Home & Garden
+  vertical_id: 6a00793d1104bbff809b7c4a
+  review_percentage: 5
+  schedule:
+    articles_per_day: 1
+    preferred_days:
+      - Monday
+      - Wednesday
+    preferred_time: 10:00
+theme:
+  base: classic
+  colors:
+    primary: "#1a1a2e"
+    accent: "#f4c542"
+    background: "#ffffff"
+    secondary: "#1a1a2e"
+    text: "#1a1a2e"
+    muted: "#6b7280"
+    surface: "#f8f9fa"
+    border: "#e5e7eb"
+    footer_bg: "#1a1a2e"
+    must_reads_bg: "#1a1a2e"
+    hero_title: "#ffffff"
+    must_reads_title: "#ffffff"
+    article_hero_title: "#ffffff"
+    feed_title: "#1a1a2e"
+    feed_desc: "#1a1a2e"
+    feed_date: "#6b7280"
+    prose_heading: "#1a1a2e"
+    prose_body: "#1a1a2e"
+    category_header_text: "#ffffff"
+  logo_height: 62
+  menu_item_font_size: 15
+  logo_height_footer: 76
+  fonts:
+    heading: Inter
+    body: Inter
+  logo: /assets/logo.png
+  favicon: /assets/favicon.png
+layout:
+  hero:
+    enabled: true
+    count: 4
+  must_reads:
+    enabled: true
+    count: 5
+  whats_new:
+    enabled: true
+    count: 4
+  more_on:
+    enabled: true
+    page_size: 8
+  sidebar_topics:
+    auto: true
+    explicit: []
+  load_more:
+    page_size: 4
