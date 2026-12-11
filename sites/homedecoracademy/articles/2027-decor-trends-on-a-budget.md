@@ -19,7 +19,7 @@ source_url: 'https://www.vogue.com/article/2027-interiors-trends'
 source_item_id: 6b1764a655a76e575e6276a9
 source_title: These 7 Interiors Trends Will Be Big in 2027
 generated_by: claude
-featuredImage: /assets/images/homedecoracademy-general-article.webp
+featuredImage: /assets/images/2027-decor-trends-on-a-budget.webp
 quality_score: 81
 score_breakdown:
   seo_quality: 72
@@ -38,6 +38,9 @@ topics:
   - Everyday Style Lessons
   - Budget-Friendly Makeovers
   - Thrifty Decor Finds
+image_alt: >-
+  Bright apartment reading nook with a botanical mural, leafy plant, vintage
+  chair, and chintz cushion
 ---
 Vogue's forecast for 2027 interiors comes with welcome news for anyone with a modest budget: you don't need to overhaul the house. The theme, per Vogue, is timeless touches. The outlet points to four directions: hand-painted decoration, analog spaces, taking cues from nature, and chintz.
 
