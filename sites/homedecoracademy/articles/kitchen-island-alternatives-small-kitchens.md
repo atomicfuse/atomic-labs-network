@@ -22,7 +22,7 @@ source_title: >-
   No Room for a Kitchen Island? Designers Say These Four Alternatives Work Just
   as Well
 generated_by: claude
-featuredImage: /assets/images/homedecoracademy-general-article.webp
+featuredImage: /assets/images/kitchen-island-alternatives-small-kitchens.webp
 quality_score: 84
 score_breakdown:
   seo_quality: 80
@@ -41,6 +41,9 @@ topics:
   - DIY Decor Projects
   - Budget-Friendly Makeovers
   - Thrifty Decor Finds
+image_alt: >-
+  Bright compact kitchen with a slim wooden table used as an island alternative
+  and bench seating along the wall.
 ---
 A kitchen island sounds like the dream, but plenty of kitchens simply can't hold one. Too narrow, too small, or too expensive to rework. Per House Beautiful, designers say four alternatives can do much of the same job: extra prep space, extra storage, and a bit of style, without overwhelming the room.
 
