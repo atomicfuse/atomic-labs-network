@@ -20,7 +20,7 @@ source_url: 'https://www.vulture.com/article/nbc-100-recap-the-office-reunion.ht
 source_item_id: 6b1cdbdc10c0bb514e7bce18
 source_title: NBC Put ‘The Office’ Cast in Gowns and Made Them Stand There
 generated_by: claude
-featuredImage: /assets/images/minorminor-general-article.webp
+featuredImage: /assets/images/the-office-cast-nbc-100th-anniversary-reunion.webp
 quality_score: 51
 score_breakdown:
   seo_quality: 62
@@ -38,6 +38,9 @@ quality_note: >-
 reading_time: 3
 topics:
   - Anime
+image_alt: >-
+  Generic actors in formalwear give restrained waves on a lavish stage as an
+  audience applauds.
 ---
 The Office cast showed up in formalwear for NBC's 100th anniversary special, stood onstage, and accepted applause for 36 seconds. That's the moment Vulture singled out in its write-up of the broadcast, which it describes as a glossy, self-congratulatory showcase of legacy cameos, corporate synergy and some odd musical tributes.
 
