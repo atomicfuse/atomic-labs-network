@@ -21,7 +21,7 @@ source_url: >-
 source_item_id: 6b1cd72d10c0bb514e7bcdf2
 source_title: Five things Pilates teachers want you to know about Joseph Pilates’ method
 generated_by: claude
-featuredImage: /assets/images/herbalexplorations-general-article.webp
+featuredImage: /assets/images/joseph-pilates-original-method-five-things.webp
 quality_score: 73
 score_breakdown:
   seo_quality: 62
@@ -39,6 +39,9 @@ quality_note: >-
 reading_time: 3
 topics:
   - Healthy Eating
+image_alt: >-
+  Instructor performs a slow, precise exercise on a traditional wooden Pilates
+  reformer.
 ---
 Pilates is everywhere on social media right now, and much of what you see has drifted a long way from where it started. Fitandwell asked Pilates teachers what they wish more people understood about Joseph Pilates' original method. Five lessons came out of it, and each one can change how you approach your next mat session or studio class.
 
