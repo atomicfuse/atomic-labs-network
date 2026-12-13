@@ -1,4 +1,4 @@
-domain: mealmotif
+domain: mealmotif.com
 active: true
 author: Ethan Scott
 brief:
@@ -17,7 +17,8 @@ brief:
     - Healthy Meal Prep
     - Baking And Desserts
     - Craft Cocktails And Brews
-  theme: "Everyday home cooking and food culture: easy dinners, healthy meal prep, baking, food from around the world and drinks"
+  theme: "Everyday home cooking and food culture: easy dinners, healthy meal prep,
+    baking, food from around the world and drinks"
   topics_v2:
     - name: Quick Weeknight Dinners
       source:
