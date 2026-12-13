@@ -20,7 +20,7 @@ source_url: >-
 source_item_id: 6ad46c1ca9cd9b7b63efac66
 source_title: Hotels With Hikes at Your Doorstep
 generated_by: claude
-featuredImage: /assets/images/miles-memo-general-article.webp
+featuredImage: /assets/images/plan-hiking-trip-around-trailside-hotel.webp
 quality_score: 79
 score_breakdown:
   seo_quality: 72
@@ -38,6 +38,9 @@ quality_note: >-
 reading_time: 4
 topics:
   - Destination Decider Guides
+image_alt: >-
+  Hiker stands beside a trailside hotel where a path leads directly into a
+  wooded mountain landscape.
 ---
 Most hiking trips lose their first and last hour to logistics: finding the trailhead, parking, backtracking to the hotel. A hotel or resort with trails at its doorstep removes that friction. Here is how to pick one, how long to stay, and how to build a weekend around it.
 

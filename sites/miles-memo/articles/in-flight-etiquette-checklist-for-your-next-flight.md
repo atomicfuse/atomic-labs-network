@@ -20,7 +20,7 @@ source_url: >-
 source_item_id: 6afe03c555a76e575e6266f3
 source_title: 'These Are Fliers'' Worst Pet Peeves on Planes, New Survey Says'
 generated_by: claude
-featuredImage: /assets/images/miles-memo-general-article.webp
+featuredImage: /assets/images/in-flight-etiquette-checklist-for-your-next-flight.webp
 quality_score: 73
 score_breakdown:
   seo_quality: 66
@@ -38,6 +38,7 @@ quality_note: >-
 reading_time: 4
 topics:
   - Travel Planning Checklists
+image_alt: Traveler stows a carry-on in an airplane cabin while keeping the aisle clear.
 ---
 A new survey from corporate travel platform Navan, reported by TravelPulse, looks at the biggest in-flight pet peeves among business travelers and how everyday airplane annoyances shape the flying experience. The full results aren't something we can reproduce here, so this piece doesn't claim to rank them. Instead, it takes the survey's central idea, that small behaviors add up to a better or worse flight, and turns it into a checklist you can actually use before your next trip.
 

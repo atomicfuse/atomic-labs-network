@@ -20,7 +20,7 @@ source_url: >-
 source_item_id: 6aeb8ec41123ffa4dd38fc48
 source_title: 'Stop overpaying for holiday travel: 3 Google Flights hacks to try'
 generated_by: claude
-featuredImage: /assets/images/miles-memo-general-article.webp
+featuredImage: /assets/images/google-flights-tricks-lower-holiday-airfare.webp
 quality_score: 76
 score_breakdown:
   seo_quality: 72
@@ -39,6 +39,9 @@ quality_note: >-
 reading_time: 4
 topics:
   - Weekend Itinerary Ideas
+image_alt: >-
+  Laptop with a fare calendar and phone alert beside a passport during holiday
+  flight planning.
 ---
 Holiday flights are some of the most expensive and stressful tickets you will book all year, and prices can shift quickly as demand climbs. You do not need hours of comparison shopping to deal with that. Per Yahoo's reporting on Google Flights, three small tweaks can surface lower fares that standard booking flows often hide: the calendar view, the "Cheapest" tab, and price tracking alerts.
 

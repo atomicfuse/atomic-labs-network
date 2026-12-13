@@ -20,7 +20,7 @@ source_url: >-
 source_item_id: 6afe03c555a76e575e6266fd
 source_title: 'Best travel times, TSA tips for Pittsburgh ahead of Thanksgiving'
 generated_by: claude
-featuredImage: /assets/images/miles-memo-general-article.webp
+featuredImage: /assets/images/pittsburgh-thanksgiving-travel-airport-tips.webp
 quality_score: 80
 score_breakdown:
   seo_quality: 72
@@ -36,6 +36,9 @@ quality_note: >-
 reading_time: 4
 topics:
   - Weekend Itinerary Ideas
+image_alt: >-
+  Traveler with a suitcase outside Pittsburgh International Airport during the
+  Thanksgiving travel season.
 ---
 Thanksgiving is one of the busiest travel periods of the year, and Pittsburgh is no exception. Per USA TODAY, travelers in the region can expect a rush at the airport and on the roads, like the rest of the U.S. This guide helps you plan your timing, get through security with fewer snags, and pack so nothing slows you down at PIT.
 
