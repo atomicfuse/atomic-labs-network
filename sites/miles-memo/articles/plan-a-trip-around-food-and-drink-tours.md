@@ -20,7 +20,7 @@ source_url: >-
 source_item_id: 6acffdbd31b485c3d505232f
 source_title: The best food and drink tours worth travelling for - Euronews.com
 generated_by: claude
-featuredImage: /assets/images/miles-memo-general-article.webp
+featuredImage: /assets/images/plan-a-trip-around-food-and-drink-tours.webp
 quality_score: 80
 score_breakdown:
   seo_quality: 66
@@ -37,6 +37,9 @@ quality_note: >-
 reading_time: 4
 topics:
   - Destination Decider Guides
+image_alt: >-
+  Travelers plan a food tour with a map, itinerary, menu, dishes, and tasting
+  glasses at an outdoor market.
 ---
 Euronews recently ran a roundup of food and drink tours it considers worth travelling for. The full list isn't something we can reproduce here, so we won't pretend to hand you its picks. What we can do is more useful: give you a way to decide whether any food tour, in any destination, deserves to be the reason you book a trip.
 
