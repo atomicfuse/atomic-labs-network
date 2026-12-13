@@ -47,13 +47,13 @@ brief:
     - name: Smart Shopping Strategies
       source:
         type: filter
-        category_ids: []
-        tag_ids: []
-      schedule:
-        articles_per_week: 1
-        preferred_days:
-          - Monday
-          - Friday
+        category_ids:
+          - 6a00793f1104bbff809b7e2f
+          - 6a00793e1104bbff809b7e29
+          - 6a00793f1104bbff809b7e37
+        tag_ids:
+          - 6a2515e640722bf12ccf991d
+          - 6ab0bb1a0c196d947f9153cd
     - name: Baking With Basics
       source:
         type: filter
