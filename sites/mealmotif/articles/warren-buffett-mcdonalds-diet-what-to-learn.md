@@ -22,7 +22,7 @@ source_title: >-
   Warren Buffett’s notoriously cheap, unhealthy diet fueled him all the way to
   96
 generated_by: claude
-featuredImage: /assets/images/mealmotif-general-article.webp
+featuredImage: /assets/images/warren-buffett-mcdonalds-diet-what-to-learn.webp
 quality_score: 70
 score_breakdown:
   seo_quality: 66
@@ -40,6 +40,9 @@ quality_note: >-
 reading_time: 3
 topics:
   - Healthy Meal Prep
+image_alt: >-
+  Warren Buffett sits beside a fast-food meal and a colorful balanced meal at a
+  kitchen table.
 ---
 Warren Buffett ate like a kid and lived to 96. If that makes you want to swing through a drive-thru and call it a longevity strategy, hold on. His diet is a fun story, but it's a poor template, and the reasons are useful for anyone planning their own meals.
 
