@@ -19,7 +19,7 @@ source_url: 'https://www.timeout.com/usa/travel/holiday-travel-tips-from-time-ou
 source_item_id: 6afe03c555a76e575e6266fa
 source_title: 11 tried-and-true holiday travel tips from Time Out’s editors
 generated_by: claude
-featuredImage: /assets/images/miles-memo-general-article.webp
+featuredImage: /assets/images/holiday-travel-tips-from-time-out-editors.webp
 quality_score: 71
 score_breakdown:
   seo_quality: 66
@@ -37,6 +37,9 @@ quality_note: >-
 reading_time: 3
 topics:
   - Weekend Itinerary Ideas
+image_alt: >-
+  Traveler waits calmly in an airport with a suitcase, watch, snack, and water
+  bottle.
 ---
 Holiday travel is crowded, expensive and prone to disruption. Time Out's editors have put together 11 tips for making it calmer and cheaper, and this guide sorts them into a plan you can act on: what to do before you book, what to do on the way, and when to rethink the whole trip.
 
