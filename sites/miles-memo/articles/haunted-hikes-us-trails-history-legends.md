@@ -21,7 +21,7 @@ source_title: >-
   8 Spooky Trails in the U.S. That Lead You to Tombstones, Haunted Tunnels, and
   Witch Trials
 generated_by: claude
-featuredImage: /assets/images/miles-memo-general-article.webp
+featuredImage: /assets/images/haunted-hikes-us-trails-history-legends.webp
 quality_score: 74
 score_breakdown:
   seo_quality: 72
@@ -39,6 +39,7 @@ quality_note: >-
 reading_time: 4
 topics:
   - Scenic Drive Spotlights
+image_alt: Moonville Tunnel framed by a wooded hiking trail in Ohio
 ---
 Afar recently rounded up spooky U.S. hikes where ghost stories, abandoned settlements, wartime ruins, and local legends run alongside scenic trails. The set covers eight trails in the original; the details below cover five of them. Pick the one that fits your region, and you have the start of a trip built on history as much as chills.
 
