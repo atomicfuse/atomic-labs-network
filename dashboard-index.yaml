@@ -2300,22 +2300,23 @@ sites:
   - domain: mealmotif
     company: ATL
     vertical: Food & Drink
-    status: Ready
+    status: Live
     site_id: "7157762610409"
     exclusivity: null
     ob_epid: null
     ga_info: null
     cf_apo: false
     fixed_ad: false
-    last_updated: 2026-12-13T10:35:15.417Z
+    last_updated: 2026-12-13T10:36:12.421Z
     created_at: 2026-12-13T10:29:22.610Z
     pages_project: null
     pages_subdomain: null
-    zone_id: null
+    zone_id: badc83d39eadd59e4d08366fbe3bd72c
     staging_branch: staging/mealmotif
     preview_url: https://atomic-site-worker-staging.accounts-4a8.workers.dev/?_atl_site=mealmotif
     saved_previews: null
-    custom_domain: null
+    custom_domain: mealmotif.com
+    worker_pending_dns: false
 deleted:
   - domain: chaibeseret
     cf_apo: false
