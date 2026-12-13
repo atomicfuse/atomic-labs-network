@@ -22,7 +22,7 @@ source_title: >-
   Best hikes in and around Morgantown ahead of West Virginia's Big 12 showdown
   with Houston
 generated_by: claude
-featuredImage: /assets/images/miles-memo-general-article.webp
+featuredImage: /assets/images/morgantown-hikes-for-a-wvu-game-weekend.webp
 quality_score: 76
 score_breakdown:
   seo_quality: 70
@@ -40,6 +40,9 @@ quality_note: >-
 reading_time: 4
 topics:
   - Scenic Drive Spotlights
+image_alt: >-
+  Hiker overlooks autumn forested ridges from a rocky viewpoint at Coopers Rock
+  State Forest.
 ---
 If you're headed to Morgantown for West Virginia's Big 12 game against Houston, you can fit a real hike around kickoff. Fox News highlighted four options in and around town, and the best choice depends on how much time you have and how far from campus you want to be. This guide sorts them by that, so you can pick one and get on with your weekend.
 
