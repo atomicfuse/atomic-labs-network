@@ -17,8 +17,7 @@ brief:
     - Healthy Meal Prep
     - Baking And Desserts
     - Craft Cocktails And Brews
-  theme: "Everyday home cooking and food culture: easy dinners, healthy meal prep,
-    baking, food from around the world and drinks"
+  theme: "Everyday home cooking and food culture: easy dinners, healthy meal prep, baking, food from around the world and drinks"
   topics_v2:
     - name: Quick Weeknight Dinners
       source:
@@ -89,7 +88,7 @@ brief:
       - Wednesday
     preferred_time: 10:00
 groups:
-  - ready
+  - atl
 iab_vertical_code: null
 layout:
   hero:
