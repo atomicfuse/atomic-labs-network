@@ -22,7 +22,7 @@ source_title: >-
   A tale of two Bandra homes where bold colours and eclectic interiors take the
   lead
 generated_by: claude
-featuredImage: /assets/images/homedecoracademy-general-article.webp
+featuredImage: /assets/images/mix-mismatched-furniture-bold-color-without-chaos.webp
 quality_score: 82
 score_breakdown:
   seo_quality: 72
@@ -40,6 +40,9 @@ topics:
   - DIY Decor Projects
   - Budget-Friendly Makeovers
   - Thrifty Decor Finds
+image_alt: >-
+  Bright apartment living room with mismatched colorful furniture, patterned
+  rug, and cohesive warm wood accents.
 ---
 Two Bandra apartments in Mumbai, designed by Ekta Khialani Kamath and recently featured by Architectural Digest, make a good case for ditching the matching set. One home lets playful, mismatched furniture take center stage. The other puts color and pattern into the walls and architecture itself. Both are family homes, and per the report, both lean on bold color, eclectic furnishings and craftsmanship.
 
