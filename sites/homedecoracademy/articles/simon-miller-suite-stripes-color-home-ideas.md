@@ -23,7 +23,7 @@ source_title: >-
   ELLE Decor Checks In: Simon Miller’s Colorful New Suite at the Nora West Palm
   Beach
 generated_by: claude
-featuredImage: /assets/images/homedecoracademy-general-article.webp
+featuredImage: /assets/images/simon-miller-suite-stripes-color-home-ideas.webp
 quality_score: 78
 score_breakdown:
   seo_quality: 72
@@ -42,6 +42,9 @@ topics:
   - Everyday Style Lessons
   - Budget-Friendly Makeovers
   - Thrifty Decor Finds
+image_alt: >-
+  Bright apartment living room with a striped throw, colorful cushions, and
+  coordinated decor.
 ---
 Simon Miller has a new suite at The Nora Hotel in West Palm Beach, and you can borrow its best ideas for your own home without booking a room or spending hotel-level money. Per ELLE Decor, the fashion label created the suite alongside its new boutique nearby, building it around the brand's signature stripes and custom textiles, with designs by Chris Wolston.
 
