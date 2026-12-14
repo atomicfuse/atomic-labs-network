@@ -20,7 +20,7 @@ source_url: >-
 source_item_id: 6b1f69c960fedb20ed45e683
 source_title: Eagles players express support for Nick Sirianni
 generated_by: claude
-featuredImage: /assets/images/homedecoracademy-general-article.webp
+featuredImage: /assets/images/decorating-lessons-from-a-room-that-isnt-working.webp
 quality_score: 66
 score_breakdown:
   seo_quality: 58
@@ -37,6 +37,9 @@ reading_time: 3
 topics:
   - Thrifty Decor Finds
   - Budget-Friendly Makeovers
+image_alt: >-
+  Homeowner refreshes a modest living room with repositioned furniture, a lamp,
+  and budget-friendly decor.
 ---
 The article we were handed this week is about football, specifically the Eagles' 27-0 home loss to the Colts, a team that came in at 3-9, and the talk about whether a coach's job is safe. It's a sports story, and we can't responsibly turn it into decorating advice by pretending the facts say something they don't. So here's what we can take from it honestly: a lineup can have plenty of loyal supporters and still not work, and a room is the same. Good intentions and nice pieces don't guarantee a space that functions.
 
