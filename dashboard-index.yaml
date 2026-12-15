@@ -2320,22 +2320,23 @@ sites:
   - domain: kaffeefit
     company: null
     vertical: Food & Drink
-    status: Ready
+    status: Live
     site_id: "7325079238324"
     exclusivity: null
     ob_epid: null
     ga_info: null
     cf_apo: false
     fixed_ad: false
-    last_updated: 2026-12-15T10:04:42.311Z
+    last_updated: 2026-12-15T10:05:08.135Z
     created_at: 2026-12-15T08:57:59.238Z
     pages_project: null
     pages_subdomain: null
-    zone_id: null
+    zone_id: 3fd38d4219ff36a29302bb34f84f24f3
     staging_branch: staging/kaffeefit
     preview_url: https://atomic-site-worker-staging.accounts-4a8.workers.dev/?_atl_site=kaffeefit
     saved_previews: null
-    custom_domain: null
+    custom_domain: kaffeefit.com
+    worker_pending_dns: false
 deleted:
   - domain: chaibeseret
     cf_apo: false
