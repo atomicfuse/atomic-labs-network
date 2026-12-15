@@ -1,4 +1,4 @@
-domain: kaffeefit
+domain: kaffeefit.com
 active: true
 author: Hannah Rivera
 brief:
@@ -16,7 +16,8 @@ brief:
     - Health And Nutrition
     - Bean Origin Stories
     - Active Lifestyle Gear
-  theme: "Coffee for an active, healthy life: brewing better coffee at home, coffee and fitness, coffee nutrition and health, beans and gear"
+  theme: "Coffee for an active, healthy life: brewing better coffee at home,
+    coffee and fitness, coffee nutrition and health, beans and gear"
   topics_v2:
     - name: Home Brewing Lab
       source:
