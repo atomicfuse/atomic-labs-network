@@ -157,8 +157,8 @@ theme:
   fonts:
     heading: Inter
     body: Inter
-  logo: /assets/logo.png
-  favicon: /assets/favicon.png
+  logo: /assets/logo-502ccfc0b8.png
+  favicon: /assets/favicon-3c87f0de7a.png
 tracking:
   ga4: G-R1PJ7B7DLM
   gtm: GT-PLFJG9N3
