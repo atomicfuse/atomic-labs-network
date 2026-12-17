@@ -20,7 +20,7 @@ source_url: 'https://www.wbur.org/hereandnow/2026/12/15/parents-junk-inheritance
 source_item_id: 6b221f8560fedb20ed45e97a
 source_title: 'The great junk transfer: How to get rid of all the stuff parents leave behind'
 generated_by: claude
-featuredImage: /assets/images/theroommuse-general-article.webp
+featuredImage: /assets/images/clearing-a-parents-home-step-by-step.webp
 quality_score: 79
 score_breakdown:
   seo_quality: 74
@@ -37,6 +37,9 @@ quality_note: >-
 reading_time: 4
 topics:
   - Real-Life Room Revamps
+image_alt: >-
+  Adult sorting family belongings into keepsakes and outgoing containers in a
+  sunlit sitting room.
 ---
 Clearing a parent's home takes longer than anyone plans for. Amanda Leigh Lichtenstein spent eight years working through her mother's house, according to WBUR's reporting on what it calls "the great junk transfer": adult children inheriting a lifetime of belongings that are emotionally loaded and often unwanted. If you're facing a similar job, the approach below will help you decide what stays, what goes, and how to fit the keepers into your own rooms.
 
