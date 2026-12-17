@@ -1,4 +1,4 @@
-domain: fossiltracks
+domain: fossiltracks.com
 active: true
 author: Max Parker
 brief:
@@ -127,3 +127,5 @@ theme:
     body: Inter
   logo: /assets/logo.png
   favicon: /assets/favicon.png
+tracking:
+  ga4: G-C3E0C8N3Q7
