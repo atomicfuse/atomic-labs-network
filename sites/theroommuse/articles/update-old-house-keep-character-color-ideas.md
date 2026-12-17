@@ -22,7 +22,7 @@ source_title: >-
   This Designer’s 1937 Massachusetts Home Is Full of Surprises—Including a
   Candy-Colored Closet
 generated_by: claude
-featuredImage: /assets/images/theroommuse-general-article.webp
+featuredImage: /assets/images/update-old-house-keep-character-color-ideas.webp
 quality_score: 82
 score_breakdown:
   seo_quality: 70
@@ -41,6 +41,9 @@ quality_note: >-
 reading_time: 4
 topics:
   - Small Space Solutions
+image_alt: >-
+  Photorealistic 1930s living room blending an original fireplace with bold
+  color and contemporary furnishings.
 ---
 Designer Lily Flatley's 1937 home in Wellesley, Massachusetts, is a useful model if you live in an older house and can't decide what to keep and what to change. Per House Beautiful, which toured the renovated home, it pairs preserved historic details with bold contemporary choices, and the result feels personal rather than polished to death. Here's how to borrow that approach, with options at several budgets.
 
