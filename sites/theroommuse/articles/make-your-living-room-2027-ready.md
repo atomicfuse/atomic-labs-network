@@ -21,7 +21,7 @@ source_title: >-
   Is your living room showing its age? Designers say to expect these 7 trends in
   2027
 generated_by: claude
-featuredImage: /assets/images/theroommuse-general-article.webp
+featuredImage: /assets/images/make-your-living-room-2027-ready.webp
 quality_score: 85
 score_breakdown:
   seo_quality: 78
@@ -38,6 +38,9 @@ quality_note: >-
 reading_time: 4
 topics:
   - Personal Touches DIY
+image_alt: >-
+  Warm eclectic living room with a modular sofa, patterned rug, layered lamps,
+  and a flexible conversation layout
 ---
 Designers quoted by Homestolove say living rooms in 2027 will be less about one signature look and more about rooms that adapt, show personality and work harder. The good news: you can borrow most of the seven predicted trends this weekend, with a lamp, a rug or a rearranged sofa instead of a renovation.
 
