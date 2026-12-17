@@ -22,7 +22,7 @@ source_title: >-
   5 Decorating Mistakes Designers Notice in Your Home Instantly (Yes, Even Your
   Books!)
 generated_by: claude
-featuredImage: /assets/images/theroommuse-general-article.webp
+featuredImage: /assets/images/styling-mistakes-that-make-a-home-look-generic.webp
 quality_score: 78
 score_breakdown:
   seo_quality: 68
@@ -40,6 +40,9 @@ quality_note: >-
 reading_time: 4
 topics:
   - Seasonal Decor Swaps
+image_alt: >-
+  Hands style a cozy living room shelf beside a sofa with art, pillows, books,
+  plants, and personal decor.
 ---
 A room can have a good sofa, a nice rug and fresh paint and still feel oddly flat. Per a HomeDecor roundup shared on Yahoo, interior designers tend to spot five small styling choices right away: too many tiny art pieces, so-so pillows, art that's only mass-market, backwards books, and shelves styled the same way with trendy items. All five are fixable in an afternoon, and most cost little or nothing.
 
