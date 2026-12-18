@@ -20,7 +20,7 @@ source_url: 'https://phys.org/news/2026-12-chemicals-abundant-la-homes-soil.html
 source_item_id: 6b20ce0410c0bb514e7bd150
 source_title: 'Forever chemicals abundant in L.A. homes, soil after 2025 wildfires'
 generated_by: claude
-featuredImage: /assets/images/the-weather-why-general-article.webp
+featuredImage: /assets/images/how-ash-and-dust-can-carry-lasting-chemicals.webp
 quality_score: 74
 score_breakdown:
   seo_quality: 72
@@ -36,6 +36,9 @@ quality_note: >-
 reading_time: 3
 topics:
   - Climate Conundrums
+image_alt: >-
+  Gloved hand collecting ash and dust samples beside a window overlooking a
+  scorched tree line.
 ---
 After the 2025 Los Angeles wildfires, researchers found high levels of PFAS, the so-called "forever chemicals," in soil, ash and indoor dust. That's the short answer to why a fire can leave more behind than charred buildings: when a city burns, the stuff inside homes and yards burns too, and some of it carries chemicals that don't break down easily. Here's what the study found and what it means for the days after smoke clears.
 
