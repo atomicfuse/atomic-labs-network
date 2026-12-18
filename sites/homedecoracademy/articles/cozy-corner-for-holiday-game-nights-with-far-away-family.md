@@ -20,7 +20,7 @@ source_url: 'https://ladiesgamers.com/apart-but-never-separated-cozy-hangout-gam
 source_item_id: 6b24c4dd60fedb20ed45ebd9
 source_title: 'Apart, But Never Separated - Cozy Hangout Games'
 generated_by: claude
-featuredImage: /assets/images/homedecoracademy-general-article.webp
+featuredImage: /assets/images/cozy-corner-for-holiday-game-nights-with-far-away-family.webp
 quality_score: 78
 score_breakdown:
   seo_quality: 74
@@ -38,6 +38,9 @@ reading_time: 4
 topics:
   - Budget-Friendly Makeovers
   - Thrifty Decor Finds
+image_alt: >-
+  Cozy home corner with a laptop, game controller, mug, blanket, and holiday
+  greenery for a remote game night.
 ---
 If you're spending the holidays far from the people you'd usually crowd onto a couch with, you can build a small, warm spot in your home for playing together online. It takes one corner, a few lamps, and a game that doesn't ask anyone to be good at it.
 
