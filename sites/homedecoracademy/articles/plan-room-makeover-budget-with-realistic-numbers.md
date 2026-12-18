@@ -23,7 +23,7 @@ source_title: >-
   If You'd Invested $1,000 in an S&P 500 ETF 10 Years Ago, You'd Have This Much
   Today
 generated_by: claude
-featuredImage: /assets/images/homedecoracademy-general-article.webp
+featuredImage: /assets/images/plan-room-makeover-budget-with-realistic-numbers.webp
 quality_score: 80
 score_breakdown:
   seo_quality: 70
@@ -42,6 +42,9 @@ reading_time: 4
 topics:
   - Thrifty Decor Finds
   - Budget-Friendly Makeovers
+image_alt: >-
+  Cash, a calculator, and a simple budget sheet sit beside affordable decor in a
+  bright modest living room.
 ---
 A recent Fool article says $1,000 put into an S&P 500 ETF ten years ago would be worth about $3,690 today. It's a great number. It's also a risky one to build a decorating plan around.
 
