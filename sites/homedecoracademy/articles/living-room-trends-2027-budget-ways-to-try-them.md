@@ -21,7 +21,7 @@ source_title: >-
   Is your living room showing its age? Designers say to expect these 7 trends in
   2027
 generated_by: claude
-featuredImage: /assets/images/homedecoracademy-general-article.webp
+featuredImage: /assets/images/living-room-trends-2027-budget-ways-to-try-them.webp
 quality_score: 82
 score_breakdown:
   seo_quality: 72
@@ -39,6 +39,9 @@ topics:
   - DIY Decor Projects
   - Budget-Friendly Makeovers
   - Thrifty Decor Finds
+image_alt: >-
+  Bright, layered living room with flexible seating, a small work zone, textured
+  rug, and multiple warm lamps.
 ---
 Your living room doesn't need a renovation to feel current in 2027. Most of what designers are predicting comes down to lamps, rugs, furniture placement and a bit of personality, all things you can change over a weekend.
 
