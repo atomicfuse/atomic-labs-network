@@ -20,7 +20,7 @@ source_url: 'https://www.buzzfeed.com/bekoconnell/dopamine-decor-every-room-happ
 source_item_id: 6b24a1b710c0bb514e7bd4f7
 source_title: 42 Pieces Of Dopamine Decor To Make Every Room Your Happy Place
 generated_by: claude
-featuredImage: /assets/images/homedecoracademy-general-article.webp
+featuredImage: /assets/images/make-a-boring-bathroom-feel-fun-dopamine-decor.webp
 quality_score: 85
 score_breakdown:
   seo_quality: 78
@@ -38,6 +38,9 @@ topics:
   - Everyday Style Lessons
   - Budget-Friendly Makeovers
   - Thrifty Decor Finds
+image_alt: >-
+  Small bathroom with colorful towels, striped shower curtain, playful bath mat,
+  and pastel storage stool.
 ---
 BuzzFeed recently rounded up 42 pieces of "dopamine decor" with a simple promise: even the bathroom can be fun. The roundup's core idea is that small, colorful upgrades can turn everyday rooms into happy places. You can borrow that idea without buying 42 things. Here's how to apply it to one room that usually gets ignored, using a few cheap changes you can finish in an afternoon.
 
