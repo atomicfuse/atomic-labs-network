@@ -19,7 +19,7 @@ source_url: 'https://hyperallergic.com/15-defining-museum-acquisitions-of-2026/'
 source_item_id: 6b25c91010c0bb514e7bd672
 source_title: 15 Defining Museum Acquisitions of 2026
 generated_by: claude
-featuredImage: /assets/images/fairesite-general-article.webp
+featuredImage: /assets/images/museum-acquisitions-2026-what-gets-remembered.webp
 quality_score: 74
 score_breakdown:
   seo_quality: 72
@@ -37,6 +37,7 @@ quality_note: >-
 reading_time: 4
 topics:
   - History
+image_alt: Six symbolic museum objects rest on an archival table under warm light.
 ---
 The first YouTube video ever uploaded now has a home at the Victoria & Albert Museum. That's one of the standout museum acquisitions of 2026, according to Hyperallergic's year-end list of 15. Hyperallergic's roundup ranges from internet artifacts to a painting believed lost for centuries. Here are six of them, and a simple way to read what each one says about what we decide to keep.
 
