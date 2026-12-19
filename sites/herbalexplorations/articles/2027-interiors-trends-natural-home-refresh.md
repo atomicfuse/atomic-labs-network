@@ -19,7 +19,7 @@ source_url: 'https://www.vogue.com/article/2027-interiors-trends'
 source_item_id: 6b1764a655a76e575e6276a9
 source_title: These 7 Interiors Trends Will Be Big in 2027
 generated_by: claude
-featuredImage: /assets/images/herbalexplorations-general-article.webp
+featuredImage: /assets/images/2027-interiors-trends-natural-home-refresh.webp
 quality_score: 70
 score_breakdown:
   seo_quality: 62
@@ -36,6 +36,9 @@ quality_note: >-
 reading_time: 3
 topics:
   - Home Gardening
+image_alt: >-
+  A photorealistic reading corner with botanical walls, chintz textiles, plants,
+  and an open book.
 ---
 Vogue's forecast of 2027 interiors trends comes with a reassuring message: you don't need to overhaul your house. The theme, per the magazine, is timeless touches. Homes are moving toward warmth, individuality and craft rather than disposable, fast-changing looks.
 
