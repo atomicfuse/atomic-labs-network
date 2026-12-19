@@ -21,7 +21,7 @@ source_url: >-
 source_item_id: 6b24e80760fedb20ed45ec13
 source_title: The Business of Santa with Max Allen and Elliott Adcock
 generated_by: claude
-featuredImage: /assets/images/thehauntedcannery-general-article.webp
+featuredImage: /assets/images/max-allen-elliott-adcock-santa-selfridges-costume.webp
 quality_score: 61
 score_breakdown:
   seo_quality: 62
@@ -39,6 +39,9 @@ quality_note: >-
 reading_time: 3
 topics:
   - Halloween & Holidays
+image_alt: >-
+  Two tailors’ hands fit a red velvet Santa coat in a richly stocked costume
+  workshop.
 ---
 Vogue's podcast this week turns its attention to a question most of us never ask while gawking at a department-store Christmas display: who actually dresses Santa? The answer, per Vogue, is Max Allen and Elliott Adcock, described as tailors and stylists to Santa and all the supporting Christmas characters at Selfridges.
 
