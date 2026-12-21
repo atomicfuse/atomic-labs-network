@@ -1,0 +1,144 @@
+domain: havanafolks
+active: true
+author: Sam Price
+brief:
+  audiences: []
+  audience_type_ids: null
+  tone: ""
+  article_types:
+    listicle: 40
+    standard: 30
+    how-to: 20
+    review: 10
+  topics:
+    - Havana Street Life
+    - Classic Car Culture
+    - Cuban Rum And Recipes
+    - Salsa And Music Scene
+    - Architecture And History
+  theme: "Havana and Cuban culture: travel tips for visiting Havana and Cuba, Cuban food and drinks, music and dance, history and architecture, everyday life and traditions"
+  topics_v2:
+    - name: Havana Street Life
+      source:
+        type: filter
+        category_ids:
+          - 6a00793f1104bbff809b7f83
+          - 6a00793e1104bbff809b7cc1
+          - 6a00793e1104bbff809b7cd1
+          - 6a0079401104bbff809b7ff3
+        tag_ids:
+          - 6a042b0a86fcaaeb5bc83515
+          - 6a1831e00fc9210eaf31ab2d
+          - 6a3c388dcbbe345bde11678c
+          - 6a612bf1f722718ae0aa27f0
+    - name: Classic Car Culture
+      source:
+        type: filter
+        category_ids:
+          - 6a00793d1104bbff809b7c92
+          - 6a00793d1104bbff809b7c1a
+          - 6a00793f1104bbff809b7f83
+        tag_ids:
+          - 6a1831e00fc9210eaf31ab2d
+          - 6a042b0a86fcaaeb5bc83515
+          - 6a0b38f5ac596b621e9356ae
+    - name: Cuban Rum And Recipes
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7d09
+          - 6a00793e1104bbff809b7d13
+          - 6a00793e1104bbff809b7d0f
+        tag_ids:
+          - 6a62e923f722718ae0aa28df
+          - 6a0348a886fcaaeb5bc83433
+          - 6a03467486fcaaeb5bc83416
+          - 6a0348d486fcaaeb5bc8345e
+          - 6a0b3329ac596b621e9355ed
+    - name: Salsa And Music Scene
+      source:
+        type: filter
+        category_ids:
+          - 6a0079401104bbff809b7ff3
+          - 6a00793e1104bbff809b7cfb
+          - 6a00793e1104bbff809b7cc7
+        tag_ids:
+          - 6a042b0a86fcaaeb5bc83515
+          - 6a1831e00fc9210eaf31ab2d
+    - name: Architecture And History
+      source:
+        type: filter
+        category_ids:
+          - 6a00793e1104bbff809b7cc1
+          - 6a00793e1104bbff809b7cc5
+          - 6a00793f1104bbff809b7f83
+        tag_ids:
+          - 6a1831e00fc9210eaf31ab2d
+          - 6a3c388dcbbe345bde11678c
+          - 6a0b1eeea53fcab94b3649a7
+  seo_keywords_focus: []
+  content_guidelines: []
+  image_guidelines: null
+  vertical: Travel
+  vertical_id: 6a00793d1104bbff809b7c7a
+  review_percentage: 5
+  schedule:
+    articles_per_day: 1
+    preferred_days:
+      - Monday
+      - Tuesday
+    preferred_time: 10:00
+groups:
+  - ready
+iab_vertical_code: null
+layout:
+  hero:
+    enabled: true
+    count: 4
+  must_reads:
+    enabled: true
+    count: 5
+  whats_new:
+    enabled: true
+    count: 4
+  more_on:
+    enabled: true
+    page_size: 8
+  sidebar_topics:
+    auto: true
+    explicit: []
+  load_more:
+    page_size: 4
+scripts_vars: null
+site_name: Havana Folks
+site_tagline: null
+theme:
+  base: classic
+  colors:
+    primary: "#1a1a2e"
+    accent: "#f4c542"
+    background: "#ffffff"
+    secondary: "#1a1a2e"
+    text: "#1a1a2e"
+    muted: "#6b7280"
+    surface: "#f8f9fa"
+    border: "#e5e7eb"
+    footer_bg: "#1a1a2e"
+    must_reads_bg: "#1a1a2e"
+    hero_title: "#ffffff"
+    must_reads_title: "#ffffff"
+    article_hero_title: "#ffffff"
+    feed_title: "#1a1a2e"
+    feed_desc: "#1a1a2e"
+    feed_date: "#6b7280"
+    prose_heading: "#1a1a2e"
+    prose_body: "#1a1a2e"
+    category_header_text: "#ffffff"
+  logo_height: 62
+  menu_item_font_size: 15
+  logo_height_footer: 76
+  fonts:
+    heading: Inter
+    body: Inter
+  logo: /assets/logo.png
+  favicon: /assets/favicon.png
