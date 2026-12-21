@@ -21,7 +21,8 @@ source_url: >-
 source_item_id: 6b20d05d10c0bb514e7bd16d
 source_title: This Atlanta Georgian Became Danielle Rollins’s Showcase for Gracious Living
 generated_by: claude
-featuredImage: /assets/images/homedecoracademy-general-article.webp
+featuredImage: >-
+  /assets/images/decorating-for-entertaining-lessons-danielle-rollins-atlanta.webp
 quality_score: 82
 score_breakdown:
   seo_quality: 72
@@ -40,6 +41,9 @@ topics:
   - DIY Decor Projects
   - Budget-Friendly Makeovers
   - Thrifty Decor Finds
+image_alt: >-
+  Inviting patterned dining room with a set table, colorful flowers, and a
+  practical serving station.
 ---
 Danielle Rollins took a 1970s Georgian in Atlanta that she called "ugly" and turned it into a layered, colorful home made for entertaining, according to Veranda. Veranda also describes the project as a creative laboratory and a fresh start for Rollins.
 
