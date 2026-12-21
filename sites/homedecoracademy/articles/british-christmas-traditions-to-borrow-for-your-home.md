@@ -22,7 +22,7 @@ source_title: >-
   Apparently, British And American People Celebrate Christmas Verrrry
   Differently, And I'm Suddenly Very Jealous Of Anyone Who Lives In The UK
 generated_by: claude
-featuredImage: /assets/images/homedecoracademy-general-article.webp
+featuredImage: /assets/images/british-christmas-traditions-to-borrow-for-your-home.webp
 quality_score: 81
 score_breakdown:
   seo_quality: 68
@@ -41,6 +41,9 @@ reading_time: 4
 topics:
   - Thrifty Decor Finds
   - Budget-Friendly Makeovers
+image_alt: >-
+  Small bright home decorated with British Christmas crackers, mince pies,
+  pudding, an orange, and a modest tree.
 ---
 A BuzzFeed roundup of how British and American Christmases differ has been making the rounds, and the reaction is mostly "wait, you do what?" One American reader admitted she was 35 before learning that figgy pudding is a real dish and not just a line in a carol.
 
