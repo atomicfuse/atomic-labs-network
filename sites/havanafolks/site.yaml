@@ -1,4 +1,4 @@
-domain: havanafolks
+domain: havanafolks.com
 active: true
 author: Sam Price
 brief:
@@ -142,3 +142,5 @@ theme:
     body: Inter
   logo: /assets/logo.png
   favicon: /assets/favicon.png
+tracking:
+  ga4: G-XJ26CRT5Z0
