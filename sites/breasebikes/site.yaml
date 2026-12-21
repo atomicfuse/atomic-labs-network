@@ -1,0 +1,127 @@
+domain: breasebikes.com
+active: true
+author: Max Reed
+brief:
+  audiences: []
+  audience_type_ids: null
+  tone: ""
+  article_types:
+    listicle: 40
+    standard: 30
+    how-to: 20
+    review: 10
+  topics:
+    - E-Bike Guides
+    - Urban Commuter Routes
+    - DIY Bike Maintenance
+    - Cycling Fitness Plans
+    - Everyday Cycling Gear
+  theme: "Bicycles and cycling for everyday riders: choosing a bike, e-bikes, bike
+    maintenance and repair, cycling fitness and training, bike commuting and
+    cycling routes"
+  topics_v2:
+    - name: E-Bike Guides
+      source:
+        type: filter
+        category_ids:
+          - 6a00793f1104bbff809b7e45
+          - 6a00793d1104bbff809b7c98
+        tag_ids: []
+    - name: Urban Commuter Routes
+      source:
+        type: filter
+        category_ids:
+          - 6a00793f1104bbff809b7e45
+        tag_ids: []
+    - name: DIY Bike Maintenance
+      source:
+        type: filter
+        category_ids:
+          - 6a00793f1104bbff809b7e45
+          - 6a00793f1104bbff809b7e9f
+        tag_ids: []
+    - name: Cycling Fitness Plans
+      source:
+        type: filter
+        category_ids:
+          - 6a00793f1104bbff809b7e45
+          - 6a00793e1104bbff809b7d21
+          - 6a00793d1104bbff809b7c41
+        tag_ids:
+          - 6a04416d86fcaaeb5bc837a9
+          - 6a04438c86fcaaeb5bc83819
+          - 6a04414286fcaaeb5bc8378d
+          - 6a140c4116f23264031d7cb3
+          - 6a034d6286fcaaeb5bc834b1
+    - name: Everyday Cycling Gear
+      source:
+        type: filter
+        category_ids:
+          - 6a00793f1104bbff809b7e45
+          - 6a00793f1104bbff809b7e9f
+        tag_ids: []
+  seo_keywords_focus: []
+  content_guidelines: []
+  image_guidelines: null
+  vertical: Sports
+  vertical_id: 6a00793d1104bbff809b7c71
+  review_percentage: 5
+  schedule:
+    articles_per_day: 1
+    preferred_days:
+      - Monday
+      - Thursday
+    preferred_time: 10:00
+groups: []
+iab_vertical_code: null
+layout:
+  hero:
+    enabled: true
+    count: 4
+  must_reads:
+    enabled: true
+    count: 5
+  whats_new:
+    enabled: true
+    count: 4
+  more_on:
+    enabled: true
+    page_size: 8
+  sidebar_topics:
+    auto: true
+    explicit: []
+  load_more:
+    page_size: 4
+scripts_vars: null
+site_name: Brease Bikes
+site_tagline: null
+theme:
+  base: classic
+  colors:
+    primary: "#1a1a2e"
+    accent: "#f4c542"
+    background: "#ffffff"
+    secondary: "#1a1a2e"
+    text: "#1a1a2e"
+    muted: "#6b7280"
+    surface: "#f8f9fa"
+    border: "#e5e7eb"
+    footer_bg: "#1a1a2e"
+    must_reads_bg: "#1a1a2e"
+    hero_title: "#ffffff"
+    must_reads_title: "#ffffff"
+    article_hero_title: "#ffffff"
+    feed_title: "#1a1a2e"
+    feed_desc: "#1a1a2e"
+    feed_date: "#6b7280"
+    prose_heading: "#1a1a2e"
+    prose_body: "#1a1a2e"
+    category_header_text: "#ffffff"
+  logo_height: 62
+  menu_item_font_size: 15
+  logo_height_footer: 76
+  fonts:
+    heading: Inter
+    body: Inter
+  logo: /assets/logo.png
+  favicon: /assets/favicon.png
