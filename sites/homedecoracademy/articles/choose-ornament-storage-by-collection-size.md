@@ -20,7 +20,7 @@ source_url: >-
 source_item_id: 6b25c91010c0bb514e7bd673
 source_title: 15 Best Christmas Ornament Storage Ideas
 generated_by: claude
-featuredImage: /assets/images/homedecoracademy-general-article.webp
+featuredImage: /assets/images/choose-ornament-storage-by-collection-size.webp
 quality_score: 80
 score_breakdown:
   seo_quality: 82
@@ -38,6 +38,9 @@ topics:
   - Everyday Style Lessons
   - Budget-Friendly Makeovers
   - Thrifty Decor Finds
+image_alt: >-
+  Hands place a colorful ornament into a divided teal storage organizer in a
+  bright apartment.
 ---
 Before you pack away this year's ornaments, count them. That one number will tell you which kind of storage box to buy, and it will save you from the tangle of tissue paper, cracked glass, and mystery bins you find next December.
 
