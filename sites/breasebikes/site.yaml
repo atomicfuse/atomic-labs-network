@@ -16,9 +16,7 @@ brief:
     - DIY Bike Maintenance
     - Cycling Fitness Plans
     - Everyday Cycling Gear
-  theme: "Bicycles and cycling for everyday riders: choosing a bike, e-bikes, bike
-    maintenance and repair, cycling fitness and training, bike commuting and
-    cycling routes"
+  theme: "Bicycles and cycling for everyday riders: choosing a bike, e-bikes, bike maintenance and repair, cycling fitness and training, bike commuting and cycling routes"
   topics_v2:
     - name: E-Bike Guides
       source:
@@ -72,7 +70,8 @@ brief:
       - Monday
       - Thursday
     preferred_time: 10:00
-groups: []
+groups:
+  - ready
 iab_vertical_code: null
 layout:
   hero:
