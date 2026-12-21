@@ -2400,22 +2400,23 @@ sites:
   - domain: havanafolks
     company: null
     vertical: Travel
-    status: Ready
+    status: Live
     site_id: "7844486486759"
     exclusivity: null
     ob_epid: null
     ga_info: null
     cf_apo: false
     fixed_ad: false
-    last_updated: 2026-12-21T12:53:15.512Z
+    last_updated: 2026-12-21T12:55:59.303Z
     created_at: 2026-12-21T09:14:46.486Z
     pages_project: null
     pages_subdomain: null
-    zone_id: null
+    zone_id: a56930910e61ee126d5cf0c167445f95
     staging_branch: staging/havanafolks
     preview_url: https://atomic-site-worker-staging.accounts-4a8.workers.dev/?_atl_site=havanafolks
     saved_previews: null
-    custom_domain: null
+    custom_domain: havanafolks.com
+    worker_pending_dns: false
 deleted:
   - domain: chaibeseret
     cf_apo: false
