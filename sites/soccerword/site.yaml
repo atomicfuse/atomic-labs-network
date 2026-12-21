@@ -1,4 +1,4 @@
-domain: soccerword
+domain: soccerword.com
 active: true
 author: Elena Torres
 brief:
@@ -134,3 +134,5 @@ theme:
     body: Inter
   logo: /assets/logo.png
   favicon: /assets/favicon.png
+tracking:
+  ga4: G-KPHNPJK671
