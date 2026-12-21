@@ -19,7 +19,7 @@ source_url: 'https://reliefweb.int/report/cambodia/wfp-cambodia-country-brief-de
 source_item_id: 6b28c06810c0bb514e7bd876
 source_title: 'WFP Cambodia Country Brief, December 2026'
 generated_by: claude
-featuredImage: /assets/images/homedecoracademy-general-article.webp
+featuredImage: /assets/images/refresh-small-living-room-weekend-under-100.webp
 quality_score: 90
 score_breakdown:
   seo_quality: 80
@@ -37,6 +37,9 @@ reading_time: 4
 topics:
   - Budget-Friendly Makeovers
   - Thrifty Decor Finds
+image_alt: >-
+  Bright small living room with rearranged furniture, a floor lamp, colorful
+  cushions, and thrifted decor
 ---
 You can make a small living room look and feel noticeably better in a single weekend, and you don't need a big budget to do it. The plan below costs roughly $100 if you shop smart, and most of the biggest changes cost nothing at all.
 
