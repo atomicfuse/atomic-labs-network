@@ -123,19 +123,30 @@ theme:
     muted: "#6b7280"
     surface: "#f8f9fa"
     border: "#e5e7eb"
+    heading: "#1a1a2e"
+    link: "#1a1a2e"
+    link_hover: "#f4c542"
+    nav_link: "#ffffff"
+    nav_link_hover: "#f4c542"
     footer_bg: "#1a1a2e"
     must_reads_bg: "#1a1a2e"
     hero_title: "#ffffff"
     must_reads_title: "#ffffff"
     article_hero_title: "#ffffff"
+    article_hero_meta: "#6b7280"
     feed_title: "#1a1a2e"
     feed_desc: "#1a1a2e"
     feed_date: "#6b7280"
     prose_heading: "#1a1a2e"
     prose_body: "#1a1a2e"
     category_header_text: "#ffffff"
+    subscribe_heading: "#1a1a2e"
+    footer_text: "#9ca3af"
+    footer_heading: "#ffffff"
+    footer_link: "#9ca3af"
+    footer_link_hover: "#ffffff"
   logo_height: 62
-  menu_item_font_size: 15
+  menu_item_font_size: 14
   logo_height_footer: 76
   fonts:
     heading: Inter
