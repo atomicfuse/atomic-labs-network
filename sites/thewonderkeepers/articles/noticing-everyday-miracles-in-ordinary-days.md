@@ -21,7 +21,7 @@ source_url: >-
 source_item_id: 6b25c90710c0bb514e7bd657
 source_title: How to See the Miracles in Your Life
 generated_by: claude
-featuredImage: /assets/images/thewonderkeepers-general-article.webp
+featuredImage: /assets/images/noticing-everyday-miracles-in-ordinary-days.webp
 quality_score: 82
 score_breakdown:
   seo_quality: 78
@@ -38,6 +38,7 @@ quality_note: >-
 reading_time: 4
 topics:
   - Heart
+image_alt: Person pauses at a sunny window to notice dew sparkling on a spiderweb.
 ---
 Picture a woman at her kitchen table, early on a gray December morning. The to-do list is long, her phone is already buzzing, and she feels worn thin. Then the light comes through the window and lands on her coffee cup, and for a moment everything goes quiet. Nothing has changed. Yet something has.
 
