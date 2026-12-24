@@ -22,7 +22,7 @@ source_url: >-
 source_item_id: 6b286c0760fedb20ed45ee89
 source_title: Making the Biopsychosocial Model Scientific
 generated_by: claude
-featuredImage: /assets/images/thewonderkeepers-general-article.webp
+featuredImage: /assets/images/why-listening-well-is-real-medicine.webp
 quality_score: 79
 score_breakdown:
   seo_quality: 72
@@ -39,6 +39,7 @@ quality_note: >-
 reading_time: 4
 topics:
   - Mind
+image_alt: Clinician listens attentively to a patient during a calm medical consultation.
 ---
 A recent Psychology Today article makes a quiet but hopeful claim: the way a clinician listens to you can be a scientific method, not just a kindness. The biopsychosocial model, the idea that illness is shaped by body, mind, and relationships together, has long been admired and long been criticized. According to the piece, it has now become scientifically defensible through patient-centered interviewing.
 
