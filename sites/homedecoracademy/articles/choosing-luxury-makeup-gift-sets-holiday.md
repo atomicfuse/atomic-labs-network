@@ -20,7 +20,7 @@ source_url: >-
 source_item_id: 6b2e066510c0bb514e7bde42
 source_title: "Luxurious Makeup Packages for the Holiday\_Season"
 generated_by: claude
-featuredImage: /assets/images/homedecoracademy-general-article.webp
+featuredImage: /assets/images/choosing-luxury-makeup-gift-sets-holiday.webp
 quality_score: 63
 score_breakdown:
   seo_quality: 62
@@ -38,6 +38,9 @@ reading_time: 4
 topics:
   - Budget-Friendly Makeovers
   - Thrifty Decor Finds
+image_alt: >-
+  Travel-sized makeup gifts, tissue paper, and ribbon arranged on a bright
+  surface for quick wrapping.
 ---
 WWD recently rounded up 10 luxury makeup gift sets for the holiday season, from Victoria Beckham Beauty and Charlotte Tilbury to Dior, Estée Lauder and Lancôme. WWD's pitch: packages that are travel-friendly, easy to wrap, and useful whether you're gifting or refreshing your own routine for the New Year.
 
