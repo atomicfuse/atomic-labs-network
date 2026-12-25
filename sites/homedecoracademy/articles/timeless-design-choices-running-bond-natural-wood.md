@@ -23,7 +23,7 @@ source_title: >-
   EXCLUSIVE: ‘Home Town’ Stars Ben and Erin Napier Share the 2 Design Trends
   That Have Stood the Test of Time
 generated_by: claude
-featuredImage: /assets/images/homedecoracademy-general-article.webp
+featuredImage: /assets/images/timeless-design-choices-running-bond-natural-wood.webp
 quality_score: 74
 score_breakdown:
   seo_quality: 68
@@ -42,6 +42,9 @@ topics:
   - Everyday Style Lessons
   - Budget-Friendly Makeovers
   - Thrifty Decor Finds
+image_alt: >-
+  Bright modest living room with running bond tile flooring and natural wood
+  furnishings.
 ---
 After ten years of *Home Town*, Ben and Erin Napier have narrowed their go-to design choices down to two: running bond flooring and natural wood elements. That's per Realtor.com News, which spoke with the couple ahead of the Season 11 premiere. Below, you'll find what each choice means, how to use it in an ordinary home, and how to keep it from looking dated.
 
