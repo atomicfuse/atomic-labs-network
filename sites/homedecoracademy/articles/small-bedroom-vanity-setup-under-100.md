@@ -22,7 +22,7 @@ source_title: >-
   Amazon’s $70 Vanity Set Brings the Luxury of a Dressing Room to Smaller
   Bedrooms
 generated_by: claude
-featuredImage: /assets/images/homedecoracademy-general-article.webp
+featuredImage: /assets/images/small-bedroom-vanity-setup-under-100.webp
 quality_score: 78
 score_breakdown:
   seo_quality: 72
@@ -40,6 +40,9 @@ topics:
   - DIY Decor Projects
   - Budget-Friendly Makeovers
   - Thrifty Decor Finds
+image_alt: >-
+  Compact white vanity with mirror, stool, and organized cosmetics in a bright
+  small bedroom corner.
 ---
 A compact vanity can turn an unused bedroom corner into a getting-ready spot, and you don't need to spend much to do it. Per Yahoo's HomeDecor coverage, Amazon's Giantex Vanity Table Set is currently discounted to $70. It pairs a minimalist table with built-in storage, a cushioned stool, and an adjustable mirror. Shoppers call it "perfect for small spaces."
 
