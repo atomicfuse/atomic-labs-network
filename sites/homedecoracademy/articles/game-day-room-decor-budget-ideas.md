@@ -22,7 +22,7 @@ source_title: >-
   Most bowl games are expected to be canceled thanks to 24-team College Football
   Playoff, new report says
 generated_by: claude
-featuredImage: /assets/images/homedecoracademy-general-article.webp
+featuredImage: /assets/images/game-day-room-decor-budget-ideas.webp
 quality_score: 82
 score_breakdown:
   seo_quality: 72
@@ -39,6 +39,9 @@ reading_time: 4
 topics:
   - Thrifty Decor Finds
   - Budget-Friendly Makeovers
+image_alt: >-
+  Bright budget-friendly living room styled for casual football watching with
+  snacks, blankets, and simple team-color accents.
 ---
 College football fans got some unsettling news this week. Per a Fox News report, the planned 24-team College Football Playoff in 2027 could lead to most non-playoff bowl games being canceled, with industry insiders reportedly expecting only four to eight of the 18 to survive.
 
