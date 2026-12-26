@@ -19,7 +19,7 @@ source_url: 'https://www.buzzfeed.com/audreyworboys/cooking-aptitude-quiz'
 source_item_id: 6b2a2e0a10c0bb514e7bda08
 source_title: Are You Actually A Good Cook?
 generated_by: claude
-featuredImage: /assets/images/herbalexplorations-general-article.webp
+featuredImage: /assets/images/common-burger-cooking-habits-and-better-techniques.webp
 quality_score: 75
 score_breakdown:
   seo_quality: 66
@@ -38,6 +38,7 @@ quality_note: >-
 reading_time: 4
 topics:
   - Herbs & Spices
+image_alt: A spatula presses a burger patty in a hot cast-iron skillet as juices escape.
 ---
 A BuzzFeed food quiz asks a question most home cooks would rather dodge: are you actually a good cook? Its description lands the joke squarely. If you don't press down on your burgers with a metal spatula while they cook, how will you feel like a cartoon chef?
 
