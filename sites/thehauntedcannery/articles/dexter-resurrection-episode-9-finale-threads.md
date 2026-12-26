@@ -21,7 +21,7 @@ source_url: >-
 source_item_id: 6b2f50dd60fedb20ed45f536
 source_title: '‘Dexter: Resurrection’ Recap, Episode 9'
 generated_by: claude
-featuredImage: /assets/images/thehauntedcannery-general-article.webp
+featuredImage: /assets/images/dexter-resurrection-episode-9-finale-threads.webp
 quality_score: 69
 score_breakdown:
   seo_quality: 72
@@ -38,6 +38,9 @@ quality_note: >-
 reading_time: 3
 topics:
   - Horror Movies & TV
+image_alt: >-
+  A solitary crime-drama figure faces three ominously lit doorways in a dark
+  corridor.
 ---
 Vulture's recap of *Dexter: Resurrection* Episode 9 lands on a blunt diagnosis: the season keeps spreading itself thin. With only the finale left, the show still has both the FBK and the New York Ripper to deal with, and the recap's description says as much.
 
