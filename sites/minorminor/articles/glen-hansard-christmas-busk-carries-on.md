@@ -19,7 +19,7 @@ source_url: 'https://trends.google.com/trending?geo=GB&q=glen%20hansard&d=2026-1
 source_item_id: 6b2db20960fedb20ed45f3a4
 source_title: glen hansard
 generated_by: claude
-featuredImage: /assets/images/minorminor-general-article.webp
+featuredImage: /assets/images/glen-hansard-christmas-busk-carries-on.webp
 quality_score: 59
 score_breakdown:
   seo_quality: 62
@@ -38,6 +38,9 @@ quality_note: >-
 reading_time: 3
 topics:
   - Indie Music
+image_alt: >-
+  Anonymous musicians perform an acoustic Christmas busk as listeners gather
+  around an open guitar case.
 ---
 Glen Hansard's name is climbing UK search charts on Christmas Eve, and the reason is a street-music tradition rather than a new record. The BBC reports that his legacy was commemorated at the annual Christmas busk, and RTÉ ran a piece headlined "'Dig deep' - musicians on Christmas busk without Hansard." U2.com also posted a blog called "A Sort of Christmas Homecoming," which suggests the event is on the radar of some very big names.
 
