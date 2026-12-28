@@ -22,7 +22,7 @@ source_title: >-
   The Wood Walls, Floral Wallpaper, and Pink Floors in This Cabin’s Living Room
   All Work
 generated_by: claude
-featuredImage: /assets/images/homedecoracademy-general-article.webp
+featuredImage: /assets/images/mix-wood-walls-floral-wallpaper-pink-floors-cabin.webp
 quality_score: 84
 score_breakdown:
   seo_quality: 72
@@ -40,6 +40,9 @@ topics:
   - DIY Decor Projects
   - Budget-Friendly Makeovers
   - Thrifty Decor Finds
+image_alt: >-
+  Bright cabin living room with wood walls, floral wallpaper, pink floors, and
+  simple rustic furnishings.
 ---
 A cabin living room featured by Apartment Therapy combines wood walls, floral wallpaper and pink floors, and by the outlet's account, all of it works. The teaser adds a twist: there's no paint on the cabinets, but there is paint in another unexpected space.
 
