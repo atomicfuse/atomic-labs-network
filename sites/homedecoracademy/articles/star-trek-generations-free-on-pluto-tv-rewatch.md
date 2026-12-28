@@ -21,7 +21,7 @@ source_title: >-
   32 Years Later, Star Trek's Most Important Movie Is Officially Free on
   Streaming
 generated_by: claude
-featuredImage: /assets/images/homedecoracademy-general-article.webp
+featuredImage: /assets/images/star-trek-generations-free-on-pluto-tv-rewatch.webp
 quality_score: 58
 score_breakdown:
   seo_quality: 60
@@ -39,6 +39,9 @@ reading_time: 3
 topics:
   - Thrifty Decor Finds
   - Budget-Friendly Makeovers
+image_alt: >-
+  Bright living room with a television showing two older fictional starship
+  captains facing one another.
 ---
 *Star Trek: Generations* is now streaming free on Pluto TV, which makes it an easy pick for a cozy movie night with no rental fee. If you remember it as the odd Kirk and Picard crossover that fans argued about, per Polygon it's worth a second look as something quieter: a story about aging, regret, sacrifice, and knowing when to move on.
 
