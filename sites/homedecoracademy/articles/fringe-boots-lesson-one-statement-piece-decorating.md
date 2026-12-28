@@ -21,7 +21,7 @@ source_url: >-
 source_item_id: 6b31fae560fedb20ed45f708
 source_title: "Winnie Harlow Has Fun With Fringe in Western-Inspired Dsquared2 Booties at Los Angeles Lakers\_Game"
 generated_by: claude
-featuredImage: /assets/images/homedecoracademy-general-article.webp
+featuredImage: /assets/images/fringe-boots-lesson-one-statement-piece-decorating.webp
 quality_score: 74
 score_breakdown:
   seo_quality: 72
@@ -39,6 +39,9 @@ reading_time: 3
 topics:
   - Budget-Friendly Makeovers
   - Thrifty Decor Finds
+image_alt: >-
+  Black fringe booties stand out in a bright, neutral apartment entryway beside
+  simple wardrobe basics.
 ---
 Winnie Harlow showed up courtside at a Los Angeles Lakers game in western-inspired Dsquared2 fringe booties, per WWD. She wore them with black leggings, a fur-and-leather coat and a Louis Vuitton Petite Valise bag. The booties are reportedly available on resale sites.
 
