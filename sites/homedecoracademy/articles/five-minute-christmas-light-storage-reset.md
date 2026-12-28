@@ -21,7 +21,7 @@ source_url: >-
 source_item_id: 6b2e930710c0bb514e7bded1
 source_title: How Experts Say You Should Be Storing Your Christmas Lights
 generated_by: claude
-featuredImage: /assets/images/homedecoracademy-general-article.webp
+featuredImage: /assets/images/five-minute-christmas-light-storage-reset.webp
 quality_score: 86
 score_breakdown:
   seo_quality: 80
@@ -40,6 +40,9 @@ topics:
   - Everyday Style Lessons
   - Budget-Friendly Makeovers
   - Thrifty Decor Finds
+image_alt: >-
+  Hands wind Christmas lights onto a cardboard organizer beside a clear storage
+  bin.
 ---
 The tree is coming down, and the lights are the part most of us rush. Toss them in a bin, shut the lid, and promise future you will deal with it. Future you opens that bin next November to a knot the size of a beach ball and a few strands that don't work.
 
