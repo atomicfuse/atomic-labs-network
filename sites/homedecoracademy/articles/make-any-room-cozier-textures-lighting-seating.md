@@ -19,7 +19,7 @@ source_url: 'https://www.buzzfeed.com/dayshavedewi/items-to-turn-place-into-cudd
 source_item_id: 6b3716b660fedb20ed45fc8f
 source_title: 25 Home Items To Turn Your Place Into The Coziest Lil’ Cuddle Nest
 generated_by: claude
-featuredImage: /assets/images/homedecoracademy-general-article.webp
+featuredImage: /assets/images/make-any-room-cozier-textures-lighting-seating.webp
 quality_score: 90
 score_breakdown:
   seo_quality: 80
@@ -38,6 +38,9 @@ topics:
   - Everyday Style Lessons
   - Budget-Friendly Makeovers
   - Thrifty Decor Finds
+image_alt: >-
+  Inviting small living room with a fabric chair, soft textiles, woven rug, and
+  warm lamp light.
 ---
 BuzzFeed recently rounded up 25 home items meant to turn a place into a cozy retreat, with a LoveSac sectional as the headline piece. The full list isn't something I can reproduce here, so I won't pretend to review each item. What I can do is pull out the idea running through it: coziness comes from soft textures, warm lighting, and comfort-first seating.
 
