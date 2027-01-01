@@ -19,7 +19,7 @@ source_url: 'https://www.cbr.com/single-player-rpgs-best-character-creation-list
 source_item_id: 6b3739dc10c0bb514e7be7ea
 source_title: 7 Single-Player RPGs With Virtually Perfect Character Creation
 generated_by: claude
-featuredImage: /assets/images/homedecoracademy-general-article.webp
+featuredImage: /assets/images/rpg-character-creation-decorating-lessons.webp
 quality_score: 81
 score_breakdown:
   seo_quality: 72
@@ -37,6 +37,9 @@ reading_time: 4
 topics:
   - Thrifty Decor Finds
   - Budget-Friendly Makeovers
+image_alt: >-
+  Bright, modest living room with adaptable furniture and a compact gaming
+  setup.
 ---
 A recent roundup from CBR on single-player RPGs with standout character creation made a point that applies well beyond gaming. The best creators, per the piece, go past cosmetics. The choices you make at the start change your dialogue, your storyline, and how the game plays.
 
