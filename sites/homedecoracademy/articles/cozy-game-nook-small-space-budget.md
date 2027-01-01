@@ -20,7 +20,7 @@ source_url: 'https://www.cbr.com/best-rpgs-of-2026-ranked/'
 source_item_id: 6b3739dc10c0bb514e7be7e9
 source_title: '5 Best RPGs of 2026, Ranked'
 generated_by: claude
-featuredImage: /assets/images/homedecoracademy-general-article.webp
+featuredImage: /assets/images/cozy-game-nook-small-space-budget.webp
 quality_score: 84
 score_breakdown:
   seo_quality: 80
@@ -38,6 +38,9 @@ reading_time: 5
 topics:
   - Budget-Friendly Makeovers
   - Thrifty Decor Finds
+image_alt: >-
+  Small, inviting gaming nook with a compact chair, glare-free screen, warm
+  lighting, and neatly managed cables.
 ---
 Year-end "best of" lists tend to send people straight to their wishlists. CBR's countdown of the best RPGs of 2026, which includes Control Resonant, Phantom Blade Zero, Fire Emblem: Fortune's Weave, and Final Fantasy Resonance, is the kind of list that leads to a long winter of 40-hour campaigns.
 
