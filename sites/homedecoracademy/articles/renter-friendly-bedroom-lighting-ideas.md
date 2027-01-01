@@ -20,7 +20,7 @@ source_url: 'https://www.buzzfeed.com/elizabethlilly/renter-friendly-bedroom-upg
 source_item_id: 6b33455c60fedb20ed45f8d7
 source_title: '42 Renter-Friendly, Super Low Effort Ways To Jazz Up Your Bedroom'
 generated_by: claude
-featuredImage: /assets/images/homedecoracademy-general-article.webp
+featuredImage: /assets/images/renter-friendly-bedroom-lighting-ideas.webp
 quality_score: 86
 score_breakdown:
   seo_quality: 80
@@ -39,6 +39,9 @@ topics:
   - DIY Decor Projects
   - Budget-Friendly Makeovers
   - Thrifty Decor Finds
+image_alt: >-
+  Compact bedroom with a bedside lamp, clip-on reading light, and warm layered
+  illumination.
 ---
 BuzzFeed recently rounded up 42 renter-friendly, low-effort ways to jazz up a bedroom, and the one detail its description singles out is lighting: options that ask for very little commitment. That's a smart place to focus. Lighting is the fastest change you can make in a rental, and it comes with you when you move.
 
