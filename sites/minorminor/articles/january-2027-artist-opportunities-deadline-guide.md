@@ -20,7 +20,7 @@ source_url: 'https://hyperallergic.com/opportunities-in-january-2027/'
 source_item_id: 6b3805cc60fedb20ed45fd6e
 source_title: Opportunities in January 2027
 generated_by: claude
-featuredImage: /assets/images/minorminor-general-article.webp
+featuredImage: /assets/images/january-2027-artist-opportunities-deadline-guide.webp
 quality_score: 55
 score_breakdown:
   seo_quality: 62
@@ -37,6 +37,9 @@ quality_note: >-
 reading_time: 3
 topics:
   - Music Production
+image_alt: >-
+  Artist organizes application papers, a laptop, portfolio pages, and a marked
+  calendar in a creative studio.
 ---
 Hyperallergic's monthly roundup of opportunities for artists, writers, and art workers is out for January 2027, and it's a strong one: residencies, fellowships, grants, and academic jobs from Columbia University, Speedwell, the Sharpe-Walentas Studio Program, Haystack Mountain School of Crafts, and more. Deadlines run from early January into mid-March.
 
