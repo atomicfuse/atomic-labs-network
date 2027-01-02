@@ -20,7 +20,7 @@ source_url: >-
 source_item_id: 6b372bcd10c0bb514e7be7a1
 source_title: Dog whisperer shares tips for first-time owners
 generated_by: claude
-featuredImage: /assets/images/wagnotes-general-article.webp
+featuredImage: /assets/images/first-time-dog-owner-tips-american-dog-whisperer.webp
 quality_score: 72
 score_breakdown:
   seo_quality: 72
@@ -38,6 +38,9 @@ quality_note: >-
 reading_time: 3
 topics:
   - Dog Training
+image_alt: >-
+  First-time dog owner calmly trains a dog to wait at a doorway with treats
+  nearby.
 ---
 If a dog showed up in your home over the holidays, the first few weeks matter more than most new owners realize. Nathan Lowe, who calls himself The American Dog Whisperer, sat down with hosts Kaitlyn Kendall and Patty Spitler in Indianapolis, as reported by WISH-TV, to share advice for people who have never owned a dog before. His core message: a few habits set early decide whether your dog ends up running the house or relaxing in it.
 
